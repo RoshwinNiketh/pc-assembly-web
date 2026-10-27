@@ -147,3 +147,14 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+
+# Local build metadata
+*.tsbuildinfo
+
+# Vercel local project link
+.vercel/
+
+# Blender-generated local backup revisions
+assets-src/blender/*.blend1
+assets-src/blender/*.blend2
+assets-src/blender/*.blend3

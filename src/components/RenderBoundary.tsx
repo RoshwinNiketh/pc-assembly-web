@@ -1,0 +1,2 @@
+import {Component,type ReactNode} from 'react';
+export class RenderBoundary extends Component<{children:ReactNode},{failed:boolean}>{state={failed:false};static getDerivedStateFromError(){return{failed:true}}render(){return this.state.failed?<div className="render-error" role="alert">3D model failed to load. Reload to retry; the product has not been replaced with substitute geometry.</div>:this.props.children;}}

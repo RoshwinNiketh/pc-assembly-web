@@ -1,0 +1,10 @@
+import {portNames} from '../domain/ports';
+import {lazy,Suspense,useEffect,useRef,useState} from 'react';
+import {RenderBoundary} from './RenderBoundary';
+import {getAsset} from '../assets/catalogue';
+import {product} from '../domain/products';
+const Inspection=lazy(()=>import('../rendering/Inspection'));
+export default function InspectDialog({id,temporary,onClose}:{id:string;temporary:boolean;onClose:()=>void}){
+ const close=useRef<HTMLButtonElement>(null);useEffect(()=>{const previous=document.activeElement as HTMLElement;close.current?.focus();return()=>previous?.focus()},[]);
+ const a=getAsset(id),p=product(id);return <div className="inspection-scrim" onPointerDown={e=>{if(e.target===e.currentTarget)onClose()}}><section className="inspection-dialog" role="dialog" aria-modal="true" aria-labelledby="inspection-title" onKeyDown={e=>{if(e.key==='Escape')onClose();if(e.key==='Tab'){const controls=e.currentTarget.querySelectorAll<HTMLElement>('button,[tabindex="0"]');const first=controls[0],last=controls[controls.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}}}}><div className="dialog-top"><div><p className="eyebrow">ITEM INSPECTION</p><h2 id="inspection-title">{p?.name||a.name}</h2></div><button ref={close} onClick={onClose} aria-label="Close inspection">Close <kbd>Esc</kbd></button></div><div className="inspection-canvas"><RenderBoundary><Suspense fallback={<p className="loading-state">Loading real model…</p>}><Inspection id={id}/></Suspense></RenderBoundary></div><footer><span>Left-drag to rotate · Scroll to zoom{temporary?' · Release Space to return':''}</span><span>Assembly pose preserved</span></footer><p className="inspection-spec">{p?.summary||'Supporting hardware'} · Actual GLB extent: {a.dimensionsMm?.map(n=>n.toFixed(1)).join(' × ')} mm</p>{portNames(id).length>0&&<div className="port-name-list"><strong>Ports & connectors</strong>{portNames(id).map(name=><span key={name}>{name}</span>)}</div>}</section></div>;
+}

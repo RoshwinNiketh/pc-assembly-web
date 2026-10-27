@@ -1,0 +1,148 @@
+[
+  {
+    "id": "mb_asus_b650a",
+    "glbSha256": "4b475e5adbf19b63fb77d4216f2ed36dccd4b38a5534efa2bcfc6fddd17e35bc",
+    "blendSha256": "fc619096bca65110670a820e940acc3787ec6af9a492b4cb1b7119fb1630fd70",
+    "pcbExpectedMm": [
+      1.6,
+      305,
+      244
+    ],
+    "pcbMeasuredMm": [
+      1.5999999595806003,
+      305.0000071525574,
+      244.00000274181366
+    ],
+    "meshObjects": 426,
+    "editableVertices": 42359,
+    "embeddedImages": 3,
+    "anchorsVerified": 34,
+    "articulatedNodes": 12,
+    "socketOpening": [
+      {
+        "node": "cpu_load_plate_pivot",
+        "closedMaxNormalMm": 5.799999926239252,
+        "openMaxNormalMm": 75.9200006723404
+      },
+      {
+        "node": "cpu_retention_lever_pivot",
+        "closedMaxNormalMm": 6.756181363016367,
+        "openMaxNormalMm": 74.93060827255249
+      }
+    ],
+    "texturedShroudAreaMm2": 14549.37716920679,
+    "rearUSBApertureRay": {
+      "hitObject": "rear_IO_2_USB_RED_back",
+      "depthMm": 27.80000094204014,
+      "unobstructedByShroud": true
+    },
+    "pass": true
+  },
+  {
+    "id": "mb_msi_z790p",
+    "glbSha256": "a114cff9e222d004c14a3afe3b5af2603968be18a99771aa1a70e88c175f2399",
+    "blendSha256": "f7f50c9f9adb186e49e7f27e84ff0ef36b3159a9e6e90c5ff1c42988e80ec610",
+    "pcbExpectedMm": [
+      1.6,
+      304.8,
+      243.84
+    ],
+    "pcbMeasuredMm": [
+      1.5999999595806003,
+      304.80000376701355,
+      243.83999407291412
+    ],
+    "meshObjects": 431,
+    "editableVertices": 41969,
+    "embeddedImages": 3,
+    "anchorsVerified": 36,
+    "articulatedNodes": 13,
+    "socketOpening": [
+      {
+        "node": "cpu_load_plate_pivot",
+        "closedMaxNormalMm": 7.199999876320362,
+        "openMaxNormalMm": 79.40204441547394
+      },
+      {
+        "node": "cpu_retention_lever_pivot",
+        "closedMaxNormalMm": 6.756181363016367,
+        "openMaxNormalMm": 78.77619564533234
+      }
+    ],
+    "texturedShroudAreaMm2": 5898.759749255951,
+    "rearUSBApertureRay": {
+      "hitObject": "rear_IO_1_USB_back",
+      "depthMm": 17.300002442569316,
+      "unobstructedByShroud": true
+    },
+    "pass": true
+  },
+  {
+    "id": "mb_gigabyte_b550m",
+    "glbSha256": "79ff48d743db4413bdfc36dfe261f71f36efef41e111c65112098ede47555413",
+    "blendSha256": "af37889fa5fa3e2952843e30c4e61da7e9d7154a8e200e6816c6700aacd54b99",
+    "pcbExpectedMm": [
+      1.6,
+      244,
+      244
+    ],
+    "pcbMeasuredMm": [
+      1.5999999595806003,
+      244.00000274181366,
+      244.00000274181366
+    ],
+    "meshObjects": 340,
+    "editableVertices": 24469,
+    "embeddedImages": 3,
+    "anchorsVerified": 31,
+    "articulatedNodes": 11,
+    "socketOpening": [
+      {
+        "node": "cpu_retention_lever_pivot",
+        "closedMaxNormalMm": 6.046339403837919,
+        "openMaxNormalMm": 49.04324188828468
+      }
+    ],
+    "texturedShroudAreaMm2": null,
+    "rearUSBApertureRay": {
+      "hitObject": "rear_IO_0_USB_back",
+      "depthMm": 21.800003963722187,
+      "unobstructedByShroud": true
+    },
+    "pass": true
+  },
+  {
+    "id": "mb_b550i_aorus",
+    "glbSha256": "9e0f5b7dcc92751f7da98874fd35b2049ab711235b8927bbec39cc106ddf6285",
+    "blendSha256": "622228886d9c95c3667e88b928d5038576ff2cc0a8409d0dab7b845a2f07a0d3",
+    "pcbExpectedMm": [
+      1.6,
+      170,
+      170
+    ],
+    "pcbMeasuredMm": [
+      1.5999999595806003,
+      170.00000178813934,
+      170.00000178813934
+    ],
+    "meshObjects": 283,
+    "editableVertices": 16555,
+    "embeddedImages": 3,
+    "anchorsVerified": 24,
+    "articulatedNodes": 6,
+    "socketOpening": [
+      {
+        "node": "cpu_retention_lever_pivot",
+        "closedMaxNormalMm": 6.046339403837919,
+        "openMaxNormalMm": 50.236597657203674
+      }
+    ],
+    "texturedShroudAreaMm2": 5053.5750081968645,
+    "rearUSBApertureRay": {
+      "hitObject": "rear_USB_contacts",
+      "depthMm": 2.8000027346926957,
+      "unobstructedByShroud": true
+    },
+    "pass": true
+  }
+]

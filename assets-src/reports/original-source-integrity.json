@@ -1,0 +1,402 @@
+[
+  {
+    "id": "case_lancool_216",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\case_lancool_216_v07_r001.glb",
+    "expected": "a61246bce27fc9d5a3004875f34d3e87c7172f3367016f6c78142c7796413f52",
+    "actual": "a61246bce27fc9d5a3004875f34d3e87c7172f3367016f6c78142c7796413f52",
+    "pass": true
+  },
+  {
+    "id": "case_lancool_216",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\Blender\\case_lancool_216_v07_r001.blend",
+    "expected": "1c493d2d80dfe96b7d55801ee9ac46c7b82eec27d20d248e46b759f853eb465c",
+    "actual": "1c493d2d80dfe96b7d55801ee9ac46c7b82eec27d20d248e46b759f853eb465c",
+    "pass": true
+  },
+  {
+    "id": "case_nr200p",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\case_nr200p_r004.glb",
+    "expected": "78446694d585460da9762adb78657f3c97bf18fdde862dde5f7ed5b37f4a8304",
+    "actual": "78446694d585460da9762adb78657f3c97bf18fdde862dde5f7ed5b37f4a8304",
+    "pass": true
+  },
+  {
+    "id": "case_nr200p",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\case_nr200p_r004.blend",
+    "expected": "b4e9cc8d28acb6969762f774ed35f6d0e35c41d884cef9a92c9001a3ac49f491",
+    "actual": "b4e9cc8d28acb6969762f774ed35f6d0e35c41d884cef9a92c9001a3ac49f491",
+    "pass": true
+  },
+  {
+    "id": "cooler_ax120",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\cooler_ax120_v07_r002.glb",
+    "expected": "f71eaf16180ec886abbed82cda0baeef6bea35d392372a0a6b4770f30ea3d585",
+    "actual": "f71eaf16180ec886abbed82cda0baeef6bea35d392372a0a6b4770f30ea3d585",
+    "pass": true
+  },
+  {
+    "id": "cooler_ax120",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\Blender\\cooler_ax120_v07_r002.blend",
+    "expected": "ab8693628c20034881f5f014f30cc3b0a771ddc8ca832f63cfcb6f4515e54314",
+    "actual": "ab8693628c20034881f5f014f30cc3b0a771ddc8ca832f63cfcb6f4515e54314",
+    "pass": true
+  },
+  {
+    "id": "cooler_laminar",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\cooler_laminar_r003.glb",
+    "expected": "0b95cc4f3357ba528f36681a069d4e79e28be7778f73be25f317a672daa3be9f",
+    "actual": "0b95cc4f3357ba528f36681a069d4e79e28be7778f73be25f317a672daa3be9f",
+    "pass": true
+  },
+  {
+    "id": "cooler_laminar",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\cooler_laminar_r003.blend",
+    "expected": "bffdb24c6404e8f5883a98da0a5c176c515d6b1e2e25aa86883dd8edd71ce2ff",
+    "actual": "bffdb24c6404e8f5883a98da0a5c176c515d6b1e2e25aa86883dd8edd71ce2ff",
+    "pass": true
+  },
+  {
+    "id": "cooler_le520",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\cooler_le520_v07_r002.glb",
+    "expected": "0189128328f2c1b9a4887db5aec423890ffbe71fc70e8ec0d9e7455b6ecb382e",
+    "actual": "0189128328f2c1b9a4887db5aec423890ffbe71fc70e8ec0d9e7455b6ecb382e",
+    "pass": true
+  },
+  {
+    "id": "cooler_le520",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\Blender\\cooler_le520_v07_r002.blend",
+    "expected": "6aa19e118de946571ed6c960db8a713a65feeb2d1ff56adef9e6f3c3d0bb7bc8",
+    "actual": "6aa19e118de946571ed6c960db8a713a65feeb2d1ff56adef9e6f3c3d0bb7bc8",
+    "pass": true
+  },
+  {
+    "id": "cooler_u12s_redux",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\cooler_u12s_redux_v07_r002.glb",
+    "expected": "c0875e13bf9000248cbef1a9169bfb35ca9b091c760327e0cc93675e492d7ea7",
+    "actual": "c0875e13bf9000248cbef1a9169bfb35ca9b091c760327e0cc93675e492d7ea7",
+    "pass": true
+  },
+  {
+    "id": "cooler_u12s_redux",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\Blender\\cooler_u12s_redux_v07_r002.blend",
+    "expected": "d042cadf606fc4973c2afc416f46a30ac0b2f7698211d76f445ef0a435c1199a",
+    "actual": "d042cadf606fc4973c2afc416f46a30ac0b2f7698211d76f445ef0a435c1199a",
+    "pass": true
+  },
+  {
+    "id": "cpu_i5_14600k",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\cpu_i5_14600k_r003.glb",
+    "expected": "132a23ace0c2841077153d432160ff5df425f6627f03f65c783b6fa95e282d57",
+    "actual": "132a23ace0c2841077153d432160ff5df425f6627f03f65c783b6fa95e282d57",
+    "pass": true
+  },
+  {
+    "id": "cpu_i5_14600k",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\cpu_i5_14600k_r003.blend",
+    "expected": "bcc82f76fbed4bc845074837264ec0627ba8c1764bf83d73f607b3db08435aed",
+    "actual": "bcc82f76fbed4bc845074837264ec0627ba8c1764bf83d73f607b3db08435aed",
+    "pass": true
+  },
+  {
+    "id": "cpu_i9_14900k",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\cpu_i9_14900k_r003.glb",
+    "expected": "a25f3faaa0772053dba68a97e090bd025b78ca319d92be453ddd8dc44192de63",
+    "actual": "a25f3faaa0772053dba68a97e090bd025b78ca319d92be453ddd8dc44192de63",
+    "pass": true
+  },
+  {
+    "id": "cpu_i9_14900k",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\cpu_i9_14900k_r003.blend",
+    "expected": "74de2c6d8c3658ee23dc94417e1751690e2ba59bda112a1a2a1c37837368ee3b",
+    "actual": "74de2c6d8c3658ee23dc94417e1751690e2ba59bda112a1a2a1c37837368ee3b",
+    "pass": true
+  },
+  {
+    "id": "cpu_r5_5600x",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\cpu_r5_5600x_r003.glb",
+    "expected": "e2730889b4db1b593740cc823acb6704ea3eb96957eba38ac44bf4b4979857e0",
+    "actual": "e2730889b4db1b593740cc823acb6704ea3eb96957eba38ac44bf4b4979857e0",
+    "pass": true
+  },
+  {
+    "id": "cpu_r5_5600x",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\cpu_r5_5600x_r003.blend",
+    "expected": "c4b13159260ef2fef26bc7d66d9e914fea6d0bc2926b25b77e6fb236754af10d",
+    "actual": "c4b13159260ef2fef26bc7d66d9e914fea6d0bc2926b25b77e6fb236754af10d",
+    "pass": true
+  },
+  {
+    "id": "cpu_r7_7800x3d",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\cpu_r7_7800x3d_r003.glb",
+    "expected": "86dfbcbc47da61311490a81f2c834794179e4fbce95b6d133a4ca537a77c3344",
+    "actual": "86dfbcbc47da61311490a81f2c834794179e4fbce95b6d133a4ca537a77c3344",
+    "pass": true
+  },
+  {
+    "id": "cpu_r7_7800x3d",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\cpu_r7_7800x3d_r003.blend",
+    "expected": "e2dad2b1cc41cc309536a021319659c3a4a09e30c903de743ab7794640fdb965",
+    "actual": "e2dad2b1cc41cc309536a021319659c3a4a09e30c903de743ab7794640fdb965",
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4070s",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\gpu_rtx4070s_r004.glb",
+    "expected": "e532f266b032e33928e21de3cec45347f9f10222c3a5c910747e93ccb9884ee1",
+    "actual": "e532f266b032e33928e21de3cec45347f9f10222c3a5c910747e93ccb9884ee1",
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4070s",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\gpu_rtx4070s_r004.blend",
+    "expected": "afd76c9d20ca73b6e24de53e7741543a69ff0fb4e1596402300f006ec166733b",
+    "actual": "afd76c9d20ca73b6e24de53e7741543a69ff0fb4e1596402300f006ec166733b",
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4090",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\gpu_rtx4090_r004.glb",
+    "expected": "c29d6a88f332394f18094c5d0f969dcf5dff4b689523617fd3f72c83a93a052e",
+    "actual": "c29d6a88f332394f18094c5d0f969dcf5dff4b689523617fd3f72c83a93a052e",
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4090",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\gpu_rtx4090_r004.blend",
+    "expected": "13f65bd0ba8db9c49858eb9580a94389237cde8b7f5c20fe6317ab56d000146c",
+    "actual": "13f65bd0ba8db9c49858eb9580a94389237cde8b7f5c20fe6317ab56d000146c",
+    "pass": true
+  },
+  {
+    "id": "gpu_rx7800xt",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\gpu_rx7800xt_r004.glb",
+    "expected": "12d9e7a6fedc2922657339414b916c36962762d38f97d0fe3e07637e75e1da59",
+    "actual": "12d9e7a6fedc2922657339414b916c36962762d38f97d0fe3e07637e75e1da59",
+    "pass": true
+  },
+  {
+    "id": "gpu_rx7800xt",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\gpu_rx7800xt_r004.blend",
+    "expected": "3add7b89ca5055308e302fd913d1b5017fa61fd826a8e347cbfe5a7e0b5a2b1f",
+    "actual": "3add7b89ca5055308e302fd913d1b5017fa61fd826a8e347cbfe5a7e0b5a2b1f",
+    "pass": true
+  },
+  {
+    "id": "mb_asus_b650a",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\mb_asus_b650a_r003.glb",
+    "expected": "0a7c65d0e7e4d3b8239e170a0d2662a1819854e3fde6031c6cce7e07a0b6c0dc",
+    "actual": "0a7c65d0e7e4d3b8239e170a0d2662a1819854e3fde6031c6cce7e07a0b6c0dc",
+    "pass": true
+  },
+  {
+    "id": "mb_asus_b650a",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\mb_asus_b650a_r003.blend",
+    "expected": "7a3a69fa9c9e3e3d7ae8fc822f82408479d6a49ed25288d2c6fe94bab9857b2c",
+    "actual": "7a3a69fa9c9e3e3d7ae8fc822f82408479d6a49ed25288d2c6fe94bab9857b2c",
+    "pass": true
+  },
+  {
+    "id": "mb_gigabyte_b550m",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\mb_gigabyte_b550m_r004.glb",
+    "expected": "79ae86cbb73cb674e489e6a8257fc4189c81e171cc26b338c31a1f8772bfcb78",
+    "actual": "79ae86cbb73cb674e489e6a8257fc4189c81e171cc26b338c31a1f8772bfcb78",
+    "pass": true
+  },
+  {
+    "id": "mb_gigabyte_b550m",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\mb_gigabyte_b550m_r004.blend",
+    "expected": "9e34e65f92aee01f8825133e130fc4edb2b11de824742b95ed9dc9aaf3fbb384",
+    "actual": "9e34e65f92aee01f8825133e130fc4edb2b11de824742b95ed9dc9aaf3fbb384",
+    "pass": true
+  },
+  {
+    "id": "mb_msi_z790p",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\mb_msi_z790p_r004.glb",
+    "expected": "6ed4293b95ff363c7208599ac7c29cd51031f1a8f6564103b9ab30a97ce60dc6",
+    "actual": "6ed4293b95ff363c7208599ac7c29cd51031f1a8f6564103b9ab30a97ce60dc6",
+    "pass": true
+  },
+  {
+    "id": "mb_msi_z790p",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\mb_msi_z790p_r004.blend",
+    "expected": "e22dd355bbdbd293c76b18bff1fd5fe8276c4628153445f206c43d6e4adcd12d",
+    "actual": "e22dd355bbdbd293c76b18bff1fd5fe8276c4628153445f206c43d6e4adcd12d",
+    "pass": true
+  },
+  {
+    "id": "psu_focus1000",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\psu_focus1000_r004.glb",
+    "expected": "a3dfc9767314b9950a8cce00f3b2f9c34d57b9d0e3e83acc8ce58ff0479011c0",
+    "actual": "a3dfc9767314b9950a8cce00f3b2f9c34d57b9d0e3e83acc8ce58ff0479011c0",
+    "pass": true
+  },
+  {
+    "id": "psu_focus1000",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\psu_focus1000_r004.blend",
+    "expected": "d18ee53714be3c00a0ac7d5344e9f364db3588784cd7f5ee5e6f90502b3cbc1d",
+    "actual": "d18ee53714be3c00a0ac7d5344e9f364db3588784cd7f5ee5e6f90502b3cbc1d",
+    "pass": true
+  },
+  {
+    "id": "psu_rm650e",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\psu_rm650e_r003.glb",
+    "expected": "e09b9da5cf12cf7404d9436e9676a0ba2298d19a67ed4e128deb7e16e619ffdd",
+    "actual": "e09b9da5cf12cf7404d9436e9676a0ba2298d19a67ed4e128deb7e16e619ffdd",
+    "pass": true
+  },
+  {
+    "id": "psu_rm650e",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\psu_rm650e_r003.blend",
+    "expected": "b431fde6bf225734b7bb972a05bffbdc90922a74e5a728911a81ed03d33a41ba",
+    "actual": "b431fde6bf225734b7bb972a05bffbdc90922a74e5a728911a81ed03d33a41ba",
+    "pass": true
+  },
+  {
+    "id": "psu_rm850x",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\psu_rm850x_r003.glb",
+    "expected": "467f9536578fca1f2fa3b17d53921a2c77c1a97ea2fe0fd8531c5a617a6ab505",
+    "actual": "467f9536578fca1f2fa3b17d53921a2c77c1a97ea2fe0fd8531c5a617a6ab505",
+    "pass": true
+  },
+  {
+    "id": "psu_rm850x",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\psu_rm850x_r003.blend",
+    "expected": "4242eb775252ec3354f8fd34c540addd2593205ce634dfdfd85921c2529df8dd",
+    "actual": "4242eb775252ec3354f8fd34c540addd2593205ce634dfdfd85921c2529df8dd",
+    "pass": true
+  },
+  {
+    "id": "ram_corsair_ddr5",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\ram_corsair_ddr5_r003.glb",
+    "expected": "156d642a9a1090d7e6e2b20a2ca6d3216b9214a9320192919a55e05e3e04257c",
+    "actual": "156d642a9a1090d7e6e2b20a2ca6d3216b9214a9320192919a55e05e3e04257c",
+    "pass": true
+  },
+  {
+    "id": "ram_corsair_ddr5",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\ram_corsair_ddr5_r003.blend",
+    "expected": "56bcbfdd18558fd3b28bef5f7ad47914107777321a82bc68925a88bb04b6a6c0",
+    "actual": "56bcbfdd18558fd3b28bef5f7ad47914107777321a82bc68925a88bb04b6a6c0",
+    "pass": true
+  },
+  {
+    "id": "ram_kingston_ddr4",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\ram_kingston_ddr4_r003.glb",
+    "expected": "7d83ee9b27b882edcc8b0c57cf328920d19894335eef51423a6467c2a860acd3",
+    "actual": "7d83ee9b27b882edcc8b0c57cf328920d19894335eef51423a6467c2a860acd3",
+    "pass": true
+  },
+  {
+    "id": "ram_kingston_ddr4",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\ram_kingston_ddr4_r003.blend",
+    "expected": "3abeb3c8de96aa8ddf93dbf8204ee06e87046e70c01fef035c00b1c23dd6071c",
+    "actual": "3abeb3c8de96aa8ddf93dbf8204ee06e87046e70c01fef035c00b1c23dd6071c",
+    "pass": true
+  },
+  {
+    "id": "ssd_990pro",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\ssd_990pro_r003.glb",
+    "expected": "87116b9092a7bb3a1ac72bedb00600681fb49332c56bca77e5aa9bdbd6fe4484",
+    "actual": "87116b9092a7bb3a1ac72bedb00600681fb49332c56bca77e5aa9bdbd6fe4484",
+    "pass": true
+  },
+  {
+    "id": "ssd_990pro",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\ssd_990pro_r003.blend",
+    "expected": "c2e0cc30665be99319d57a22931a63d715a4907ad769b1a1e22cfd431b7d64eb",
+    "actual": "c2e0cc30665be99319d57a22931a63d715a4907ad769b1a1e22cfd431b7d64eb",
+    "pass": true
+  },
+  {
+    "id": "ssd_sn770",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\ssd_sn770_r003.glb",
+    "expected": "5cb611e350773bdffbab518f32a14aba7ff697f01f09c24b09101893add9995a",
+    "actual": "5cb611e350773bdffbab518f32a14aba7ff697f01f09c24b09101893add9995a",
+    "pass": true
+  },
+  {
+    "id": "ssd_sn770",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\Blender\\ssd_sn770_r003.blend",
+    "expected": "deceaad946b8ff8ed9e7d34f90366a16da8c7e918eb16afbabee0d44b22001b7",
+    "actual": "deceaad946b8ff8ed9e7d34f90366a16da8c7e918eb16afbabee0d44b22001b7",
+    "pass": true
+  },
+  {
+    "id": "cooler_le520_radiator",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\cooler_le520_radiator_v07_r002.glb",
+    "expected": "5b6081f4b9510b36485b00d6ae9cc1c8b2d4f6d219e0843b5250fa77d53770ea",
+    "actual": "5b6081f4b9510b36485b00d6ae9cc1c8b2d4f6d219e0843b5250fa77d53770ea",
+    "pass": true
+  },
+  {
+    "id": "cooler_le520_radiator",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\Blender\\cooler_le520_radiator_v07_r002.blend",
+    "expected": "a29aff9a649b3807ad8230bfd258d2168a88d2e525a12fab70f4b4805e1598f5",
+    "actual": "a29aff9a649b3807ad8230bfd258d2168a88d2e525a12fab70f4b4805e1598f5",
+    "pass": true
+  },
+  {
+    "id": "case_lancool_216_aio",
+    "kind": "glb",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\case_lancool_216_aio_v07_r001.glb",
+    "expected": "b1345855c5b944e4ae3173811dbb764c77f626982795d55525c749e7560d3920",
+    "actual": "b1345855c5b944e4ae3173811dbb764c77f626982795d55525c749e7560d3920",
+    "pass": true
+  },
+  {
+    "id": "case_lancool_216_aio",
+    "kind": "blend",
+    "path": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\Blender\\case_lancool_216_aio_v07_r001.blend",
+    "expected": "990a97533281bbb889b34cc9a68c7bbe32c0a6ecfe819327e82c9e1b1802a72d",
+    "actual": "990a97533281bbb889b34cc9a68c7bbe32c0a6ecfe819327e82c9e1b1802a72d",
+    "pass": true
+  }
+]

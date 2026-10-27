@@ -1,0 +1,146 @@
+[
+  {
+    "name": "CASE\ncase lancool 216\ncase_lancool_216",
+    "dimensions": "235.00 × 491.70 × 481.40 mm"
+  },
+  {
+    "name": "CASE\nCooler Master NR200P (original)\ncase_nr200p",
+    "dimensions": "185.00 × 292.00 × 376.50 mm"
+  },
+  {
+    "name": "COOLER\ncooler ax120\ncooler_ax120",
+    "dimensions": "148.00 × 120.00 × 98.00 mm"
+  },
+  {
+    "name": "COOLER\nIntel Laminar RM1\ncooler_laminar",
+    "dimensions": "47.80 × 98.00 × 98.00 mm"
+  },
+  {
+    "name": "COOLER\ncooler le520\ncooler_le520",
+    "dimensions": "52.20 × 87.00 × 98.00 mm"
+  },
+  {
+    "name": "COOLER\ncooler u12s redux\ncooler_u12s_redux",
+    "dimensions": "158.00 × 125.00 × 93.55 mm"
+  },
+  {
+    "name": "CPU\nIntel Core i5-14600K\ncpu_i5_14600k",
+    "dimensions": "4.28 × 45.00 × 37.50 mm"
+  },
+  {
+    "name": "CPU\nIntel Core i9-14900K\ncpu_i9_14900k",
+    "dimensions": "4.28 × 45.00 × 37.50 mm"
+  },
+  {
+    "name": "CPU\nAMD Ryzen 5 5600X\ncpu_r5_5600x",
+    "dimensions": "6.34 × 40.00 × 40.00 mm"
+  },
+  {
+    "name": "CPU\nAMD Ryzen 7 7800X3D\ncpu_r7_7800x3d",
+    "dimensions": "4.28 × 40.00 × 40.00 mm"
+  },
+  {
+    "name": "GPU\nNVIDIA RTX 4070 SUPER Founders Edition\ngpu_rtx4070s",
+    "dimensions": "137.55 × 41.90 × 251.50 mm"
+  },
+  {
+    "name": "GPU\nNVIDIA RTX 4090 Founders Edition\ngpu_rtx4090",
+    "dimensions": "145.00 × 62.90 × 311.50 mm"
+  },
+  {
+    "name": "GPU\nAMD Radeon RX 7800 XT reference\ngpu_rx7800xt",
+    "dimensions": "137.55 × 51.80 × 274.50 mm"
+  },
+  {
+    "name": "MB\nROG STRIX B650-A\nmb_asus_b650a",
+    "dimensions": "39.64 × 305.00 × 246.50 mm"
+  },
+  {
+    "name": "MB\nB550M DS3H\nmb_gigabyte_b550m",
+    "dimensions": "35.94 × 244.00 × 246.00 mm"
+  },
+  {
+    "name": "MB\nPRO Z790-P WIFI\nmb_msi_z790p",
+    "dimensions": "39.64 × 305.00 × 246.50 mm"
+  },
+  {
+    "name": "PSU\nSEASONIC FOCUS GX-1000 (FX)\npsu_focus1000",
+    "dimensions": "150.17 × 88.34 × 140.57 mm"
+  },
+  {
+    "name": "PSU\nCORSAIR RM650e ATX 3.1\npsu_rm650e",
+    "dimensions": "150.83 × 87.63 × 140.57 mm"
+  },
+  {
+    "name": "PSU\nCORSAIR RM850x (2018)\npsu_rm850x",
+    "dimensions": "150.15 × 87.63 × 160.57 mm"
+  },
+  {
+    "name": "RAM\nCORSAIR VENGEANCE RGB\nram_corsair_ddr5",
+    "dimensions": "44.00 × 135.00 × 26.25 mm"
+  },
+  {
+    "name": "RAM\nKINGSTON FURY BEAST\nram_kingston_ddr4",
+    "dimensions": "34.10 × 133.35 × 24.51 mm"
+  },
+  {
+    "name": "SSD\nSAMSUNG 990 PRO 2TB\nssd_990pro",
+    "dimensions": "2.37 × 22.00 × 80.00 mm"
+  },
+  {
+    "name": "SSD\nWD_BLACK SN770 1TB\nssd_sn770",
+    "dimensions": "2.45 × 22.00 × 80.00 mm"
+  },
+  {
+    "name": "SUPPORTING ASSET\ncooler le520 radiator\ncooler_le520_radiator",
+    "dimensions": "120.00 × 53.64 × 292.00 mm"
+  },
+  {
+    "name": "SUPPORTING ASSET\ncase lancool 216 aio\ncase_lancool_216_aio",
+    "dimensions": "235.00 × 491.70 × 481.40 mm"
+  },
+  {
+    "name": "MB\nB550I AORUS PRO AX (rev. 1.0)\nmb_b550i_aorus",
+    "dimensions": "46.30 × 171.50 × 184.00 mm"
+  },
+  {
+    "name": "PSU\nCorsair SF750 (2024)\npsu_sf750",
+    "dimensions": "125.11 × 63.50 × 106.00 mm"
+  },
+  {
+    "name": "PLUG\nplug_atx24\nplug_atx24",
+    "dimensions": "17.00 × 12.50 × 51.00 mm"
+  },
+  {
+    "name": "PLUG\nplug_eps8\nplug_eps8",
+    "dimensions": "17.00 × 12.50 × 21.00 mm"
+  },
+  {
+    "name": "PLUG\nplug_pcie8\nplug_pcie8",
+    "dimensions": "17.00 × 12.50 × 21.00 mm"
+  },
+  {
+    "name": "PLUG\nplug_gpu16\nplug_gpu16",
+    "dimensions": "17.00 × 12.50 × 32.00 mm"
+  },
+  {
+    "name": "PLUG\nplug_fan4\nplug_fan4",
+    "dimensions": "17.00 × 12.50 × 10.00 mm"
+  },
+  {
+    "name": "PLUG\nplug_front2\nplug_front2",
+    "dimensions": "17.00 × 12.50 × 7.00 mm"
+  },
+  {
+    "name": "SCREW\nscrew_m3\nscrew_m3",
+    "dimensions": "7.35 × 6.00 × 6.00 mm"
+  },
+  {
+    "name": "PASTE\npaste_tool\npaste_tool",
+    "dimensions": "87.00 × 16.00 × 16.00 mm"
+  },
+  {
+    "name": "CPU\nIntel Core i5-14400\ncpu_i5_14400",
+    "dimensions": "4.28 × 45.00 × 37.50 mm"
+  }
+]

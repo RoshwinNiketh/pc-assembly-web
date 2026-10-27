@@ -1,0 +1,8 @@
+import fs from 'node:fs/promises';import path from 'node:path';import crypto from 'node:crypto';
+const project=process.cwd();
+for(const name of ['update-scripts.mjs','refine-export.py','harden-app.py','refine-domain.py','refine-fasteners.mjs','refine-transforms.mjs','finish-interface.mjs','finish-asset-details.py','finish-case-access.mjs','annotate-ports.mjs','update-thumbnail-skip.py','fix-encoding.py','check-export.mjs']){const file=path.resolve(project,'scripts',name);if(!file.startsWith(path.join(project,'scripts')+path.sep))throw Error('Outside workspace');await fs.unlink(file).catch(e=>{if(e.code!=='ENOENT')throw e});}
+const manifest=JSON.parse(await fs.readFile('assets-src/web-delivery.json','utf8'));const digest=b=>crypto.createHash('sha256').update(b).digest('hex');const report=[];
+for(const a of manifest.assets){const bytes=await fs.readFile(a.source),blend=await fs.readFile(a.blend);const gltf=JSON.parse(bytes.subarray(20,20+bytes.readUInt32LE(12)).toString());const names=new Set(gltf.nodes.map(n=>n.name));const missing=a.anchors.filter(n=>!names.has(n.node)).map(n=>n.node);const pass=digest(bytes)===a.sha256&&digest(blend)===a.blendSha256&&!missing.length;if(!pass)throw Error('Final asset failed '+a.id);report.push({id:a.id,sha256:a.sha256,blendSha256:a.blendSha256,bytes:bytes.length,missingAnchors:missing,pass});}
+await fs.writeFile('assets-src/reports/web-integrity-final.json',JSON.stringify(report,null,2));
+for(const file of ['README.md','ASSET_AUDIT.md','docs/VALIDATION.md']){const text=await fs.readFile(file,'utf8');await fs.writeFile(file,text.trimEnd()+'\n');}
+console.log(`Final integrity: ${report.length} web GLBs and Blender sources verified.`);

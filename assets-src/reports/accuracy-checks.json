@@ -1,0 +1,270 @@
+[
+  {
+    "asset": "case_lancool_216",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "case_nr200p",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cooler_ax120",
+    "check": "heatsink/fan body excluding optional mounting kits",
+    "measured_mm": [
+      148.00000190734863,
+      119.99999731779099,
+      71.000000461936
+    ],
+    "expected_mm": [
+      148,
+      120,
+      71
+    ],
+    "tolerance_mm": 2,
+    "pass": true
+  },
+  {
+    "asset": "cooler_ax120",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cooler_laminar",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cooler_le520",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cooler_u12s_redux",
+    "check": "heatsink/fan body excluding optional mounting kits",
+    "measured_mm": [
+      158.00000727176666,
+      125.0,
+      70.00000029802322
+    ],
+    "expected_mm": [
+      158,
+      125,
+      71
+    ],
+    "tolerance_mm": 2,
+    "pass": true
+  },
+  {
+    "asset": "cooler_u12s_redux",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cpu_i5_14600k",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cpu_i9_14900k",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cpu_r5_5600x",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cpu_r7_7800x3d",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "gpu_rtx4070s",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "gpu_rtx4090",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "gpu_rx7800xt",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "mb_asus_b650a",
+    "check": "PCB nominal outline",
+    "measured_mm": [
+      305.0000071525574,
+      244.00000274181366
+    ],
+    "expected_mm": [
+      305,
+      244
+    ],
+    "tolerance_mm": 0.5,
+    "pass": true
+  },
+  {
+    "asset": "mb_asus_b650a",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "mb_gigabyte_b550m",
+    "check": "PCB nominal outline",
+    "measured_mm": [
+      244.00000274181366,
+      244.00000274181366
+    ],
+    "expected_mm": [
+      244,
+      244
+    ],
+    "tolerance_mm": 0.5,
+    "pass": true
+  },
+  {
+    "asset": "mb_gigabyte_b550m",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "mb_msi_z790p",
+    "check": "PCB nominal outline",
+    "measured_mm": [
+      305.0000071525574,
+      244.00000274181366
+    ],
+    "expected_mm": [
+      305,
+      244
+    ],
+    "tolerance_mm": 0.5,
+    "pass": true
+  },
+  {
+    "asset": "mb_msi_z790p",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "psu_focus1000",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "psu_rm650e",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "psu_rm850x",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "ram_corsair_ddr5",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "ram_kingston_ddr4",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "ssd_990pro",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "ssd_sn770",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cooler_le520_radiator",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "case_lancool_216_aio",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "mb_b550i_aorus",
+    "check": "PCB nominal outline",
+    "measured_mm": [
+      170.00000178813934,
+      170.00000178813934
+    ],
+    "expected_mm": [
+      170,
+      170
+    ],
+    "tolerance_mm": 0.5,
+    "pass": true
+  },
+  {
+    "asset": "mb_b550i_aorus",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "psu_sf750",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "plug_atx24",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "plug_eps8",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "plug_pcie8",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "plug_gpu16",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "plug_fan4",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "plug_front2",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "screw_m3",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "paste_tool",
+    "check": "editable Blender reopen",
+    "pass": true
+  },
+  {
+    "asset": "cpu_i5_14400",
+    "check": "editable Blender reopen",
+    "pass": true
+  }
+]

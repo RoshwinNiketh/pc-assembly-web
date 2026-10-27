@@ -1,0 +1,1995 @@
+
+PAGE 1
+B550M DS3H AC
+B550M DS3H AC-Y1
+B550M DS3H
+User's Manual
+Rev. 1301
+B550M DS3H AC(-Y1) B550M DS3H
+For more product details, please visit GIGABYTE's website.
+GIGABYTE will reduce paper use in order to fulfill the responsibilities of a global citizen. Also, to
+reduce the impacts on global warming, the packaging materials of this product are recyclable and
+reusable. GIGABYTE works with you to protect the environment.
+
+PAGE 2
+Copyright
+© 2022 GIGA-BYTE TECHNOLOGY CO., LTD. All rights reserved.
+The trademarks mentioned in this manual are legally registered to their respective owners.
+Disclaimer
+Information in this manual is protected by copyright laws and is the property of GIGABYTE.
+Changes to the specifications and features in this manual may be made by GIGABYTE without
+prior notice. No part of this manual may be reproduced, copied, translated, transmitted, or
+published in any form or by any means without GIGABYTE's prior written permission.
+ In order to assist in the use of this product, carefully read the User's Manual.
+ For product-related information, check on our website at: https://www.gigabyte.com
+Identifying Your Motherboard Revision
+The revision number on your motherboard looks like this: "REV: X.X." For example, "REV: 1.0"
+means the revision of the motherboard is 1.0. Check your motherboard revision before updating
+motherboard BIOS, drivers, or when looking for technical information.
+Example:
+
+PAGE 3
+Table of Contents
+B550M DS3H AC(-Y1)/B550M DS3H Motherboard Layout .............................................4
+Chapter 1 Hardware Installation .....................................................................................5
+1-1 Installation Precautions ....................................................................................5
+1-2 Product Specifications ......................................................................................6
+1-3 Installing the CPU ............................................................................................9
+1-4 Installing the Memory .......................................................................................9
+1-5 Installing an Expansion Card .........................................................................10
+1-6 Back Panel Connectors ..................................................................................10
+1-7 Internal Connectors ........................................................................................12
+Chapter 2 BIOS Setup ..................................................................................................20
+2-1 Startup Screen ...............................................................................................20
+2-2 The Main Menu ..............................................................................................21
+2-3 Favorites (F11) ...............................................................................................22
+2-4 Tweaker ..........................................................................................................23
+2-5 Settings ..........................................................................................................26
+2-6 System Info. ...................................................................................................32
+2-7 Boot ................................................................................................................33
+2-8 Save & Exit .....................................................................................................36
+Chapter 3 Appendix ......................................................................................................37
+3-1 Configuring a RAID Set ..................................................................................37
+3-2 Drivers Installation ..........................................................................................39
+Regulatory Notices ....................................................................................................40
+Contact Us ................................................................................................................43
+- 3 -
+
+PAGE 4
+B550M DS3H AC(-Y1)/B550M DS3H Motherboard Layout
+CPU_FAN
+KB_MS_USB
+SYS_FAN1
+LED_CPU
+Box Contents
+5 B550M DS3H AC, B550M DS3H AC-Y1 or B550M DS3H motherboard
+5 User's Manual 5 Two SATA cables
+5 Two antennas (Note 1) 5 I/O Shield
+* The box contents above are for reference only and the actual items shall depend on the product package you obtain.
+The box contents are subject to change without notice.
+(Note 1) Only for B550M DS3H AC and B550M DS3H AC-Y1.
+(Note 2) Only for B550M DS3H AC-Y1.
+- 4 -
+XTA
+2C_DEL 2DEL_D
+AUDIO
+B550M DS3H (AC)
+1A_4RDD 2B_4RDD
+ATX_12V
+Socket AM4
+DVI
+HDMI
+U32_1
+M2_WIFI (Note 1)
+USB_LAN
+BAT
+U32_2
+M_BIOS
+PCIEX16
+Realtek® GbE
+LAN PCIEX1 AMD
+B550
+iTE® CODEC Super I/O
+CLR_CMOS
+QFLED
+COM F_U32 SYS_FAN2
+F_USB1 F_PANEL QFLASH_PLUS
+UPC_A2M
+BS_B2M
+110 80 60 42
+80 60 42
+2A_4RDD 1B_4RDD
+3ATAS 3
+2
+1
+0 PCIEX4
+D_LED1
+F_AUDIO LED_C1 TPM
+)2
+etoN(
+1Y
+
+PAGE 5
+Chapter 1 Hardware Installation
+1-1 Installation Precautions
+The motherboard contains numerous delicate electronic circuits and components which can become
+damaged as a result of electrostatic discharge (ESD). Prior to installation, carefully read the user's
+manual and follow these procedures:
+• Prior to installation, make sure the chassis is suitable for the motherboard.
+• Prior to installation, do not remove or break motherboard S/N (Serial Number) sticker or
+warranty sticker provided by your dealer. These stickers are required for warranty validation.
+• Always remove the AC power by unplugging the power cord from the power outlet before
+installing or removing the motherboard or other hardware components.
+• When connecting hardware components to the internal connectors on the motherboard, make
+sure they are connected tightly and securely.
+• When handling the motherboard, avoid touching any metal leads or connectors.
+• It is best to wear an electrostatic discharge (ESD) wrist strap when handling electronic
+components such as a motherboard, CPU or memory. If you do not have an ESD wrist strap,
+keep your hands dry and first touch a metal object to eliminate static electricity.
+• Prior to installing the motherboard, please have it on top of an antistatic pad or within an
+electrostatic shielding container.
+• Before connecting or unplugging the power supply cable from the motherboard, make sure
+the power supply has been turned off.
+• Before turning on the power, make sure the power supply voltage has been set according to
+the local voltage standard.
+• Before using the product, please verify that all cables and power connectors of your hardware
+components are connected.
+• To prevent damage to the motherboard, do not allow screws to come in contact with the
+motherboard circuit or its components.
+• Make sure there are no leftover screws or metal components placed on the motherboard or
+within the computer casing.
+• Do not place the computer system on an uneven surface.
+• Do not place the computer system in a high-temperature or wet environment.
+• Turning on the computer power during the installation process can lead to damage to system
+components as well as physical harm to the user.
+• If you are uncertain about any installation steps or have a problem related to the use of the
+product, please consult a certified computer technician.
+• If you use an adapter, extension power cable, or power strip, ensure to consult with its installation
+and/or grounding instructions.
+- 5 -
+
+PAGE 6
+1-2 Product Specifications
+CPU  AMD Socket AM4, support for:
+3rd Generation AMD Ryzen™ processors/
+3rd Generation AMD Ryzen™ with Radeon™ Graphics processors
+(Go to GIGABYTE's website for the latest CPU support list.)
+Chipset  AMD B550
+Memory  4 x DDR4 DIMM sockets supporting up to 128 GB (32 GB single DIMM capacity)
+of system memory
+ Support for DDR4 3200/2933/2667/2400/2133 MHz memory modules
+ Dual channel memory architecture
+ Support for ECC Un-buffered DIMM 1Rx8/2Rx8 memory modules
+ Support for non-ECC Un-buffered DIMM 1Rx8/2Rx8/1Rx16 memory modules
+ Support for Extreme Memory Profile (XMP) memory modules
+(Go to GIGABYTE's website for the latest supported memory speeds and memory
+modules.)
+Onboard  Integrated in the 3rd Generation AMD Ryzen™ with Radeon™ Graphics processors:
+Graphics - 1 x DVI-D port, supporting a maximum resolution of 1920x1200@60 Hz
+* The DVI-D port does not support D-Sub connection by adapter.
+- 1 x HDMI port, supporting a maximum resolution of 4096x2160@60 Hz
+* Support for HDMI 2.1 version, HDCP 2.3, and HDR.
+ Maximum shared memory of 16 GB
+Audio  Realtek® Audio CODEC
+ High Definition Audio
+ 2/4/5.1/7.1-channel
+* To configure 7.1-channel audio, you need to open the audio software and select
+Device advanced settings > Playback Device to change the default setting first.
+Please visit GIGABYTE's website for details on configuring the audio software.
+LAN  Realtek® GbE LAN chip (1000 Mbit/100 Mbit)
+Wireless  Wi-Fi module
+Communication - WIFI 802.11a/b/g/n/ac, supporting 2.4/5 GHz Dual-Band
+Module (Note) - BLUETOOTH 4.2
+- Support for 11ac wireless standard and up to 433 Mbps data rate
+* Actual data rate may vary depending on environment and equipment.
+Expansion Slots  1 x PCI Express x16 slot (PCIEX16), integrated in the CPU:
+- 3rd Generation AMD Ryzen™ processors support PCIe 4.0 x16 mode
+- 3rd Generation AMD Ryzen™ with Radeon™ Graphics processors support
+PCIe 3.0 x16 mode
+* For optimum performance, if only one PCI Express graphics card is to be installed,
+be sure to install it in the PCIEX16 slot.
+ 1 x PCI Express x16 slot (PCIEX4), integrated in the Chipset:
+- Supporting PCIe 3.0 x4 mode
+ 1 x PCI Express x1 slot (PCIEX1), integrated in the Chipset:
+- Supporting PCIe 3.0 x1 mode
+(Note) Only for B550M DS3H AC and B550M DS3H AC-Y1.
+- 6 -
+
+PAGE 7
+Storage Interface  1 x M.2 connector (M2A_CPU), integrated in the CPU, supporting Socket 3, M key,
+type 2242/2260/2280/22110 SSDs:
+- 3rd Generation AMD Ryzen™ processors support SATA and PCIe 4.0 x4/x2 SSDs
+- 3rd Generation AMD Ryzen™ with Radeon™ Graphics processors support
+SATA and PCIe 3.0 x4/x2 SSDs
+ 1 x M.2 connector (M2B_SB), integrated in the Chipset, supporting Socket 3,
+M key, type 2242/2260/2280 SSDs:
+- Supporting SATA and PCIe 3.0 x2 SSDs
+ 4 x SATA 6Gb/s connectors, integrated in the Chipset:
+- Support for RAID 0, RAID 1, and RAID 10
+USB  CPU:
+- 4 x USB 3.2 Gen 1 ports on the back panel
+ Chipset:
+- 2 x USB 3.2 Gen 1 ports available through the internal USB header
+- 6 x USB 2.0/1.1 ports (4 ports on the back panel, 2 ports available through
+the internal USB header)
+Internal  1 x 24-pin ATX main power connector
+Connectors  1 x 8-pin ATX 12V power connector
+ 1 x CPU fan header
+ 2 x system fan headers
+ 2 x addressable LED strip headers
+ 2 x RGB LED strip headers
+ 1 x CPU cooler LED strip/RGB LED strip header
+ 2 x M.2 Socket 3 connectors
+ 4 x SATA 6Gb/s connectors
+ 1 x front panel header
+ 1 x front panel audio header
+ 1 x USB 3.2 Gen 1 header
+ 1 x USB 2.0/1.1 header
+ 1 x Trusted Platform Module (TPM) header (2x6 pin, for the GC-TPM2.0_S
+module only)
+ 1 x serial port header
+ 1 x Clear CMOS jumper
+ 1 x Q-Flash Plus button
+Back Panel  1 x PS/2 keyboard/mouse port
+Connectors  1 x DVI-D port
+ 2 x SMA antenna connectors (Note)
+ 1 x HDMI port
+ 4 x USB 3.2 Gen 1 ports
+ 4 x USB 2.0/1.1 ports
+ 1 x RJ-45 port
+ 3 x audio jacks
+I/O Controller  iTE® I/O Controller Chip
+(Note) Only for B550M DS3H AC and B550M DS3H AC-Y1.
+- 7 -
+
+PAGE 8
+Hardware  Voltage detection
+Monitor  Temperature detection
+ Fan speed detection
+ Overheating warning
+ Fan fail warning
+ Fan speed control
+* Whether the fan speed control function is supported will depend on the cooler you
+install.
+BIOS  1 x 256 Mbit flash
+ Use of licensed AMI UEFI BIOS
+ PnP 1.0a, DMI 2.7, WfM 2.0, SM BIOS 2.7, ACPI 5.0
+Unique Features  Support for APP Center
+* Available applications in APP Center may vary by motherboard model. Supported
+functions of each application may also vary depending on motherboard specifications.
+- @BIOS
+- EasyTune
+- ON/OFF Charge
+- RGB Fusion
+- Smart Backup
+- System Information Viewer
+ Support for Q-Flash Plus
+ Support for Q-Flash
+ Support for Xpress Install
+Bundled  Norton® Internet Security (OEM version)
+Software  LAN bandwidth management software
+Operating  Support for Windows 11 64-bit
+System  Support for Windows 10 64-bit
+Form Factor  Micro ATX Form Factor; 24.4cm x 24.4cm
+* GIGABYTE reserves the right to make any changes to the product specifications and product-related information without
+prior notice.
+B550M DS3H AC(-Y1) B550M DS3H
+Please visit GIGABYTE's website for support lists of CPU, memory
+modules, SSDs, and M.2 devices.
+Please visit the SERVICE/SUPPORT\Utility page on GIGABYTE's website to download the
+latest version of apps.
+- 8 -
+
+PAGE 9
+1-3 Installing the CPU
+Read the following guidelines before you begin to install the CPU:
+• Make sure that the motherboard supports the CPU.
+(Go to GIGABYTE's website for the latest CPU support list.)
+• Always turn off the computer and unplug the power cord from the power outlet before installing the CPU
+to prevent hardware damage.
+• Locate the pin one of the CPU. The CPU cannot be inserted if oriented incorrectly.
+• Apply an even and thin layer of thermal grease on the surface of the CPU.
+• Do not turn on the computer if the CPU cooler is not installed, otherwise overheating and damage of
+the CPU may occur.
+• Set the CPU host frequency in accordance with the CPU specifications. It is not recommended that
+the system bus frequency be set beyond hardware specifications since it does not meet the standard
+requirements for the peripherals. If you wish to set the frequency beyond the standard specifications, please
+do so according to your hardware specifications including the CPU, graphics card, memory, hard drive, etc.
+Installing the CPU
+Completely lift up the CPU socket locking lever. Locate the pin one (denoted by a small triangle) of the CPU socket
+and the CPU. Once the CPU is positioned into its socket, place one finger down on the middle of the CPU, lowering
+the locking lever and latching it into the fully locked position.
+A Small Triangle
+Ma O rk n in e g o D f t e h n e o S te o s c P ke in t AM4 Socket Markin A g S D m e a n l o l t T e r s ia C n P gl U e AM4 CPU
+Pin One
+1-4 Installing the Memory
+Read the following guidelines before you begin to install the memory:
+• Make sure that the motherboard supports the memory. It is recommended that memory of the same
+capacity, brand, speed, and chips be used.
+(Go to GIGABYTE's website for the latest supported memory speeds and memory modules.)
+• Always turn off the computer and unplug the power cord from the power outlet before installing the memory
+to prevent hardware damage.
+• Memory modules have a foolproof design. A memory module can be installed in only one direction. If you
+are unable to insert the memory, switch the direction.
+Dual Channel Memory Configuration
+This motherboard provides four memory sockets and supports Dual Channel Technology. After the memory is installed,
+the BIOS will automatically detect the specifications and capacity of the memory. Enabling Dual Channel memory mode
+will double the original memory bandwidth.
+The four memory sockets are divided into two channels and each channel has two memory sockets as following:
+ Channel A: DDR4_A1, DDR4_A2
+ Channel B: DDR4_B1, DDR4_B2
+Please visit GIGABYTE's website for details on hardware installation.
+- 9 -
+
+PAGE 10
+Recommanded Dual Channel Memory Configuration:
+DDR4_A1 DDR4_A2 DDR4_B1 DDR4_B2
+2 Modules - - DS/SS - - DS/SS
+4 Modules DS/SS DS/SS DS/SS DS/SS
+(SS=Single-Sided, DS=Double-Sided, "- -"=No Memory)
+Due to CPU limitations, read the following guidelines before installing the memory in Dual Channel mode.
+1. Dual Channel mode cannot be enabled if only one memory module is installed.
+2. When enabling Dual Channel mode with two or four memory modules, it is recommended that memory
+of the same capacity, brand, speed, and chips be used.
+1-5 Installing an Expansion Card
+Read the following guidelines before you begin to install an expansion card:
+• Make sure the motherboard supports the expansion card. Carefully read the manual that came
+with your expansion card.
+• Always turn off the computer and unplug the power cord from the power outlet before installing an
+expansion card to prevent hardware damage.
+1-6 Back Panel Connectors
+USB 2.0/1.1 Port
+The USB port supports the USB 2.0/1.1 specification. Use this port for USB devices.
+PS/2 Keyboard/Mouse Port
+Use this port to connect a PS/2 mouse or keyboard.
+DVI-D Port (Note 1) (Note 2)
+The DVI-D port conforms to the DVI-D specification and supports a maximum resolution of 1920x1200@60 Hz
+(the actual resolutions supported depend on the monitor being used). Connect a monitor that supports
+DVI-D connection to this port.
+USB 3.2 Gen 1 Port
+The USB 3.2 Gen 1 port supports the USB 3.2 Gen 1 specification and is compatible to the USB 2.0
+specification. Use this port for USB devices.
+HDMI Port (Note 1)
+The HDMI port is HDCP 2.3 compliant and supports Dolby TrueHD and DTS
+HD Master Audio formats. It also supports up to 192KHz/24bit 7.1-channel
+LPCM audio output. You can use this port to connect your HDMI-supported monitor. The maximum
+supported resolution is 4096x2160@60 Hz, but the actual resolutions supported are dependent on the
+monitor being used.
+After installing the HDMI device, make sure to set the default sound playback device to HDMI.
+(The item name may differ depending on your operating system.)
+• When removing the cable connected to a back panel connector, first remove the cable from
+your device and then remove it from the motherboard.
+• When removing the cable, pull it straight out from the connector. Do not rock it side to side to
+prevent an electrical short inside the cable connector.
+- 10 -
+
+PAGE 11
+SMA Antenna Connectors (Note 3)
+Use this connector to connect an antenna.
+Tighten the antennas to the antenna connectors and then aim the antennas correctly for better
+signal reception.
+RJ-45 LAN Port
+The Gigabit Ethernet LAN port provides Internet connection at up to 1 Gbps data rate. The following
+describes the states of the LAN port LEDs.
+Connection/ Connection/Speed LED: Activity LED:
+Speed LED Activity LED
+State Description State Description
+Orange 1 Gbps data rate Blinking Data transmission or receiving is occurring
+Green 100 Mbps data rate Off No data transmission or receiving is occurring
+LAN Port Off 10 Mbps data rate
+USB 3.2 Gen 1 Port (Q-Flash Plus Port)
+The USB 3.2 Gen 1 port supports the USB 3.2 Gen 1 specification and is compatible to the USB 2.0
+specification. Use this port for USB devices. Before using Q-Flash Plus (Note 4), make sure to insert the
+USB flash drive into this port first.
+Line In/Rear Speaker Out (Blue)
+The line in jack. Use this audio jack for line in devices such as an optical drive, walkman, etc.
+Line Out/Front Speaker Out (Green)
+The line out jack.
+Mic In/Center/Subwoofer Speaker Out (Pink)
+The Mic in jack.
+Audio Jack Configurations:
+Jack Headphone/ 4-channel 6-channel 7.1-channel
+2-channel
+Line In/Rear Speaker Out a a a
+Line Out/Front Speaker Out a a a a
+Mic In/Center/Subwoofer a a
+Speaker Out
+Front Panel Line Out/ a
+Side Speaker Out
+• The integrated HD (High Definition) audio provides jack retasking capability that allows the
+user to change the function for each jack through the audio driver.
+• To configure 7.1-channel audio, you need to open the audio software and select Device
+advanced settings > Playback Device to change the default setting first.
+Please visit GIGABYTE's website for details on configuring the audio software.
+(Note 1) For 3rd Generation AMD Ryzen™ with Radeon™ Graphics processors only.
+(Note 2) The DVI-D port does not support D-Sub connection by adapter.
+(Note 3) Only for B550M DS3H AC and B550M DS3H AC-Y1.
+(Note 4) To enable the Q-Flash Plus function please visit the "Unique Features" webpage of GIGABYTE's website.
+- 11 -
+
+PAGE 12
+1-7 Internal Connectors
+1 3 7
+5
+2
+16
+4
+6
+9
+9
+8
+10 7 5 15 14 13 12 17 11 4 18
+1) ATX_12V 10) F_AUDIO
+2) ATX 11) F_PANEL
+3) CPU_FAN 12) F_U32
+4) SYS_FAN1/SYS_FAN2 13) F_USB1
+5) D_LED1/D_LED2 14) COM
+6) LED_CPU 15) TPM
+7) LED_C1/LED_C2 16) BAT
+8) SATA3 0/1/2/3 17) CLR_CMOS
+9) M2A_CPU/M2B_SB 18) QFLASH_PLUS
+Read the following guidelines before connecting external devices:
+• First make sure your devices are compliant with the connectors you wish to connect.
+• Before installing the devices, be sure to turn off the devices and your computer. Unplug the power
+cord from the power outlet to prevent damage to the devices.
+• After installing the device and before turning on the computer, make sure the device cable has
+been securely attached to the connector on the motherboard.
+- 12 -
+
+PAGE 13
+(cid:71)(cid:46)(cid:81)(cid:66)(cid:79)(cid:70)(cid:77)
+(cid:71)(cid:46)(cid:81)(cid:66)(cid:79)(cid:70)(cid:77)
+DEBUG
+PORT
+DEBUG
+PORT
+(cid:71)(cid:46)(cid:81)(cid:66)(cid:71)(cid:79)(cid:46)(cid:70)(cid:81)(cid:77)(cid:66)(cid:79)(cid:70)(cid:77)
+1/2) ATX_12V/ATX (2x4 12V Power Connector and 2x12 Main Power Connector)
+With the use of the power connector, the power supply can supply enough stable power to all the components
+on the motherboard. Before connecting the power connector, first make sure the power supply is turned DEBUGD EBUG
+off and all devices are properly installed. The power connector possesses a foolproof design. Connect the PORTPORT
+power supply cable to the power connector in the correct orientation.
+The 12V power connector mainly supplies power to the CPU. If the 12V power connector is not connected,
+the computer will not start.
+To meet expansion requirements, it is recommended that a power supply that can withstand high
+power consumption be used (500W or greater). If a power supply is used that does not provide the
+required power, the result can lead to an unstable or unbootable system.
+ATX_12V:
+Pin No. Definition Pin No. Definition
+5 8 1 GND (Only for 2x4-pin 12V) 5 +12V (Only for 2x4-pin 12V)
+1 4 2 GND (Only for 2x4-pin 12V) 6 +12V (Only for 2x4-pin 12V)
+ATX_12V 3 GND 7 +12V
+4 GND 8 +12V
+ATX:
+12 24 Pin No. Definition Pin No. Definition
+1 3.3V 13 3.3V
+2 3.3V 14 -12V
+3 GND 15 GND
+4 +5V 16 PS_ON (soft On/Off)
+5 GND 17 GND
+6 +5V 18 GND
+7 GND 19 GND
+8 Power Good 20 NC
+9 5VSB (stand by +5V) 21 +5V
+10 +12V 22 +5V
+11 +12V (Only for 2x12-pin 23 +5V (Only for 2x12-pin ATX)
+1 13 ATX)
+12 3.3V (Only for 2x12-pin 24 GND (Only for 2x12-pin ATX)
+ATX)
+ATX
+3/4) CPU_FAN/SYS_FAN1/SYS_FAN2 (Fan Headers)
+All fan headers on this motherboard are 4-pin. Most fan headers possess a foolproof insertion design.
+When connecting a fan cable, be sure to connect it in the correct orientation (the black connector wire
+is the ground wire). The motherboard supports CPU fan speed control, which requires the use of a CPU
+fan with fan speed control design. For optimum heat dissipation, it is recommended that a system fan be
+installed inside the chassis.
+1 Pin No. Definition
+1 GND
+1 2 Voltage Speed Control
+CPU_FAN SYS_FAN2 3 Sense
+SYS_FAN1
+4 PWM Speed Control
+• Be sure to connect fan cables to the fan headers to prevent your CPU and system from
+overheating. Overheating may result in damage to the CPU or the system may hang.
+• These fan headers are not configuration jumper blocks. Do not place a jumper cap on the headers.
+(cid:77)(cid:70)(cid:79)(cid:66)(cid:81)(cid:46)(cid:71)
+GUBED TROP
+1
+- 13 -
+
+PAGE 14
+5) D_LED1/D_LED2 (Addressable LED Strip Headers)
+The headers can be used to connect a standard 5050 addressable LED strip, with maximum power rating
+of 5A (5V) and maximum number of 1000 LEDs.
+1 Pin No. Definition
+1 V (5V)
+1
+2 Data
+3 No Pin
+4 GND
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_F
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_F
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)_F
+03BSU_F
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)
+(cid:31)(cid:31)(cid:31)_B(cid:31)
+(cid:31)(cid:31)_S(cid:31)(cid:31)B
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)B(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)B(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_B(cid:31)S (cid:31)B(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)
+(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)
+(cid:31)(cid:31)_S(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)B(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) U(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) (cid:31)B(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+321
+(cid:31)(cid:31)(cid:31)
+123 (cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31) 123
+1 1
+(cid:31)(cid:31)(cid:31) 321
+1
+1
+(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)
+1
+2
+3
+(cid:31) (cid:31) (cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)B
+(cid:31)(cid:31)
+(cid:31)S_(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)B
+(cid:31)3(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+3
+(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)_(cid:31)
+(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)3BSU_F
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_
+(cid:31)(cid:31)(cid:31)S
+(cid:31)0(cid:31)_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)S
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)B_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)
+(cid:31)F(cid:31)(cid:31)_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)
+(cid:31)_B(cid:31)(cid:31)
+(cid:31)(cid:31)S_
+(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)0(cid:31)_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_
+(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_F(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_B(cid:31)(cid:31)
+(cid:31)(cid:31)B
+(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_
+(cid:31)(cid:31)(cid:31)S
+(cid:31)U(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)3_(cid:31)(cid:31)
+(cid:31)(cid:31)3(cid:31)03BSU_F
+(cid:31)(cid:31)3BSU_F
+(cid:31)(cid:31)(cid:31)
+(cid:31)_B(cid:31)(cid:31)
+B(cid:31)_0(cid:31)BSU
+(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)_B(cid:31)(cid:31)
+(cid:31)(cid:31)U
+F_USB30 F_(cid:31)U(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)B_(cid:31)(cid:31)(cid:31) (cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)B_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31) (cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)
+(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)U
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31) 321 321
+(cid:31)(cid:31)(cid:31)
+123
+(cid:31)(cid:31)(cid:31)
+1
+1
+(cid:31)(cid:31)(cid:31)
+123
+1
+1
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31)
+(cid:31) (cid:31) 3 2 1
+(cid:31)(cid:31)(cid:31)
+B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)_S(cid:31) (cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)3(cid:31) B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31) 3
+F_USB3(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)_(cid:31)0(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_B(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31)B_(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _S(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)0(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+D_LED1 D_LED2
+(cid:31)(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31)(cid:31)
+Connect your addressable LED strip to the header. The power pin
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(marked with a triangle on the plug) of the LED strip must be connected
+Addressable LED to Pin 1 of the addressable LED strip header. Incorrect connection may
+Strip
+lead to the damage of the LE(cid:31)D(cid:31)_3 s(cid:31)(cid:31)(cid:31)t(cid:31)r(cid:31)(cid:31)i(cid:31)p(cid:31)(cid:31).(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)
+1
+(cid:31)(cid:31)(cid:31) F_USB3(cid:31)(cid:31) F_USB30(cid:31)3(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31)
+U(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31) (cid:31)(cid:31)(cid:31)(cid:31) USB(cid:31)0_(cid:31)B
+6) LED_CPU (CPU Cooler LED Strip/RGB LED Strip Header) The header can be used to connect a CPU cooler LED strip or a standard 5050 RGB LED strip (12V/G/R/B),
+with maximum power rating of 2A (12V) and maximum length of 2m.
+Pin No. Definition
+1 12V
+1 2 G
+3 R
+4 B
+Connect the CPU cooler LED strip/RGB LED strip to the header. The
+RGB LED Strip power pin (marked with a triangle on the plug) of the LED strip must
+be connected to Pin 1 (12V) of this header. Incorrect connection may
+1 lead to the damage of the LED strip.
+12V
+For how to turn on/off the lights of the LED strip please visit the "Unique Features" webpage of
+GIGABYTE's website.
+Before installing the devices, be sure to turn off the devices and your computer. Unplug the power
+cord from the power outlet to prevent damage to the devices.
+(cid:77)(cid:70)(cid:79)(cid:66)(cid:81)(cid:46)(cid:71)
+GUBED
+TROP
+- 14 -
+
+PAGE 15
+(cid:71)(cid:46)(cid:81)(cid:66)(cid:79)(cid:70)(cid:77)
+DEB7U)G LED_C1/LED_C2 (RGB LED Strip Headers)
+POR T The headers can be used to connect a standard 5050 RGB LED strip (12V/G/R/B), with maximum power
+rating of 2A (12V) and maximum length of 2m.
+1 Pin No. Definition
+1 12V
+1
+2 G
+LED_C1 LED_C2 3 R
+4 B
+For how to turn on/off the lights of the LED strip please visit the "Unique Features" webpage of
+GIGABYTE's website.
+Before installing the devices, be sure to turn off the devices and your computer. Unplug the power
+cord from the power outlet to prevent damage to the devices.
+8) SATA3 0/1/2/3 (SATA 6Gb/s Connectors)
+The SATA connectors conform to SATA 6Gb/s standard and are compatible with SATA 3Gb/s and SATA
+1.5Gb/s standard. Each SATA connector supports a single SATA device. The SATA connectors support
+RAID 0, RAID 1, and RAID 10. Refer to Chapter 3, "Configuring a RAID Set," for instructions on configuring
+a RAID array.
+SATA3
+Pin No. Definition
+1 7 3
+1 GND
+2 TXP
+3 TXN
+1 7 4 GND
+2
+5 RXN
+1 7 1
+0 6 RXP
+1 7 7 GND
+TROP
+GUBED
+TROP
+GUBED
+TROP
+GUBED
+TROP
+GUBED
+(cid:77)(cid:70)(cid:79)(cid:66)(cid:81)(cid:46)(cid:71)
+(cid:77)(cid:70)(cid:79)(cid:66)(cid:81)(cid:46)(cid:71)
+(cid:77)(cid:70)(cid:79)(cid:66)(cid:81)(cid:46)(cid:71)
+(cid:77)(cid:70)(cid:79)(cid:66)(cid:81)(cid:46)(cid:71)
+(cid:77)(cid:70)(cid:79)(cid:66)(cid:81)(cid:46)(cid:71)
+GUBED
+TROP
+Connect your RGB LED strip to the header. The power pin (marked
+with a triangle on the plug) of the LED strip must be connected to Pin 1
+RGB
+LED Strip (12V) of this header. Incorrect connection may lead to the damage of
+the LED strip.
+1
+12V
+- 15 -
+
+PAGE 16
+F_USB30 F_(cid:31)U(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)B_(cid:31)(cid:31)(cid:31) (cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)B_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31) (cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)
+(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)U
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+9) M2A_CPU/M2B_SB (M.2 Socket 3 Connectors)
+The M.2 connectors support M.2 SATA SSDs or M.2 PCIe SSDs and support RAID configuration. Please
+note that an M.2 PCIe SSD cannot be used to create a RAID set either with an M.2 SATA SSD or a SATA
+hard drive. Refer to Chapter 3, "Configuring a RAID Set," for instructions on configuring a RAID array.
+Follow the steps below to correctly install an M.2 SSD in the M.2 connector.
+Step 1:
+Use a screw driver to unfasten the screw and standoff from the motherboard. Locate the proper mounting
+hole for the M.2 SSD to be installed and then screw the standoff first.
+Step 2:
+Slide the M.2 SSD into the connector at an angle.
+Step 3:
+Press the M.2 SSD down and then secure it with the screw.
+Select the proper hole for the M.2 SSD to be installed and refasten the screw and standoff.
+(cid:31)(cid:31)(cid:31) 321 321
+(cid:31)(cid:31)(cid:31)
+123
+(cid:31)(cid:31)(cid:31)
+1
+1
+(cid:31)(cid:31)(cid:31)
+123
+1
+1
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31)
+(cid:31) (cid:31) 3 2 1
+(cid:31)(cid:31)(cid:31)
+B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)_S(cid:31) (cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)3(cid:31) B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31) 3
+F_USB3(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+F_USB30 F_(cid:31)U(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)_(cid:31)0(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_B(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31)B_(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _S(cid:31)(cid:31)
+(cid:31)B_(cid:31)(cid:31)(cid:31) (cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)0(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+M2A_CPU
+S(cid:31)B_(cid:31)(cid:31)(cid:31) 110 80 60 42
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31) (cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)
+(cid:31)(cid:31)S_(cid:31)(cid:31) (cid:31)(cid:31)_3(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)U
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31) F_USB3(cid:31)(cid:31) F_USB30(cid:31)3(cid:31)(cid:31)
+(cid:31)(cid:31)B_(cid:31)
+U(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31) (cid:31)(cid:31)(cid:31)(cid:31) USB(cid:31)0_(cid:31)B
+(cid:31)(cid:31)(cid:31) 321 321
+(cid:31)(cid:31)(cid:31)
+123
+(cid:31)(cid:31)(cid:31)
+1
+1
+(cid:31)(cid:31)(cid:31)
+123
+1
+1
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31)
+(cid:31) (cid:31) 3 2 1
+(cid:31)(cid:31)(cid:31)
+B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)_S(cid:31) (cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)
+M2B_SB
+80 60 42
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)3(cid:31) B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31) 3
+F_USB3(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)_(cid:31)0(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_B(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+10) F_AUDIO (Front Panel Audio Header)
+(cid:31)(cid:31)_(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31)B_(cid:31) S(cid:31)(cid:31)(cid:31) _S(cid:31)(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) The front panel audio header supports High Definition audio (HD). You may connect your chassis front
+panel audio module to this header. Make sure the wire assignments of the module connector match the
+pin assignments of the motherboard header. Incorrect connection between the module connector and the
+motherboard header will make the device unable to work or even damage it.
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)P0(cid:31)i(cid:31)n(cid:31)(cid:31) (cid:31)(cid:31)N(cid:31)(cid:31)(cid:31)oF.(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)D(cid:31)(cid:31)efinition Pin No. Definition
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+1 MIC2_L 6 Sense
+9 1
+2 GND 7 FAUDIO_JD
+10 2
+3 MIC2_R 8 No Pin
+4 NC 9 LINE2_L
+(cid:31)(cid:31)(cid:31)
+5 LINE2_R 10 Sense
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+Some chassis provide a front panel audio module that has separated connectors on each wire
+instead of a single plug. For information about connecting the front panel audio module that has
+different wire assignments, please contact the chassis manufacturer.
+(cid:31)(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+- 16 -
+(cid:31)(cid:31)_3(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)
+(cid:31)(cid:31)(cid:31) F_USB3(cid:31)(cid:31) F_USB30(cid:31)3(cid:31)(cid:31)
+(cid:31)(cid:31)B_(cid:31)
+U(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31) (cid:31)(cid:31)(cid:31)(cid:31) USB(cid:31)0_(cid:31)B
+
+PAGE 17
+11) F_PANEL (Front Panel Header)
+Connect the power switch, reset switch, speaker, chassis intrusion switch/sensor and system status indicator
+on the chassis to this header according to the pin assignments below. Note the positive and negative pins
+before connecting the cables.
+• PLED/PWR_LED (Power LED):
+System Status LED Connects to the power status indicator
+S0 On on the chassis front panel. The LED is on
+S3/S4/S5 Off when the system is operating. The LED is
+off when the system is in S3/S4 sleep state
+or powered off (S5). • PW (Power Switch):
+Connects to the power switch on the chassis front panel. You may
+configure the way to turn off your system using the power switch
+(refer to Chapter 2, "BIOS Setup," "Settings\Platform Power," for more
+information).
+• SPEAK (Speaker):
+Connects to the speaker on the chassis front panel. The system reports
+system startup status by issuing a beep code. One single short beep
+will be heard if no problem is detected at system startup.
+• HD (Hard Drive Activity LED):
+Connects to the hard drive activity LED on the chassis front panel. The LED is on when the hard drive
+is reading or writing data.
+• RES (Reset Switch):
+Connects to the reset switch on the chassis front panel. Press the reset switch to restart the computer
+if the computer freezes and fails to perform a normal restart.
+• CI (Chassis Intrusion Header):
+Connects to the chassis intrusion switch/sensor on the chassis that can detect if the chassis cover has
+been removed. This function requires a chassis with a chassis intrusion switch/sensor.
+• NC: No connection.
+The front panel design may differ by chassis. A front panel module mainly consists of power switch,
+reset switch, power LED, hard drive activity LED, speaker and etc. When connecting your chassis
+front panel module to this header, make sure the wire assignments and the pin assignments are
+matched correctly.
++KAEPS -KAEPS
+Speaker
+CN CN
+2 20 1 19
+Hard Drive
+Activity LED
++DELP
++DH
+-DELP
+-DH
++WP
+-SER
+-WP
++SER
+-IC
++IC
+Power Switch
+F_USB30 F_(cid:31)U(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+Reset
+Switch
+Chassis Intrusion
+Header
+(cid:31)B_(cid:31)(cid:31)(cid:31) (cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)B_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31) (cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)
+(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)U (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31) 321 321
+(cid:31)(cid:31)(cid:31)
+123
+(cid:31)(cid:31)(cid:31)
+1
+1
+(cid:31)(cid:31)(cid:31)
+123
+1
+1
+Power LED
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31) (cid:31) (cid:31) 3 2 1
+(cid:31)(cid:31)(cid:31)
+Power LED
+B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)_S(cid:31) (cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)3(cid:31) B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31) (cid:31)(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31) 3
+F_USB3(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)_(cid:31)0(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_B(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31)B_(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _S(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)0(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_3(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)
+(cid:31)(cid:31)(cid:31) F_USB3(cid:31)(cid:31) F_USB30(cid:31)3(cid:31)(cid:31)
+(cid:31)(cid:31)B_(cid:31)
+U(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31) (cid:31)(cid:31)(cid:31)(cid:31) USB(cid:31)0_(cid:31)B
++DEL_RWP -DEL_RWP -DEL_RWP
+12) F_U32 (USB 3.2 Gen 1 Header)
+The header conforms to USB 3.2 Gen 1 and USB 2.0 specification and can provide two USB ports. For
+purchasing the optional 3.5" front panel that provides two USB 3.2 Gen 1 ports, please contact the local
+dealer.
+Pin No. Definition Pin No. Definition
+1 VBUS 11 D2+
+2 SSRX1- 12 D2-
+F_USB30 F_(cid:31)U3(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) SSRX1+ 13 GND F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) 4 GND 14 SSTX2+ (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+5 SSTX1- 15 SSTX2-
+6 SSTX1+ 16 GND
+7 GND 17 SSRX2+
+8 D1- 18 SSRX2-
+9 D1+ 19 VBUS 10 NC 20 No Pin
+(cid:31)B_(cid:31)(cid:31)(cid:31) (cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)B_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31) (cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)S
+(cid:31)(cid:31)
+(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)U
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31) 321 321
+(cid:31)(cid:31)(cid:31)
+123
+(cid:31)(cid:31)(cid:31)
+1
+1
+(cid:31)(cid:31)(cid:31)
+123
+1
+1
+1 10
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31) (cid:31) (cid:31) 3 2 1
+20 11 (cid:31)(cid:31)(cid:31)
+- 17 -
+B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)_S(cid:31) (cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)3(cid:31) B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31) 3
+F_USB3(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)_(cid:31)0(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_B(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31)B_(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _S(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)0(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_3(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)
+(cid:31)(cid:31)(cid:31) F_USB3(cid:31)(cid:31) F_USB30(cid:31)3(cid:31)(cid:31)
+(cid:31)(cid:31)B_(cid:31)
+U(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31) (cid:31)(cid:31)(cid:31)(cid:31) USB(cid:31)0_(cid:31)B
+
+PAGE 18
+F_USB30 F_(cid:31)U(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+13) F_USB1 (USB 2.0/1.1 Header)
+The header conforms to USB 2.0/1.1 specification. Each USB header can provide two USB ports via an
+optional USB bracket. For purchasing the optional USB bracket, please contact the local dealer.
+Pin No. Definition Pin No. Definition
+(cid:31)B_(cid:31)(cid:31)(cid:31) (cid:31)
+1 Power (5V) 6 USB DY+
+9 1 2 Power (5V) 7 GND
+10 2 3 USB DX- 8 GND
+4 USB DY- 9 No Pin
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) 5 USB DX+ B(cid:31)(cid:31)S_1(cid:31)(cid:31)0 NC
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+• Do not plug the IEEE 1394 bracket (2x5-pin) cable into the USB 2.0/1.1 header.
+• Prior to installing the USB bracket, be sure to turn off your computer and unplug the power cord
+fromS t(cid:31)hBe_(cid:31) (cid:31)p(cid:31)ower outlet to prevent damage to the USB bracket.
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31) (cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+14) COM (Serial Port Header)
+The COM head(cid:31)e(cid:31)(cid:31)r_ (cid:31)c(cid:31)(cid:31)San provide one serial port via an optional COM port cable. For purchasing the optional
+COM port cable(cid:31)(cid:31), please contact the local dealer.
+(cid:31)(cid:31)S_(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+Pin No. Definition Pin No. Definition
+1 NDCD- 6 NDSR-
+9 1
+10 (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)U2 2 NSIN 7 NRTS-
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) 3 NSOUT 8 NCTS-
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)B(cid:31)
+4 NDTR- 9 NRI-
+5 GND 10 No Pin
+15) TPM (Trusted Platform Module Header)
+You may connect a TPM (Trusted Platform Module) to this header.
+Pin No. Definition Pin No. Definition
+1 LAD0 7 LAD3
+2 VCC3 8 GND
+3 LAD1 9 LFRAME
+4 No Pin 10 NC
+5 LAD2 11 SERIRQ
+6 LCLK 12 LRESET
+(cid:31)(cid:31)(cid:31) 321 321
+(cid:31)(cid:31)(cid:31)
+123
+(cid:31)(cid:31)(cid:31)
+1
+1
+(cid:31)(cid:31)(cid:31)
+123
+1
+1
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31)
+(cid:31) (cid:31) 3 2 1
+(cid:31)(cid:31)(cid:31)
+B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)_S(cid:31) (cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)3(cid:31) B(cid:31)(cid:31)S(cid:31)S(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31) 3
+F_USB3(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)S(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) (cid:31)(cid:31)_(cid:31)0(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)_B(cid:31) (cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)(cid:31)F(cid:31)
+(cid:31)(cid:31)B_(cid:31) (cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _S(cid:31)(cid:31)
+11 1
+12 2
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_(cid:31)0(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)F(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)(cid:31)_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) S(cid:31)(cid:31)(cid:31)F_(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+- 18 -
+(cid:31)(cid:31)(cid:31)(cid:31) B(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31)(cid:31)
+S(cid:31)(cid:31)(cid:31) _(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)
+(cid:31)(cid:31)_3(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)U(cid:31)
+(cid:31)(cid:31)(cid:31) F_USB3(cid:31)(cid:31) F_USB30(cid:31)3(cid:31)(cid:31)
+(cid:31)(cid:31)B_(cid:31)
+U(cid:31)(cid:31) (cid:31)(cid:31)B_(cid:31) (cid:31)(cid:31)(cid:31)(cid:31) USB(cid:31)0_(cid:31)B
+
+PAGE 19
+16) BAT (Battery)
+The battery provides power to keep the values (such as BIOS configurations, date, and time information)
+in the CMOS when the computer is turned off. Replace the battery when the battery voltage drops to a low
+level, or the CMOS values may not be accurate or may be lost.
+You may clear the CMOS values by removing the battery:
+1. Turn off your computer and unplug the power cord.
+2. Gently remove the battery from the battery holder and wait for one minute. (Or
+use a metal object like a screwdriver to touch the positive and negative terminals
+of the battery holder, making them short for 5 seconds.)
+3. Replace the battery.
+4. Plug in the power cord and restart your computer.
+• Always turn off your computer and unplug the power cord before replacing the battery.
+• Replace the battery with an equivalent one. Damage to your devices may occur if the battery is
+replaced with an incorrect model.
+• Contact the place of purchase or local dealer if you are not able to replace the battery by yourself
+or uncertain about the battery model.
+• When installing the battery, note the orientation of the positive side (+) and the negative side (-)
+of the battery (the positive side should face up).
+• Used batteries must be handled in accordance with local environmental regulations.
+17) CLR_CMOS (Clear CMOS Jumper)
+Use this jumper to clear the BIOS configuration and reset the CMOS values to factory defaults. To clear
+the CMOS values, use a metal object like a screwdriver to touch the two pins for a few seconds.
+Open: Normal
+Short: Clear CMOS Values
+• Always turn off your computer before clearing the CMOS values.
+• After system restart, go to BIOS Setup to load factory defaults (select Load Optimized Defaults) or
+manually configure the BIOS settings (refer to Chapter 2, "BIOS Setup," for BIOS configurations).
+18) QFLASH_PLUS (Q-Flash Plus Button)
+Q-Flash Plus allows you to update the BIOS when your system is off (S5 shutdown state). Save the latest
+BIOS on a USB thumb drive and plug it into the Q-Flash Plus port, and then you can now flash the BIOS
+automatically by simply pressing the Q-Flash Plus button. The QFLED will flash when the BIOS matching
+and flashing activities start and will stop flashing when the main BIOS flashing is complete.
+QFLED
+QFLASH_PLUS
+For how to use Q-Flash Plus please visit the "Unique Features" webpage of GIGABYTE's
+website.
+- 19 -
+
+PAGE 20
+Chapter 2 BIOS Setup
+BIOS (Basic Input and Output System) records hardware parameters of the system in the CMOS on the
+motherboard. Its major functions include conducting the Power-On Self-Test (POST) during system startup,
+saving system parameters and loading operating system, etc. BIOS includes a BIOS Setup program that allows
+the user to modify basic system configuration settings or to activate certain system features.
+When the power is turned off, the battery on the motherboard supplies the necessary power to the CMOS to
+keep the configuration values in the CMOS.
+To access the BIOS Setup program, press the <Delete> key during the POST when the power is turned on.
+To upgrade the BIOS, use either the GIGABYTE Q-Flash or @BIOS utility.
+• Q-Flash allows the user to quickly and easily upgrade or back up BIOS without entering the operating system.
+• @BIOS is a Windows-based utility that searches and downloads the latest version of BIOS from the Internet
+and updates the BIOS.
+• Because BIOS flashing is potentially risky, if you do not encounter problems using the current version of BIOS,
+it is recommended that you not flash the BIOS. To flash the BIOS, do it with caution. Inadequate BIOS flashing
+may result in system malfunction.
+• It is recommended that you not alter the default settings (unless you need to) to prevent system instability or other
+unexpected results. Inadequately altering the settings may result in system's failure to boot. If this occurs, try to
+clear the CMOS values and reset the board to default values. (Refer to the "Load Optimized Defaults" section in
+this chapter or introductions of the battery/clear CMOS jumper in Chapter 1 for how to clear the CMOS values.)
+2-1 Startup Screen
+The following startup Logo screen will appear when the computer boots.
+Function Keys
+There are two different BIOS modes as follows and you can use the <F2> key to switch between the two modes.
+Easy Mode allows users to quickly view their current system information or to make adjustments for optimum
+performance. In Easy Mode, you can use your mouse to move through configuration items. The Advanced Mode
+provides detailed BIOS settings. You can press the arrow keys on your keyboard to move among the items
+and press <Enter> to accept or enter a sub-menu. Or you can use your mouse to select the item you want.
+• When the system is not stable as usual, select the Load Optimized Defaults item to set your system to its defaults.
+• The BIOS Setup menus described in this chapter are for reference only and may differ by BIOS version.
+- 20 -
+
+PAGE 21
+2-2 The Main Menu
+System Time
+Setup Menus
+Configuration
+Items
+Hardware
+Information
+Option Description Current Settings Quick Access Bar allows you to quickly move to
+the General Help, Easy Mode, Smart Fan 5, or
+Q-Flash screen.
+Advanced Mode Function Keys
+<f><g> Move the selection bar to select a setup menu
+<h><i> Move the selection bar to select an configuration item on a menu
+<Enter>/Double Click Execute command or enter a menu
+<+>/<Page Up> Increase the numeric value or make changes
+<->/<Page Down> Decrease the numeric value or make changes
+<F1> Show descriptions of the function keys
+<F2> Switch to Easy Mode
+<F3> Save the current BIOS settings to a profile
+<F4> Load the BIOS settings from a profile created before
+<F5> Restore the previous BIOS settings for the current submenus
+<F6> Display the Smart Fan 5 screen
+<F7> Load the Optimized BIOS default settings for the current submenus
+<F8> Access the Q-Flash utility
+<F10> Save all the changes and exit the BIOS Setup program
+<F11> Switch to the Favorites submenu
+<F12> Capture the current screen as an image and save it to your USB drive
+<Insert> Add or remove a favorite option
+<Ctrl>+<S> Display information on the installed memory
+Main Menu: Exit the BIOS Setup program
+<Esc>
+Submenus: Exit current submenu
+- 21 -
+
+PAGE 22
+2-3 Favorites (F11)
+Set your frequently used options as your favorites and use the <F11> key to quickly switch to the page where
+all of your favorite options are located. To add or remove a favorite option, go to its original page and press
+<Insert> on the option. The option is marked with a star sign if set as a "favorite."
+- 22 -
+
+PAGE 23
+2-4 Tweaker
+Whether the system will work stably with the overclock/overvoltage settings you made is dependent on your overall
+system configurations. Incorrectly doing overclock/overvoltage may result in damage to CPU, chipset, or memory
+and reduce the useful life of these components. This page is for advanced users only and we recommend you not to
+alter the default settings to prevent system instability or other unexpected results. (Inadequately altering the settings
+may result in system's failure to boot. If this occurs, clear the CMOS values and reset the board to default values.)
+& CPU Clock Control
+Allows you to manually set the CPU base clock in 1 MHz increments. (Default: Auto)
+Important: It is highly recommended that the CPU frequency be set in accordance with the CPU
+specifications.
+& Spread Spectrum Control
+Enables or disables CPU/PCIe Spread Spectrum. (Default: Auto)
+& CPU Ratio Mode (Note)
+Allows you to set the core ratio for all CPU cores or individual cores. (Default: All cores)
+& CCD0 CCX0/1 Ratio (Note)
+Allows you to manually set the core ratio for the CPU CCX0, 1 cores. This item is configurable only when
+CPU Ratio Mode is set to Per CCX. (Default: Auto)
+& CPU Clock Ratio
+Allows you to alter the clock ratio for the installed CPU. The adjustable range is dependent on the CPU
+being installed.
+& GFX Clock Frequency (Note)
+Allows you to alter the frequency for the GPU. After you alter the GFX Clock Frequency settings, make
+sure to adjust the GFX Core Voltage settings. (Default: Auto)
+NOTE: The adjustable range is dependent on the CPU being installed. Auto lets the BIOS automatically
+configure this setting.
+& GFX Core Voltage (Note)
+Allows you to alter the voltage for the GPU. (Default: Auto)
+NOTE: The adjustable range is dependent on the CPU being installed. Auto lets the BIOS automatically
+configure this setting.
+(Note) This item is present only when you install a CPU that supports this feature.
+- 23 -
+
+PAGE 24
+ Advanced CPU Settings
+& Core Performance Boost (Note 1)
+Allows you to determine whether to enable the Core Performance Boost (CPB) technology, a CPU
+performance-boost technology. (Default: Auto)
+& SVM Mode
+Virtualization enhanced by Virtualization Technology will allow a platform to run multiple operating systems
+and applications in independent partitions. With virtualization, one computer system can function as multiple
+virtual systems. (Default: Disabled)
+& AMD Cool&Quiet function
+ Enabled L ets the AMD Cool'n'Quiet driver dynamically adjust the CPU clock and VID to
+reduce heat output from your computer and its power consumption. (Default)
+ Disabled Disables this function.
+& PPC Adjustment (Note 1)
+Allows you to fix the PState of the CPU. (Default: PState 0)
+& Global C-state Control (Note 1)
+Allows you to determine whether to let the CPU enter C states. When enabled, the CPU core frequency
+will be reduced during system halt state to decrease power consumption. (Default: Auto)
+& Power Supply Idle Control (Note 1)
+Enables or disables Package C6 State.
+ Typical Current Idle Disables this function.
+ Low Current Idle Enables this function.
+ Auto Lets the BIOS automatically configure this setting. (Default)
+& CCD Control (Note 1)
+Sets the number of CCDs to be used. (Default: Auto)
+& Downcore Control
+Allows you to select the number of CPU cores to enable (the number of CPU cores may vary by CPU).
+(Default: Auto)
+& SMT Mode
+Allows you to enable or disable the CPU Simultaneous Multi-Threading technology. (Default: Auto)
+& CPPC (Note 1)
+Enables or disables the CPPC feature. (Default: Auto)
+& CPPC Preferred Cores (Note 1)
+Enables or disables the CPPC Preferred Cores feature. (Default: Auto)
+& Extreme Memory Profile (X.M.P.) (Note 2)
+Allows the BIOS to read the SPD data on XMP memory module(s) to enhance memory performance when
+enabled.
+ Disabled Disables this function. (Default)
+ Profile1 Uses Profile 1 settings.
+ Profile2 (Note 2) Uses Profile 2 settings.
+& XMP High Frequency Support (Note 2)
+Allows you to select the compatibility level for high-frequency memory. This item is configurable only when
+Extreme Memory Profile (X.M.P.) is set to Profile1 or Profile2. (Default: Auto)
+(Note 1) This item is present only when you install a CPU that supports this feature.
+(Note 2) This item is present only when you install a CPU and a memory module that support this feature.
+- 24 -
+
+PAGE 25
+& System Memory Multiplier
+Allows you to set the system memory multiplier. Auto sets memory multiplier according to memory SPD
+data. (Default: Auto)
+ Advanced Memory Settings
+ Memory Subtimings
+d Standard Timing Control, Advanced Timing Control, CAD Bus Setup Timing, CAD Bus
+Drive Strength, Data Bus Configuration
+These sections provide memory timing settings. Note: Your system may become unstable or fail to boot
+after you make changes on the memory timings. If this occurs, please reset the board to default values by
+loading optimized defaults or clearing the CMOS values.
+ SPD Info
+Displays information on the installed memory.
+& CPU Vcore/Dynamic Vcore(DVID)/VCORE SOC/Dynamic VCORE SOC(DVID)/CPU VDD18/
+CPU VDDP/A_VDD18S5/DRAM Voltage (CH A/B)/DDRVPP Voltage (CH A/B)/DRAM
+Termination (CH A/B)
+These items allow you to adjust the CPU Vcore and memory voltages.
+ CPU/VRM Settings
+This submenu allows you to configure Load-Line Calibration level, over-voltage protection level, over-current
+protection level, and PWM phases.
+- 25 -
+
+PAGE 26
+2-5 Settings
+ Platform Power
+& AC BACK
+Determines the state of the system after the return of power from an AC power loss.
+ Memory The system returns to its last known awake state upon the return of the AC power.
+ Always On The system is turned on upon the return of the AC power.
+ Always Off T he system stays off upon the return of the AC power. (Default)
+& Power On By Keyboard
+Allows the system to be turned on by a PS/2 keyboard wake-up event.
+Note: To use this function, you need an ATX power supply providing at least 1A on the +5VSB lead.
+ Disabled Disables this function. (Default)
+ Password Set a password with 1~5 characters to turn on the system.
+ Keyboard 98 Press POWER button on the Windows 98 keyboard to turn on the system.
+ Any Key Press any key to turn on the system.
+& Power On Password
+Set the password when Power On By Keyboard is set to Password.
+Press <Enter> on this item and set a password with up to 5 characters and then press <Enter> to accept.
+To turn on the system, enter the password and press <Enter>.
+Note: To cancel the password, press <Enter> on this item. When prompted for the password, press <Enter>
+again without entering the password to clear the password settings.
+& Power On By Mouse
+Allows the system to be turned on by a PS/2 mouse wake-up event.
+Note: To use this function, you need an ATX power supply providing at least 1A on the +5VSB lead.
+ Disabled Disables this function. (Default)
+ Move Move the mouse to turn on the system.
+ Double Click Double click on left button on the mouse to turn on the system.
+& ErP
+Determines whether to let the system consume least power in S5 (shutdown) state. (Default: Disabled)
+Note: When this item is set to Enabled, the following functions will become unavailable: Resume by Alarm,
+power on by mouse, and power on by keyboard.
+- 26 -
+
+PAGE 27
+& Soft-Off by PWR-BTTN
+Configures the way to turn off the computer in MS-DOS mode using the power button.
+ Instant-Off Press the power button and then the system will be turned off instantly. (Default)
+ Delay 4 Sec. Press and hold the power button for 4 seconds to turn off the system. If the power
+button is pressed for less than 4 seconds, the system will enter suspend mode.
+& Power Loading
+Enables or disables dummy load. When the power supply is at low load, a self-protection will activate causing
+it to shutdown or fail. If this occurs, please set to Enabled. Auto lets the BIOS automatically configure this
+setting. (Default: Auto)
+& Resume by Alarm
+Determines whether to power on the system at a desired time. (Default: Disabled)
+If enabled, set the date and time as following:
+ Wake up day: Turn on the system at a specific time on each day or on a specific day in a month.
+ Wake up hour/minute/second: Set the time at which the system will be powered on automatically.
+Note: When using this function, avoid inadequate shutdown from the operating system or removal of the
+AC power, or the settings may not be effective.
+& Wake on LAN
+Enables or disables the wake on LAN function. (Default: Enabled)
+& High Precision Event Timer
+Enables or disables High Precision Event Timer (HPET) in the operating system. (Default: Enabled)
+& CEC 2019 Ready
+Allows you to select whether to allow the system to adjust power consumption when it is in shutdown, idle,
+or standby state in order to comply with the CEC (California Energy Commission) 2019 Standards. (Default:
+Disabled)
+ IO Ports
+& Initial Display Output
+Specifies the first initiation of the monitor display from the installed PCI Express graphics card or the onboard
+graphics.
+ IGD Video (Note) Sets the onboard graphics as the first display.
+ PCIe 1 Slot S ets the graphics card on the PCIEX16 slot as the first display. (Default)
+ PCIe 2 Slot S ets the graphics card on the PCIEX4 slot as the first display.
+& Integrated Graphics (Note)
+Enables or disables the onboard graphics function.
+ Auto T he BIOS will automatically enable or disable the onboard graphics depending
+on the graphics card being installed. (Default)
+ Forces Enables the onboard graphics.
+ Disabled Disables the onboard graphics.
+& UMA Mode (Note)
+Specify the UMA mode.
+ Auto Lets the BIOS automatically configure this setting. (Default)
+ UMA Specified Sets the UMA Frame Buffer Size.
+ UMA Auto Sets the display resolution.
+ UMA Game Optimized Adjusts the frame buffer size based on the total system memory size.
+This item is configurable only when Integrated Graphics is set to Forces.
+(Note) This item is present only when you install a CPU that supports this feature.
+- 27 -
+
+PAGE 28
+& UMA Frame Buffer Size (Note)
+Frame buffer size is the total amount of system memory allocated solely for the onboard graphics controller.
+MS-DOS, for example, will use only this memory for display. Options are: Auto (default), 64M~2G.
+This item is configurable only when UMA Mode is set to UMA Specified.
+& Display Resolution (Note)
+Allows you to set the display resolution. Options are: Auto (default), 1920x1080 and below, 2560x1600,
+3840x2160. This item is configurable only when UMA Mode is set to UMA Auto.
+& HD Audio Controller
+Enables or disables the onboard audio function. (Default: Enabled)
+If you wish to install a 3rd party add-in audio card instead of using the onboard audio, set this item to
+Disabled.
+& PCIEX16 Bifurcation
+Allows you to determine how the bandwidth of the PCIEX16 slot is divided. Options: Auto, PCIE 2x8,
+PCIE 1x8/2x4, PCIE 2x4/1x8, PCIE 4x4. (Default: Auto)
+& Above 4G Decoding
+Enables or disables 64-bit capable devices to be decoded in above 4 GB address space (only if your system
+supports 64-bit PCI decoding). Set to Enabled if more than one advanced graphics card are installed and
+their drivers are not able to be launched when entering the operating system (because of the limited 4 GB
+memory address space). (Default: Disabled)
+& Onboard LAN Controller
+Enables or disables the onboard LAN function. (Default: Enabled)
+If you wish to install a 3rd party add-in network card instead of using the onboard LAN, set this item to
+Disabled.
+ Super IO Configuration
+& Serial Port 1
+Enables or disables the onboard serial port. (Default: Enabled)
+ USB Configuration
+& Legacy USB Support
+Allows USB keyboard/mouse to be used in MS-DOS. (Default: Enabled)
+& XHCI Hand-off
+Determines whether to enable XHCI Hand-off feature for an operating system without XHCI Hand-off
+support. (Default: Enabled)
+& USB Mass Storage Driver Support
+Enables or disables support for USB storage devices. (Default: Enabled)
+& Port 60/64 Emulation
+Enables or disables emulation of I/O ports 64h and 60h. This should be enabled for full legacy support
+for USB keyboards/mice in MS-DOS or in operating system that does not natively support USB devices.
+(Default: Disabled)
+& Mass Storage Devices
+Displays a list of connected USB mass storage devices. This item appears only when a USB storage device
+is installed.
+(Note) This item is present only when you install a CPU that supports this feature.
+- 28 -
+
+PAGE 29
+ NVMe Configuration
+Displays information on your M.2 NVME PCIe SSD if installed.
+ SATA Configuration
+& SATA Mode
+Enables or disables RAID for the SATA controllers integrated in the Chipset or configures the SATA controllers
+to AHCI mode.
+ RAID Enables RAID for the SATA controller.
+ AHCI Configures the SATA controllers to AHCI mode. Advanced Host Controller Interface
+(AHCI) is an interface specification that allows the storage driver to enable advanced
+Serial ATA features such as Native Command Queuing and hot plug. (Default)
+& NVMe RAID mode
+Allows you to determine whether to use your M.2 NVMe PCIe SSDs to configure RAID. (Default: Disabled)
+& Chipset SATA Port Enable
+Enables or disables the integrated SATA controllers. (Default: Enabled)
+& Chipset SATA Port 0/1/2/3
+Displays the information of the connected SATA device(s).
+ Network Stack Configuration
+& Network Stack
+Disables or enables booting from the network to install a GPT format OS, such as installing the OS from
+the Windows Deployment Services server. (Default: Disabled)
+& IPv4 PXE Support
+Enables or disables IPv4 PXE Support. This item is configurable only when Network Stack is enabled.
+& IPv4 HTTP Support
+Enables or disables HTTP boot support for IPv4. This item is configurable only when Network Stack is
+enabled.
+& IPv6 PXE Support
+Enables or disables IPv6 PXE Support. This item is configurable only when Network Stack is enabled.
+& IPv6 HTTP Support
+Enables or disables HTTP boot support for IPv6. This item is configurable only when Network Stack is
+enabled.
+& PXE boot wait time
+Allows you to configure how long to wait before you can press <Esc> to abort the PXE boot. This item is
+configurable only when Network Stack is enabled. (Default: 0)
+& Media detect count
+Allows you to set the number of times to check the presence of media. This item is configurable only when
+Network Stack is enabled. (Default: 1)
+ Realtek PCIe GBE Family Controller
+This sub-menu provides information on LAN configuration and related configuration options.
+- 29 -
+
+PAGE 30
+ Miscellaneous
+& LEDs in System Power On State
+Allows you to enable or disable motherboard LED lighting when the system is on.
+ Off Disables the selected lighting mode when the system is on.
+ On Enables the selected lighting mode when the system is on. (Default)
+& LEDs in Sleep, Hibernation, and Soft Off States
+Allows you to set the lighting mode of the motherboard LEDs in system S3/S4/S5 state.
+This item is configurable when LEDs in System Power On State is set to On.
+ Off Disables the selected lighting mode when the system enters S3/S4/S5 state. (Default)
+ On Enables the selected lighting mode when the system enters S3/S4/S5 state.
+& PCIe Slot Configuration
+Allows you to set the operation mode of the PCI Express slots to Gen 1, Gen 2, Gen 3, or Gen 4 (Note). Actual
+operation mode is subject to the hardware specification of each slot. Auto lets the BIOS automatically
+configure this setting. (Default: Auto)
+& 3DMark01 Enhancement
+Allows you to determine whether to enhance some legacy benchmark performance. (Default: Disabled)
+& IOMMU
+Enables or disables AMD IOMMU support. (Default: Auto)
+& AMD CPU fTPM
+Enables or disables the TPM 2.0 function integrated in the AMD CPU. (Default: Disabled)
+ Trusted Computing
+Enables or disables Trusted Platform Module (TPM).
+ AMD CBS
+This sub-menu provides AMD CBS-related configuration options.
+ PC Health
+& Reset Case Open Status
+ Disabled Keeps or clears the record of previous chassis intrusion status. (Default)
+ Enabled Clears the record of previous chassis intrusion status and the Case Open field will
+show "No" at next boot.
+& Case Open
+Displays the detection status of the chassis intrusion detection device attached to the motherboard CI
+header. If the system chassis cover is removed, this field will show "Yes", otherwise it will show "No". To
+clear the chassis intrusion status record, set Reset Case Open Status to Enabled, save the settings to
+the CMOS, and then restart your system.
+& CPU Vcore/CPU VDDP/DRAM Channel A/B Voltage/+3.3V/+5V/+12V/VCORE SOC
+Displays the current system voltages.
+(Note) This item is present only when you install a CPU that supports this feature.
+- 30 -
+
+PAGE 31
+ Smart Fan 5
+& Monitor
+Allows you to select a target to monitor and to make further adjustment. (Default: CPU FAN)
+& Fan Speed Control
+Allows you to determine whether to enable the fan speed control function and adjust the fan speed.
+ Normal Allows the fan to run at different speeds according to the temperature. You can adjust
+the fan speed with System Information Viewer based on your system requirements.
+(Default)
+ Silent Allows the fan to run at slow speeds.
+ Manual Allows you to control the fan speed in the curve graph.
+ Full Speed Allows the fan to run at full speeds.
+& Fan Control Use Temperature Input
+Allows you to select the reference temperature for fan speed control.
+& Temperature Interval
+Allows you to select the temperature interval for fan speed change.
+& Fan Control Mode
+ Auto Lets the BIOS automatically detect the type of fan installed and sets the optimal control
+mode. (Default)
+ Voltage Voltage mode is recommended for a 3-pin fan.
+ PWM PWM mode is recommended for a 4-pin fan.
+& Fan Stop
+Enables or disables the fan stop function. You can set the temperature limit using the temperature curve.
+The fan stops operation when the temperature is lower than the limit. (Default: Disabled)
+& Temperature
+Displays the current temperature of the selected target area.
+& Fan Speed
+Displays current fan speeds.
+& Temperature Warning Control
+Sets the warning threshold for temperature. When temperature exceeds the threshold, BIOS will emit
+warning sound. Options are: Disabled (default), 60oC/140oF, 70oC/158oF, 80oC/176oF, 90oC/194oF.
+& Fan Fail Warning
+Allows the system to emit warning sound if the fan is not connected or fails. Check the fan condition or fan
+connection when this occurs. (Default: Disabled)
+- 31 -
+
+PAGE 32
+2-6 System Info.
+This section provides information on your motherboard model and BIOS version. You can also select the default
+language used by the BIOS and manually set the system time.
+& System Language
+Selects the default language used by the BIOS.
+& System Date
+Sets the system date. The date format is week (read-only), month, date, and year. Use <Enter> to switch
+between the Month, Date, and Year fields and use the <Page Up> or <Page Down> key to set the desired
+value.
+& System Time
+Sets the system time. The time format is hour, minute, and second. For example, 1 p.m. is 13:00:00. Use
+<Enter> to switch between the Hour, Minute, and Second fields and use the <Page Up> or <Page Down>
+key to set the desired value.
+& Access Level
+Displays the current access level depending on the type of password protection used. (If no password is
+set, the default will display as Administrator.) The Administrator level allows you to make changes to all
+BIOS settings; the User level only allows you to make changes to certain BIOS settings but not all.
+ Plug in Devices Info
+Displays information on your SATA, PCI Express, and M.2 devices if installed.
+ Q-Flash
+Allows you to access the Q-Flash utility to update the BIOS or back up the current BIOS configuration.
+- 32 -
+
+PAGE 33
+2-7 Boot
+& Boot Option Priorities
+Specifies the overall boot order from the available devices. Removable storage devices that support GPT
+format will be prefixed with "UEFI:" string on the boot device list. To boot from an operating system that
+supports GPT partitioning, select the device prefixed with "UEFI:" string.
+Or if you want to install an operating system that supports GPT partitioning such as Windows 10 64-bit,
+select the optical drive that contains the Windows 10 64-bit installation disc and is prefixed with "UEFI:"
+string.
+& Bootup NumLock State
+Enables or disables Numlock feature on the numeric keypad of the keyboard after the POST. (Default: On)
+& Security Option
+Specifies whether a password is required every time the system boots, or only when you enter BIOS Setup.
+After configuring this item, set the password(s) under the Administrator Password/User Password item.
+ Setup A password is only required for entering the BIOS Setup program.
+ System A password is required for booting the system and for entering the BIOS Setup
+program. (Default)
+& Full Screen LOGO Show
+Allows you to determine whether to display the GIGABYTE Logo at system startup. Disabled skips the
+GIGABYTE Logo when the system starts up. (Default: Enabled)
+& Fast Boot
+Enables or disables Fast Boot to shorten the OS boot process. Ultra Fast provides the fastest bootup
+speed. (Default: Disabled)
+& SATA Support
+ Last Boot SATA Devices Only E xcept for the previous boot drive, all SATA devices are disabled
+before the OS boot process completes. (Default)
+ All SATA Devices A ll SATA devices are functional in the operating system and during the POST.
+This item is configurable only when Fast Boot is set to Enabled or Ultra Fast.
+& NVMe Support
+Allows you to enable or disable NVMe device(s). (Default: Enabled)
+This item is configurable only when Fast Boot is set to Enabled or Ultra Fast.
+- 33 -
+
+PAGE 34
+& VGA Support
+Allows you to select which type of operating system to boot.
+ Auto Enables legacy option ROM only.
+ EFI Driver Enables EFI option ROM. (Default)
+This item is configurable only when Fast Boot is set to Enabled or Ultra Fast.
+& USB Support
+ Disabled All USB devices are disabled before the OS boot process completes.
+ Full Initial A ll USB devices are functional in the operating system and during the POST.
+(Default)
+ Partial Initial Part of the USB devices are disabled before the OS boot process completes.
+This item is configurable only when Fast Boot is set to Enabled or Ultra Fast. This function is disabled
+when Fast Boot is set to Ultra Fast.
+& PS2 Devices Support
+ Disabled All PS/2 devices are disabled before the OS boot process completes.
+ Enabled A ll PS/2 devices are functional in the operating system and during the POST.
+(Default)
+This item is configurable only when Fast Boot is set to Enabled or Ultra Fast. This function is disabled
+when Fast Boot is set to Ultra Fast.
+& NetWork Stack Driver Support
+ Disabled Disables booting from the network. (Default)
+ Enabled Enables booting from the network.
+This item is configurable only when Fast Boot is set to Enabled or Ultra Fast.
+& CSM Support
+Enables or disables UEFI CSM (Compatibility Support Module) to support a legacy PC boot process.
+ Disabled Disables UEFI CSM and supports UEFI BIOS boot process only.
+ Enabled Enables UEFI CSM. (Default)
+& LAN PXE Boot Option ROM
+Allows you to select whether to enable the legacy option ROM for the LAN controller. (Default: Disabled)
+This item is configurable only when CSM Support is set to Enabled.
+& Storage Boot Option Control
+Allows you to select whether to enable the UEFI or legacy option ROM for the storage device controller.
+ Disabled Disables option ROM.
+ UEFI Only Enables UEFI option ROM only. (Default)
+ Legacy Only Enables legacy option ROM only.
+This item is configurable only when CSM Support is set to Enabled.
+& Other PCI Device ROM Priority
+Allows you to select whether to enable the UEFI or Legacy option ROM for the PCI device controller other
+than the LAN, storage device, and graphics controllers.
+ Disabled Disables option ROM.
+ UEFI Only Enables UEFI option ROM only. (Default)
+ Legacy Only Enables legacy option ROM only.
+This item is configurable only when CSM Support is set to Enabled.
+- 34 -
+
+PAGE 35
+& Administrator Password
+Allows you to configure an administrator password. Press <Enter> on this item, type the password, and
+then press <Enter>. You will be requested to confirm the password. Type the password again and press
+<Enter>. You must enter the administrator password (or user password) at system startup and when entering
+BIOS Setup. Differing from the user password, the administrator password allows you to make changes to
+all BIOS settings.
+& User Password
+Allows you to configure a user password. Press <Enter> on this item, type the password, and then press
+<Enter>. You will be requested to confirm the password. Type the password again and press <Enter>.
+You must enter the administrator password (or user password) at system startup and when entering BIOS
+Setup. However, the user password only allows you to make changes to certain BIOS settings but not all.
+To cancel the password, press <Enter> on the password item and when requested for the password, enter
+the correct one first. When prompted for a new password, press <Enter> without entering any password.
+Press <Enter> again when prompted to confirm.
+NOTE: Before setting the User Password, be sure to set the Administrator Password first.
+ Secure Boot
+Allows you to enable or disable Secure Boot and configure related settings. This item is configurable only
+when CSM Support is set to Disabled.
+& Preferred Operating Mode
+Allows you to select whether to enter Easy mode or Advanced mode after entering BIOS Setup. Auto
+enters the BIOS mode where it was last time. (Default: Auto)
+- 35 -
+
+PAGE 36
+2-8 Save & Exit
+& Save & Exit Setup
+Press <Enter> on this item and select Yes. This saves the changes to the CMOS and exits the BIOS Setup
+program. Select No or press <Esc> to return to the BIOS Setup Main Menu.
+& Exit Without Saving
+Press <Enter> on this item and select Yes. This exits the BIOS Setup without saving the changes made
+in BIOS Setup to the CMOS. Select No or press <Esc> to return to the BIOS Setup Main Menu.
+& Load Optimized Defaults
+Press <Enter> on this item and select Yes to load the optimal BIOS default settings. The BIOS defaults
+settings help the system to operate in optimum state. Always load the Optimized defaults after updating
+the BIOS or after clearing the CMOS values.
+& Boot Override
+Allows you to select a device to boot immediately. Press <Enter> on the device you select and select Yes
+to confirm. Your system will restart automatically and boot from that device.
+& Save Profiles
+This function allows you to save the current BIOS settings to a profile. You can create up to 8 profiles and
+save as Setup Profile 1~ Setup Profile 8. Press <Enter> to complete. Or you can select Select File in
+HDD/FDD/USB to save the profile to your storage device.
+& Load Profiles
+If your system becomes unstable and you have loaded the BIOS default settings, you can use this function
+to load the BIOS settings from a profile created before, without the hassles of reconfiguring the BIOS
+settings. First select the profile you wish to load and then press <Enter> to complete. You can select Select
+File in HDD/FDD/USB to input the profile previously created from your storage device or load the profile
+automatically created by the BIOS, such as reverting the BIOS settings to the last settings that worked
+properly (last known good record).
+- 36 -
+
+PAGE 37
+Chapter 3 Appendix
+3-1 Configuring a RAID Set
+RAID Levels
+RAID 0 RAID 1 RAID 10
+Minimum Number of ≥2 2 4
+Hard Drives
+Number of hard drives * Size of the smallest drive (Number of hard drives/2) *
+Array Capacity
+Size of the smallest drive Size of the smallest drive
+Fault Tolerance No Yes Yes
+Before you begin, please prepare the following items:
+• At least two SATA hard drives or SSDs. (Note) (To ensure optimal performance, it is recommended that you
+use two hard drives with identical model and capacity). Windows setup disc.
+• Motherboard driver disc.
+• A USB thumb drive.
+Configuring the Onboard SATA Controller
+A. Installing SATA hard drive(s) in your computer
+Install the hard drives/SSDs in the SATA/M.2 connectors on the motherboard. Then connect the power connectors
+from your power supply to the hard drives.
+B. Configuring SATA controller mode in BIOS Setup
+Make sure to configure the SATA controller mode correctly in system BIOS Setup.
+Steps:
+Turn on your computer and press <Delete> to enter BIOS Setup during the POST (Power-On Self-Test). Under
+Settings\IO Ports, set SATA Configuration\SATA Mode to RAID. Then save the settings and restart your
+computer. (If you want to use NVMe PCIe SSDs to configure RAID, make sure to set NVMe RAID mode to
+Enabled.)
+The BIOS Setup menus described in this section may differ from the exact settings for your motherboard.
+The actual BIOS Setup menu options you will see shall depend on the motherboard you have and the
+BIOS version.
+(Note) An M.2 PCIe SSD cannot be used to set up a RAID set either with an M.2 SATA SSD or a SATA hard
+drive.
+- 37 -
+
+PAGE 38
+C. UEFI RAID Configuration
+Steps:
+1. In BIOS Setup, go to Boot and set CSM Support to Disabled. Save the changes and exit BIOS Setup.
+2. After the system reboot, enter BIOS Setup again. Then enter the Settings\IO Ports\RAIDXpert2
+Configuration Utility sub-menu.
+3. On the RAIDXpert2 Configuration Utility screen, press <Enter> on Array Management to enter the Create
+Array screen. Then, select a RAID level. RAID levels supported include RAID 0, RAID 1, and RAID 10 (the
+selections available depend on the number of the hard drives being installed). Next, press <Enter> on Select
+Physical Disks to enter the Select Physical Disks screen.
+4. On the Select Physical Disks screen, select the hard drives to be included in the RAID array and set them
+to Enabled. Next, use the down arrow key to move to Apply Changes and press <Enter>. Then return
+to the previous screen and set the Select CacheTagSize, Read Cache Policy and Write Cache Policy.
+5. Move to Create Array and press <Enter> to begin.
+6. After completing, you'll be brought back to the Array Management screen. Under Manage Array Properties
+you can see the new RAID volume and information on RAID level, array name, array capacity, etc.
+Install the RAID driver and operating system
+With the correct BIOS settings, you are ready to install the operating system.
+Installing the Operating System
+As some operating systems already include RAID driver, you do not need to install separate RAID driver during
+the Windows installation process. After the operating system is installed, we recommend that you install all
+required drivers from the motherboard driver disc using "Xpress Install" to ensure system performance and
+compatibility. If the operating system to be installed requires that you provide additional RAID driver during the
+OS installation process, please refer to the steps below:
+1. Copy the Hw10 folder under the \BootDrv folder in the driver disc to your USB thumb drive.
+2. Boot from the Windows setup disc and perform standard OS installation steps. When the screen requesting
+you to load the driver appears, select Browse.
+3. Insert the USB thumb drive and then browse to the location of the driver. The location of the drivers is as
+follows:
+\Hw10\RAID\x64
+4. Select AMD-RAID Bottom Device first and click Next to load the driver. Then select AMD-RAID Controller
+and click Next to load the driver. Finally, continue the OS installation.
+Please visit GIGABYTE's website for details on configuring a RAID array.
+- 38 -
+
+PAGE 39
+3-2 Drivers Installation
+After you install the operating system, a dialog box will appear on the bottom-right corner of the desktop asking
+if you want to download and install the drivers and GIGABYTE applications via APP Center. Click Install to
+proceed with the installation. (In BIOS Setup, make sure Settings\IO Ports\APP Center Download & Install
+Configuration\APP Center Download & Install is set to Enabled.)
+When the End User License Agreement dialog box appears, press <Accept> to install APP Center. On the APP
+Center screen, select the drivers and applications you want to install and click Install.
+Before the installation, make sure the system is connected to the Internet.
+Please visit GIGABYTE's website for Please visit GIGABYTE's website for
+more software information. more troubleshooting information.
+- 39 -
+
+PAGE 40
+Regulatory Notices
+United States of America, Federal Communications Commission Statement
+Supplier's Declaration of Conformity
+47 CFR § 2.1077 Compliance Information
+Product Name: Motherboard
+Trade Name: GIGABYTE
+Model Number: B550M DS3H AC/B550M DS3H AC-Y1/B550M DS3H
+Responsible Party – U.S. Contact Information: G.B.T. Inc.
+Address: 17358 Railroad street, City Of Industry, CA91748
+Tel.: 1-626-854-9338
+Internet contact information: https://www.gigabyte.com
+FCC Compliance Statement:
+This device complies with Part 15 of the FCC Rules, Subpart B, Unintentional Radiators.
+Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this
+device must accept any interference received, including interference that may cause undesired operation.
+The FCC with its action in ET Docket 96-8 has adopted a safety standard for human exposure to radio frequency (RF) electromagnetic energy emitted
+by FCC certified equipment. The Intel PRO/Wireless 5000 LAN products meet the Human Exposure limits found in OET Bulletin 65, 2001, and ANSI/
+IEEE C95.1, 1992. Proper operation of this radio according to the instructions found in this manual will result in exposure substantially below the FCC’s
+recommended limits.
+The following safety precautions should be observed:
+• Do not touch or move antenna while the unit is transmitting or receiving.
+• Do not hold any component containing the radio such that the antenna is very close or touching any exposed parts of the body, especially the face
+or eyes, while transmitting.
+• Do not operate the radio or attempt to transmit data unless the antenna is connected; if not, the radio may be damaged.
+• Use in specific environments:
+- The use of wireless devices in hazardous locations is limited by the constraints posed by the safety directors of such environments.
+- The use of wireless devices on airplanes is governed by the Federal Aviation Administration (FAA).
+- The use of wireless devices in hospitals is restricted to the limits set forth by each hospital.
+Antenna use: Attention: l'utilisation d'un réseau sans fil IEEE802.11a est restreinte à une utilisation en
+In order to comply with FCC RF exposure limits, low gain integrated antennas should be intérieur à cause du fonctionnement dansla bande de fréquence 5.15-5.25 GHz. Industry
+located at a minimum distance of 7.9 inches (20 cm) or more from the body of all persons. Canada requiert que ce produit soit utilisé à l'intérieur des bâtiments pour la bande de
+E W u m n x o a s p d r h n l i o fi i i e n e s l g d d iv : e t e D d o o D b b e n e la v o s q i t t c u i o n e a p g li e P fi r c r e a a o d t p x e f s i o a m r o p i s r t o y u i r n c t W a h a b a u n l r e s n e e t i r x . n a p g n lo s s m iv it e te e r n (s v u ir c o h n a m s e a n t w u ir n e l l e e s s s s t n h e e t w d o e r v k i c d e e v h i a ce s ) b n e e e a n r f c o e o r a n t u é 5 n t q l u . a f u 6 a i u e 5 i ê x t n - t 5 l c r c 'o e . e o 8 b n - 5 5 j e e u . x G t i 1 s is 5 d H ib t - ' a u z 5 le n n . . . 2 C t e s L 5 e a e d s G l e l g o s s H a c t a i s z a n t y t i a i o d s o fi n t ' n a è n s n m p r t d a r e e e i d m n s a n r d a é r e e i d r p m e u t e r i a u a d re x v n e i e s m l f e n m ré u s t i q c m s p r u s é o i e p o e s n e n r s c r i d m s b e e a i s i l s s i t t e d s é i l n i a s l b i t t n l e e d e s r s ' f i p . n é l e o L t r s e e u e r n r s b f é c u a r e r n a n e s e d d n a a e u c r v s e t s i e l s 5 i d c s . n e a 2 c u t 5 e p io i - s u p 5 n i i b r . s o 3 a l s e d 5 v a s u e n G i c a t c H e e c u e t z s x /
+Antenna Warning produit est de 6 dBi afin d'être conforme aux limites de puissance isotropique rayonnée
+The wireless adapter is not designed for use with high-gain antennas. équivalente (P.I.R.E.) applicable.
+Use On Aircraft Caution dans les bandes 5.25-5.35 GHz et 5.725-5.85 GHz en fonctionnement point-à-point.
+Caution: Regulations of the FCC and FAA prohibit airborne operation of radio-frequency Pour se conformer aux conditions d'exposition de RF toutes les antennes devraient être
+wireless devices because their signals could interfere with critical aircraft instruments. localisées à une distance minimum de 20 cm, ou la distance de séparation minimum
+permise par l'approbation du module, du corps de toutes les personnes.
+Other Wireless Devices
+Safety Notices for Other Devices in the Wireless Network: Refer to the documentation Under Industry Canada regulations, this radio transmitter may only operate using an
+supplied with wireless Ethernet adapters or other devices in the wireless network. antenna of a type and maximum (or lesser) gain approved for the transmitter by Industry
+Canada. To reduce potential radio interference to other users, the antenna type and its
+Canada, Canada-Industry Notice: gain should be chosen so that the equivalent isotropically radiated power (e.i.r.p.) is not
+This device complies with Industry Canada license-exempt RSS standard(s). Operation more than that necessary for successful communication.
+is subject to the following two conditions:
+(1) this device may not cause interference, and Conformément à la réglementation d'Industrie Canada, le présent émetteur radio peut
+(2) this device must accept any interference, including interference that may cause fonctionner avec une antenne d'un type et d'un gain maximal (ou inférieur) approuvé
+undesired operation of the device. pour l'émetteur par Industrie Canada. Dans le but de réduire les risques de brouillage
+Cet appareil est conforme aux normes Canada d'Industrie de RSS permis-exempt. radio électrique à l'intention des autres utilisateurs, il faut choisir le type d'antenne et son
+L'utilisation est assujetti aux deux conditions suivantes: gain de sorte que la puissance isotrope rayonnée équivalente (p.i.r.e.) ne dépasse pas
+(1) le dispositif ne doit pas produire de brouillage préjudiciable, et l'intensité nécessaire à l'établissement d'une communication satisfaisante.
+(2) ce dispositif doit accepter tout brouillage reçu, y compris un brouillage susceptible de
+provoquer un fonctionnement indésirable. European Union (EU) CE Declaration of Conformity
+This device complies with the following directives: Electromagnetic Compatibility
+Caution: When using IEEE 802.11a wireless LAN, this product is restricted to indoor use Directive 2014/30/EU, Low-voltage Directive 2014/35/EU, Radio Equipment Directive
+due to its operation in the 5.15-to 5.25-GHz frequency range. Industry Canada requires 2014/53/EU, ErP Directive 2009/125/EC, RoHS directive (recast) 2011/65/EU & the
+this product to be used indoors for the frequency range of 5.15 GHz to 5.25 GHz to 2015/863 Statement.
+reduce the potential for harmful interference to co-channel mobile satellite systems. This product has been tested and found to comply with all essential requirements of
+High power radar is allocated as the primary user of the 5.25-to 5.35-GHz and 5.65 to the Directives.
+5.85-GHz bands. These radar stations can cause interference with and/or damage to
+this device. The maximum allowed antenna gain for use with this device is 6dBi in order European Union (EU) RoHS (recast) Directive 2011/65/EU & the European
+tocomply with the E.I.R.P limit for the 5.25-to 5.35 and 5.725 to 5.85 GHz frequency range Commission Delegated Directive (EU) 2015/863 Statement
+in point-to-point operation. To comply with RF exposure requirements all antennas should GIGABYTE products have not intended to add and safe from hazardous substances
+be located at a minimum distance of 20cm, or the minimum separation distance allowed (Cd, Pb, Hg, Cr+6, PBDE, PBB, DEHP, BBP, DBP and DIBP). The parts and
+by the module approval, from the body of all persons. components have been carefully selected to meet RoHS requirement. Moreover,
+we at GIGABYTE are continuing our efforts to develop products that do not use
+internationally banned toxic chemicals.
+- 40 -
+
+PAGE 41
+European Union (EU) Community Waste Electrical & Electronic Equipment CE declaração de conformidade
+(WEEE) Directive Statement Este produto com a marcação CE estão em conformidade com das seguintes
+GIGABYTE will fulfill the national laws as interpreted from the 2012/19/EU WEEE Diretivas UE: Diretiva Baixa Tensão 2014/35/EU; Diretiva CEM 2014/30/EU; Diretiva
+(Waste Electrical and Electronic Equipment) (recast) directive. The WEEE Directive RSP 2011/65/UE e a declaração 2015/863.
+specifies the treatment, collection, recycling and disposal of electric and electronic A conformidade com estas diretivas é verificada utilizando as normas europeias
+devices and their components. Under the Directive, used equipment must be marked, harmonizadas.
+collected separately, and disposed of properly. CE Declaración de conformidad
+WEEE Symbol Statement Este producto que llevan la marca CE cumplen con las siguientes Directivas de la
+The symbol shown below is on the product or on its packaging, which Unión Europea: Directiva EMC 2014/30/EU, Directiva de bajo voltaje 2014/35/EU,
+indicates that this product must not be disposed of with other waste. Directiva de equipamentos de rádio 2014/53/EU, Directiva RoHS 2011/65/EU y la
+Instead, the device should be taken to the waste collection centers for Declaración 2015/863.
+activation of the treatment, collection, recycling and disposal El cumplimiento de estas directivas se evalúa mediante las normas europeas
+procedure. armonizadas.
+e h e o n q u v u i s r i o e p n h m m o e ld e n n w t t a f a l o l s y r t e F s r o a e d f r c i e s y m p r c e o o l c s i r y n a e c l g l i i s , n n e g p f r o . v le r ic m a e s a e o ti r o c w n o h n a e t b r a e o c u t y t o y w u o h u p e r u r r l e c o h c y a a o s l u e g d c o t a h v n e e r d p n r r m o o p d e u n o c t f t f o fo y f r o f i u d c r e e t , w a y i a ls o s u t o e r f C I c U D o p E i E c m r h , o D e i d D a i o c r a i a r t h p t e z i i p t a i c t o l i r i o v c n a n a a e z b i i 2 d o l i l 0 i e n m 1 : a e a 5 D p r d / p c 8 i i r h a 6 e c i r 3 t o o e t . i v n c C a c f E o h E r i s m a M o tu i C n t r à o e 2 c 0 r o a 1 n d 4 f i / o o 3 r 0 m 2 /U 0 i 1 c E o 4 , n / D 5 u 3 ir n e /U a tt E iv o , a p D s iù i u r e l d la t e t i l b v le a a s s R s e a o g H u te e S n n s t 2 i i o 0 D n 1 i e r 1 e / 2 t 6 t 0 i 5 v 1 / e E 4 U U /3 E 5 e / ,
+Battery Information La conformità con tali direttive viene valutata utilizzando gli Standard europei
+European Union—Disposal and recycling information armonizzati applicabili.
+GIGABYTE Recycling Program (available in some regions) Deklaracja zgodności UE Unii Europejskiej
+Urządzenie jest zgodne z następującymi dyrektywami: Dyrektywa kompatybilności
+elektromagnetycznej 2014/30/UE, Dyrektywa niskonapięciowej 2014/35/UE, Dyrektywa
+urządzeń radiowych 2014/53/UE, Dyrektywa RoHS 2011/65/UE i dyrektywa2015/863.
+Niniejsze urządzenie zostało poddane testom i stwierdzono jego zgodność z
+This symbol indicates that this product and/or battery should not be disposed of with wymaganiami dyrektywy.
+household waste. You must use the public collection system to return, recycle, or treat ES Prohlášení o shodě
+them in compliance with the local regulations. Toto zařízení splňuje požadavky Směrnice o Elektromagnetické kompatibilitě 2014/30/
+End of Life Directives-Recycling EU, Směrnice o Nízkém napětí 2014/35/EU, Směrnice o rádiových zařízeních
+The symbol shown below is on the product or on its packaging, which 2014/53/EU, Směrnice RoHS 2011/65/EU a 2015/863.
+indicates that this product must not be disposed of with other waste. Tento produkt byl testován a bylo shledáno, že splňuje všechny základní požadavky
+Instead, the device should be taken to the waste collection centers for směrnic.
+activation of the treatment, collection, recycling and disposal EK megfelelőségi nyilatkozata
+procedure. A termék megfelelnek az alábbi irányelvek és szabványok követelményeinek, azok
+Déclaration de Conformité aux Directives de l'Union européenne (UE) a kiállításidőpontjában érvényes, aktuális változatában: EMC irányelv 2014/30/
+Cet appareil portant la marque CE est conforme aux directives de l'UE suivantes: EU, Kisfeszültségű villamos berendezésekre vonatkozó irányelv 2014/35/EU,
+directive Compatibilité Electromagnétique 2014/30/UE, directive Basse Tension rádióberendezések irányelv 2014/53/EU, RoHS irányelv 2011/65/EU és 2015/863.
+2014/35/UE, directive équipements radioélectriques 2014/53/UE, la directive RoHS II Δήλωση συμμόρφωσης ΕΕ
+2011/65/UE & la déclaration 2015/863. Είναι σε συμμόρφωση με τις διατάξεις των παρακάτω Οδηγιών της Ευρωπαϊκής
+La conformité à ces directives est évaluée sur la base des normes européennes Κοινότητας: Οδηγία 2014/30/ΕΕ σχετικά με την ηλεκτρομαγνητική συμβατότητα,
+harmonisées applicables. Οοδηγία χαμηλή τάση 2014/35/EU, Οδηγία 2014/53/ΕΕ σε ραδιοεξοπλισμό, Οδηγία
+European Union (EU) CE-Konformitätserklärung RoHS 2011/65/ΕΕ και 2015/863.
+Dieses Produkte mit CE-Kennzeichnung erfüllen folgenden EU-Richtlinien: EMV- Η συμμόρφωση με αυτές τις οδηγίες αξιολογείται χρησιμοποιώντας τα ισχύοντα
+Richtlinie 2014/30/EU, Niederspannungsrichtlinie 2014/35/EU, Funkanlagen Richtlinie εναρμονισμένα ευρωπαϊκά πρότυπα.
+2014/53/EU, RoHS-Richtlinie 2011/65/EU erfüllt und die 2015/863 Erklärung.
+Die Konformität mit diesen Richtlinien wird unter Verwendung der entsprechenden
+Standards zurEuropäischen Normierung beurteilt.
+D33006 RoHS
+European Community Radio Equipment Directive Compliance Statement:
+This equipment complies with all the requirements and other relevant provisions of Radio Equipment Directive 2014/53/EU.
+This equipment is suitable for home and office use in all the European Community Member States and EFTA Member States.
+The low band 5.15 -5.35 GHz is for indoor use only.
+AT BE BG CH CY CZ DE
+DK EE EL ES FI FR HR
+HU IE IS IT LI LT LU
+LV MT NL PL PT RO SE
+SI SK TR UK
+Taiwan NCC Wireless Statements / 無線設備警告聲明：
+低功率電波輻射性電機管理辦法
+(1) 取得審驗證明之低功率射頻器材，非經核准，公司、商號或使用者均不得擅自變更頻率、加大功率或變更原設計之特
+性及功能。低功率射頻器材之使用不得影響飛航安全及干擾合法通信；經發現有干擾現象時，應立即停用，並改善至
+無干擾時方得繼續使用。前述合法通信，指依電信管理法規定作業之無線電通信。低功率射頻器材須忍受合法通信或
+工業、科學及醫療用電波輻射性電機設備之干擾。
+(2) 應避免影響附近雷達系統之操作。
+Korea KCC NCC Wireless Statement:
+5,25GHz - 5,35 GHz 대역을 사용하는 무선 장치는 실내에서만 사용하도록 제한됩니다.
+Japan Wireless Statement:
+5.15 GHz 帯 ~ 5.35 GHz 帯: 屋内のみの使用。
+- 41 -
+
+PAGE 42
+Wireless module country approvals:
+To identify your Motherboard version or revision number, look for "REV: X.X" printed on the PCB on the top left corner of the Motherboard. For
+example, "REV:1.0" means the revision of the motherboard is 1.0. .
+Motherboard revision no.: Wireless module manufacturer, model name:
+B550M DS3H AC rev. 1.0/1.2/1.3 Intel® Corporation 3168NGW
+B550M DS3H AC rev. 1.1 Intel® Corporation 9260NGW
+B550M DS3H AC-Y1 rev. 1.0 Intel® Corporation 3168NGW
+B550M DS3H AC-Y1 rev. 1.2/1.3 Realtek Semiconductor Corp. RTL8821CE
+Country approvals for wireless module 3168NGW:
+Country approvals for wireless module 9260NGW:
+Country approvals for wireless module RTL8821CE:
+- 42 -
+
+PAGE 43
+Contact Us
+GIGA-BYTE TECHNOLOGY CO., LTD.
+Address: No.6, Baoqiang Rd., Xindian Dist., New Taipei City 231, Taiwan
+TEL: +886-2-8912-4000, FAX: +886-2-8912-4005
+Tech. and Non-Tech. Support (Sales/Marketing) : https://esupport.gigabyte.com
+WEB address (English): https://www.gigabyte.com
+WEB address (Chinese): https://www.gigabyte.com/tw
+• GIGABYTE eSupport
+To submit a technical or non-technical (Sales/Marketing) question, please link to:
+https://esupport.gigabyte.com
+- 43 -

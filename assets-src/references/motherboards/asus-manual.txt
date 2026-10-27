@@ -1,0 +1,2466 @@
+
+PAGE 1
+draobrehtoM
+ROG STRIX
+B650-A GAMING
+WIFI
+
+PAGE 2
+E20268
+First Edition
+September 2022
+Copyright © 2022 ASUSTeK COMPUTER INC. All Rights Reserved.
+No part of this manual, including the products and software described in it, may be reproduced,
+transmitted, transcribed, stored in a retrieval system, or translated into any language in any form or by
+any means, except documentation kept by the purchaser for backup purposes, without the express
+written permission of ASUSTeK COMPUTER INC. (“ASUS”).
+Product warranty or service will not be extended if: (1) the product is repaired, modified or altered, unless
+such repair, modification of alteration is authorized in writing by ASUS; or (2) the serial number of the
+product is defaced or missing.
+ASUS PROVIDES THIS MANUAL “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OR CONDITIONS OF
+MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. IN NO EVENT SHALL ASUS, ITS
+DIRECTORS, OFFICERS, EMPLOYEES OR AGENTS BE LIABLE FOR ANY INDIRECT, SPECIAL,
+INCIDENTAL, OR CONSEQUENTIAL DAMAGES (INCLUDING DAMAGES FOR LOSS OF PROFITS,
+LOSS OF BUSINESS, LOSS OF USE OR DATA, INTERRUPTION OF BUSINESS AND THE LIKE),
+EVEN IF ASUS HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES ARISING FROM
+ANY DEFECT OR ERROR IN THIS MANUAL OR PRODUCT.
+SPECIFICATIONS AND INFORMATION CONTAINED IN THIS MANUAL ARE FURNISHED FOR
+INFORMATIONAL USE ONLY, AND ARE SUBJECT TO CHANGE AT ANY TIME WITHOUT NOTICE,
+AND SHOULD NOT BE CONSTRUED AS A COMMITMENT BY ASUS. ASUS ASSUMES NO
+RESPONSIBILITY OR LIABILITY FOR ANY ERRORS OR INACCURACIES THAT MAY APPEAR IN
+THIS MANUAL, INCLUDING THE PRODUCTS AND SOFTWARE DESCRIBED IN IT.
+Products and corporate names appearing in this manual may or may not be registered trademarks or
+copyrights of their respective companies, and are used only for identification or explanation and to the
+owners’ benefit, without intent to infringe.
+ii
+
+PAGE 3
+Contents
+Safety information ............................................................................................................iv
+About this guide ................................................................................................................v
+ROG STRIX B650-A GAMING WIFI specifications summary ........................................vi
+Connectors with shared bandwidth ................................................................................x
+Package contents .............................................................................................................xi
+Installation tools and components ................................................................................xii
+Chapter 1: Product Introduction
+1.1 Before you proceed .........................................................................................1-1
+1.2 Motherboard layout..........................................................................................1-2
+Chapter 2: Basic Installation
+2.1 Building your PC system.................................................................................2-1
+2.1.1 CPU installation.................................................................................2-1
+2.1.2 Cooling system installation................................................................2-3
+2.1.3 DIMM installation...............................................................................2-6
+2.1.4 M.2 installation ..................................................................................2-7
+2.1.5 Motherboard installation ..................................................................2-11
+2.1.6 ATX power connection ....................................................................2-12
+2.1.7 SATA device connection .................................................................2-13
+2.1.8 Front I/O connector .........................................................................2-14
+2.1.9 Expansion card installation .............................................................2-15
+2.1.10 Wi-Fi moving antenna installation ...................................................2-18
+2.2 BIOS update utility .........................................................................................2-19
+2.3 Motherboard rear and audio connections ...................................................2-20
+2.3.1 Rear I/O connection ........................................................................2-20
+2.3.2 Audio I/O connections .....................................................................2-21
+2.4 Starting up for the first time ..........................................................................2-24
+2.5 Turning off the computer ..............................................................................2-24
+Chapter 3: BIOS and RAID Support
+3.1 Knowing BIOS ..................................................................................................3-1
+3.2 BIOS Setup program ........................................................................................3-2
+3.3 ASUS EZ Flash 3 ..............................................................................................3-3
+3.4 ASUS CrashFree BIOS 3..................................................................................3-4
+3.5 RAID configurations ........................................................................................3-5
+Appendix
+Notices ...........................................................................................................................A-1
+Warranty .......................................................................................................................A-12
+ASUS contact information ..........................................................................................A-14
+Service and Support ...................................................................................................A-14
+iii
+
+PAGE 4
+Safety information
+Electrical safety
+• To prevent electrical shock hazard, disconnect the power cable from the electrical
+outlet before relocating the system.
+• When adding or removing devices to or from the system, ensure that the power cables
+for the devices are unplugged before the signal cables are connected. If possible,
+disconnect all power cables from the existing system before you add a device.
+• Before connecting or removing signal cables from the motherboard, ensure that all
+power cables are unplugged.
+• Seek professional assistance before using an adapter or extension cord. These
+devices could interrupt the grounding circuit.
+• Ensure that your power supply is set to the correct voltage in your area. If you are not
+sure about the voltage of the electrical outlet you are using, contact your local power
+company.
+• If the power supply is broken, do not try to fix it by yourself. Contact a qualified service
+technician or your retailer.
+Operation safety
+• Before installing the motherboard and adding devices on it, carefully read all the
+manuals that came with the package.
+• Before using the product, ensure all cables are correctly connected and the power
+cables are not damaged. If you detect any damage, contact your dealer immediately.
+• To avoid short circuits, keep paper clips, screws, and staples away from connectors,
+slots, sockets and circuitry.
+• Avoid dust, humidity, and temperature extremes. Do not place the product in any area
+where it may become wet.
+• Place the product on a stable surface.
+• If you encounter technical problems with the product, contact a qualified service
+technician or your retailer.
+• Your motherboard should only be used in environments with ambient temperatures
+between 0°C and 40°C.
+Button/Coin Batteries Safety Information
+WARNING
+KEEP OUT OF REACH OF CHILDREN
+Swallowing can lead to chemical burns,
+perforation of soft tissue, and death. Severe
+burns can occur within 2 hours of ingestion.
+Seek medical attention immediately.
+iv
+
+PAGE 5
+About this guide
+This user guide contains the information you need when installing and configuring the
+motherboard.
+How this guide is organized
+This guide contains the following parts:
+• Chapter 1: Product Introduction
+This chapter describes the features of the motherboard and the new technology it
+supports. It includes description of the switches, jumpers, and connectors on the
+motherboard.
+• Chapter 2: Basic Installation
+This chapter lists the hardware setup procedures that you have to perform when
+installing system components.
+• Chapter 3: BIOS and RAID Support
+This chapter tells how to boot into the BIOS, upgrade BIOS using the EZ Flash Utility
+and support on RAID.
+Where to find more information
+Refer to the following sources for additional information and for product and software
+updates.
+1. ASUS website
+The ASUS website (www.asus.com) provides updated information on ASUS hardware
+and software products.
+2. Optional documentation
+Your product package may include optional documentation, such as warranty flyers,
+that may have been added by your dealer. These documents are not part of the
+standard package.
+Conventions used in this guide
+To ensure that you perform certain tasks properly, take note of the following symbols used
+throughout this user guide.
+CAUTION: Information to prevent damage to the components and injuries to
+yourself when trying to complete a task.
+IMPORTANT: Instructions that you MUST follow to complete a task.
+NOTE: Tips and additional information to help you complete a task.
+v
+
+PAGE 6
+ROG STRIX B650-A GAMING WIFI specifications
+summary
+AMD Socket AM5 for AMD Ryzen™ 7000 Series Desktop Processors*
+CPU
+* Refer to www.asus.com for CPU support list.
+Chipset AMD B650 Chipset
+4 x DIMM, Max. 128GB, DDR5 6400+(OC) / 6200(OC) / 6000(OC) /
+5800(OC) / 5600(OC) / 5400(OC) / 5200 / 5000 / 4800 ECC and Non-ECC,
+Un-buffered Memory*
+Dual Channel Memory Architecture
+Supports AMD EXTended Profiles for Overclocking (EXPO™)
+Memory
+OptiMem II
+* Supported memory types, data rate(Speed), and number of DRAM modules
+vary depending on the CPU and memory configuration, for more information
+refer to www.asus.com for memory support list.
+* Non-ECC, un-buffered memory supports On-Die ECC function.
+1 x DisplayPort*
+1 x HDMI® port**
+Graphics
+* Supports max. 8K@60Hz as specified in DisplayPort 1.4.
+** Supports 4K@60Hz as specified in HDMI® 2.1.
+AMD Ryzen™ 7000 Series Desktop Processors*
+1 x PCIe 4.0 x16 slot
+AMD B650 Chipset
+Expansion Slots 1 x PCIe 4.0 x16 slot (supports x4 mode)*
+2 x PCIe 4.0/3.0 x1 slots
+* PCIe 4.0 x16 slot (supports x4 mode) from AMD B650 Chipset shares
+bandwidth with M.2_3.
+Total supports 3 x M.2 slots and 4 x SATA 6Gb/s ports*
+AMD Ryzen™ 7000 Series Desktop Processors
+M.2_1 slot (Key M), type 2242/2260/2280
+(supports PCIe 5.0 x4 mode)
+M.2_2 slot (Key M), type 2242/2260/2280
+(supports PCIe 4.0 x4 mode)
+Storage AMD B650 Chipset
+M.2_3 slot (Key M), type 2242/2260/2280/22110
+(supports PCIe 4.0 x4 mode)**
+4 x SATA 6Gb/s ports**
+* AMD RAIDXpert2 Technology supports both PCIe RAID 0/1/10 and SATA RAID
+0/1/10.
+** M.2_3 slot shares bandwidth with PCIEx16_2 slot (supports x4 mode). When
+PCIEx16_2 slot is operating, M.2_3 will be disabled.
+1 x Intel® 2.5Gb Ethernet
+Ethernet
+ASUS LANGuard
+Wi-Fi 6E
+2x2 Wi-Fi 6E (802.11 a/b/g/n/ac/ax)
+Wireless &
+Supports 2.4/5/6GHz frequency band*
+Bluetooth®
+Bluetooth® v5.2
+* WiFi 6E 6GHz regulatory may vary between countries.
+(continued on the next page)
+vi
+
+PAGE 7
+ROG STRIX B650-A GAMING WIFI specifications summary
+Rear USB (Total 9 ports)
+1 x USB 3.2 Gen 2x2 port (1 x USB Type-C®)
+4 x USB 3.2 Gen 2 ports (3 x Type-A + 1 x USB Type-C®)
+4 x USB 2.0 ports
+USB
+Front USB (Total 7 ports)
+1 x USB 3.2 Gen 2 connector (supports USB Type-C®)
+1 x USB 3.2 Gen 1 header supports 2 additional USB 3.2 Gen 1 ports
+2 x USB 2.0 headers support 4 additional USB 2.0 ports
+ROG SupremeFX 7.1 Surround Sound High Definition Audio CODEC
+ALC4080
+- Impedance sense for front and rear headphone outputs
+- Supports: Jack-detection, Multi-streaming, Front Panel Jack-retasking
+- High quality 120 dB SNR stereo playback output and 113 dB SNR
+recording input
+Audio - Supports up to 32-Bit/384 kHz playback
+Audio Features:
+- SupremeFX Shielding Technology
+- Savitech SV3H712 AMP
+- Premium audio capacitors
+- Audio cover
+1 x USB 3.2 Gen 2x2 port (1 x USB Type-C®)
+4 x USB 3.2 Gen 2 ports (3 x Type-A, 1 x USB Type-C®)
+4 x USB 2.0 ports
+1 x DisplayPort
+Back Panel I/O Ports 1 x HDMI® port
+1 x Wi-Fi Module
+1 x Intel® 2.5Gb Ethernet port
+5 x Audio jacks
+1 x BIOS FlashBack™ button
+Fan and Cooling related
+1 x 4-pin CPU Fan header
+1 x 4-pin CPU OPT Fan header
+1 x 4-pin AIO Pump header
+4 x 4-pin Chassis Fan headers
+Power related
+Internal I/O Connectors
+1 x 24-pin Main Power connector
+1 x 8-pin +12V Power connector
+1 x 4-pin +12V Power connector
+Storage related
+3 x M.2 slots (Key M)
+4 x SATA 6Gb/s ports
+(continued on the next page)
+vii
+
+PAGE 8
+ROG STRIX B650-A GAMING WIFI specifications
+summary
+USB
+1 x USB 3.2 Gen 2 connector (supports USB Type-C®)
+1 x USB 3.2 Gen 1 header supports 2 additional USB 3.2 Gen 1 ports
+2 x USB 2.0 headers support 4 additional USB 2.0 ports
+Miscellaneous
+3 x Addressable Gen 2 headers
+1 x Aura RGB header
+Internal I/O Connectors 1 x Clear CMOS header
+1 x CPU Over Voltage jumper
+1 x Front Panel Audio header (AAFP)
+1 x S/PDIF Out header
+1 x 20-3 pin System Panel header with Chassis intrude function
+1 x Thermal Sensor header
+1 x Thunderbolt™ header
+1 x COM_DEBUG header
+Extreme Engine Digi+
+- 5K Black Metallic Capacitors
+ASUS Q-Design
+- M.2 Q-Latch
+- PCIe Slot Q-Release
+- Q-LED
+- Q-DIMM
+- Q-Slot
+ASUS Thermal Solution
+- M.2 heatsink
+Special Features - VRM heatsink design
+ASUS EZ DIY
+- BIOS FlashBack™ button
+- BIOS FlashBack™ LED
+- ProCool
+- Pre-mounted I/O shield
+- SafeSlot
+- SafeDIMM
+Aura Sync
+- Aura RGB header
+- Addressable Gen 2 header
+ROG Exclusive Software
+- GameFirst VI
+- ROG CPU-Z
+Software Features
+- Sonic Studio III + Sonic Studio Virtual Mixer + Sonic Suite
+Companion
+- Sonic Radar III
+(continued on the next page)
+viii
+
+PAGE 9
+ROG STRIX B650-A GAMING WIFI specifications
+summary
+- DTS® Sound Unbound
+- Anti-virus software
+ASUS Exclusive Software
+Armoury Crate
+- AIDA64 Extreme (60 days free trial)
+- Aura Creator
+- Aura Sync
+- Fan Xpert 4
+- Power Saving
+- Two-Way AI Noise Cancellation
+AI Suite 3
+Software Features - TPU
+- DIGI+ VRM
+- Turbo app
+- PC Cleaner
+MyASUS
+WinRAR
+UEFI BIOS
+ASUS EZ DIY
+- ASUS CrashFree BIOS 3
+- ASUS EZ Flash 3
+- ASUS UEFI BIOS EZ Mode
+FlexKey
+BIOS 256 Mb Flash ROM, UEFI AMI BIOS
+Manageability WOL by PME, PXE
+Operating System Windows® 11, Windows® 10 64-bit
+ATX Form Factor
+Form Factor
+12 inch x 9.6 inch (30.5 cm x 24.4 cm)
+• Specifications are subject to change without notice. Please refer to the ASUS website
+for the latest specifications.
+• MyASUS offers a variety of support features such as helping to troubleshoot issues,
+optimizing product performance, integrating ASUS software, and recovery drive
+creation. Please scan the QR Code for installation guide and FAQ.
+ix
+
+PAGE 10
+Connectors with shared bandwidth
+BATTERY
+x
+)eludom
+nip-882
+,tib46(
+1A_MMID
+5RDD
+)eludom
+nip-882
+,tib46(
+2A_MMID
+5RDD
+)eludom
+nip-882
+,tib46(
+1B_MMID
+5RDD
+)eludom
+nip-882
+,tib46(
+2B_MMID
+5RDD
+CPU_OPT
+AIO_PUMP
+CPU_FAN
+CHA_FAN3
+CLRTC
+)3TEKCOS(3_2.M
+)3TEKCOS(2_2.M
+)3TEKCOS(1_2.M
+COM_DEBUG PANEL AAFP
+RWP_XTA
+9_8_1G23U
+1_G6ATAS2_G6ATAS3_G6ATAS4_G6ATAS
+CHA_FAN1 CHA_FAN2
+4NAF_AHC
+HDMI_DP DIGI +VRM
+U32G2_12
+BIOS_FLBK
+FLBK_LED1
+USB_5_15_16_17
+U32G2_C3
+LAN_U32G2_11
+M.2(WIFI)
+AUDIO
+U32G2X2_C1
+2280 2260 2242
+PCIEX16_1
+Super I/O
+2280 2260 2242
+PCIEX1_1
+PCIEX1_2
+2242 2260 2280 22110
+PCIEX16_2
+SPDIF_OUT ADD GEN 2 A _ D 3 D GEN T 2_ _ 2 SENSO CP R U_OV USB_E12 USB_E34
+01C_2G23U
+PLUG_8PIN_PWR
+RGB_HEADER ATX_12V_2ATX_12V_1 CPU
+DRAM VGA
+BOOT
+M.2_1(SOCKET3)
+5P.C0 IXE4SAXTA
+Ethernet
+M.2_2(SOCKET3) 4P.C0 IXE4SAXTA AMD
+B650
+4P.C0 IXE4SAXTAM.2_3(SOCKET3)
+TB_HEADER
+1_2
+NEG
+DDA
+SOCKET AM5
+1st
+256Mb
+BIOS
+A
+A
+Configuration 1 2
+PCIEX16_2 V -
+A
+M.2_3 - V
+M.2_3 slot shares bandwidth with PCIEx16_2 slot (supports x4 mode). When PCIEx16_2
+slot is operating, M.2_3 will be disabled.
+
+PAGE 11
+Package contents
+Check your motherboard package for the following items.
+Motherboard 1 x ROG STRIX B650-A GAMING WIFI motherboard
+Cables 2 x SATA 6Gb/s cables
+1 x ASUS Wi-Fi moving antennas
+1 x Cable ties pack
+2 x M.2 Rubber Packages
+Miscellaneous 1 x M.2 Q-Latch package
+1 x ROG key chain
+1 x ROG Strix sticker
+1 x ROG Strix thank you card
+Documentation 1 x User guide
+If any of the above items is damaged or missing, contact your retailer.
+xi
+
+PAGE 12
+xii
+
+PAGE 13
+ROG STRIX B650-A GAMING WIFI 1-1
+1
+retpahC
+Chapter 1: Product Introduction
+1
+Product Introduction
+1.1 Before you proceed
+Take note of the following precautions before you install motherboard components or
+change any motherboard settings.
+• Unplug the power cord from the wall socket before touching any component.
+• Before handling components, use a grounded wrist strap or touch a safely grounded
+object or a metal object, such as the power supply case, to avoid damaging them due
+to static electricity.
+• Hold components by the edges to avoid touching the ICs on them.
+• Whenever you uninstall any component, place it on a grounded antistatic pad or in
+the bag that came with the component.
+• Before you install or remove any component, ensure that the ATX power supply is
+switched off or the power cord is detached from the power supply. Failure to do so
+may cause severe damage to the motherboard, peripherals, or components.
+• The pin definitions in this chapter are for reference only. The pin names depend on
+the location of the header/jumper/connector.
+• For more information on installing your motherboard, please scan the QR code
+below:
+
+PAGE 14
+1-2 Chapter 1: Product Introduction
+Chapter
+1
+1.2 Motherboard layout
+)eludom
+nip-882
+,tib46(
+1A_MMID
+5RDD
+)eludom
+nip-882
+,tib46(
+2A_MMID
+5RDD
+)eludom
+nip-882
+,tib46(
+1B_MMID
+5RDD
+)eludom
+nip-882
+,tib46(
+2B_MMID
+5RDD
+CPU_OPT
+AIO_PUMP
+CPU_FAN
+CHA_FAN3
+CLRTC
+)3TEKCOS(3_2.M
+)3TEKCOS(2_2.M
+)3TEKCOS(1_2.M
+COM_DEBUG PANEL
+AAFP
+RWP_XTA
+9_8_1G23U
+1_G6ATAS2_G6ATAS3_G6ATAS4_G6ATAS
+CHA_FAN1 CHA_FAN2
+4NAF_AHC
+24.4cm(9.6in)
+HDMI_DP +DVIRGMI
+U32G2_12
+BIOS_FLBK
+FLBK_LED1
+USB_5_15_16_17
+U32G2_C3
+LAN_U32G2_11
+M.2(WIFI)
+AUDIO
+U32G2X2_C1
+2280 2260 2242
+PCIEX16_1
+Super I/O
+2280 2260 2242
+PCIEX1_1
+PCIEX1_2 2242 2260 2280 22110
+PCIEX16_2
+SPDIF_OUT ADD GEN 2 A _ D 3 D GEN T 2_ _ 2 SENSOCPRU_OV USB_E12USB_E34
+01C_2G23U
+)ni21(mc5.03
+ATX_12V_2ATX_12V_1 PLUG_8PIN_PWR
+M.2_1(SOCKET3) 5P.C0 IXE4SAXTA
+Ethernet
+M.2_2(SOCKET3) 4P.C0 IXE4SAXTA AMD
+B650
+4P.C0 IXE4SAXTAM.2_3(SOCKET3)
+TB_HEADER
+REDAEH_BGR CPU DRAM VGA
+BOOT
+1_2 NEG
+DDA
+22 5 6 1 4 2 4
+11
+21
+12
+20
+5
+SOCKET AM5
+8
+9
+1st
+4 2B5I6OMSb
+6
+7
+3
+BATTERY
+4
+15 16 4 19 13 11 18 14 10 4 17
+
+PAGE 15
+ROG STRIX B650-A GAMING WIFI 1-3
+1
+retpahC
+Layout contents Page
+1. CPU socket 1-4
+2. DIMM slots 1-5
+3. Expansion slots 1-7
+4. Fan and Pump headers 1-8
+5. Power connectors 1-9
+6. M.2 slots (SOCKET 3) 1-10
+7. SATA 6Gb/s ports 1-11
+8. USB 3.2 Gen 2 Type-C® Front Panel connector 1-12
+9. USB 3.2 Gen 1 header 1-12
+10. USB 2.0 headers 1-13
+11. Addressable Gen 2 headers 1-14
+12. Aura RGB header 1-15
+13. Clear CMOS header 1-16
+14. CPU Over Voltage jumper 1-17
+15. Front Panel Audio header 1-17
+16. S/PDIF Out header 1-18
+17. System Panel header 1-19
+18. Thermal Sensor header 1-20
+19. Thunderbolt™ header 1-21
+20. BIOS FlashBack™ LED 1-22
+21. Q-LEDs 1-22
+22. 8-pin Power Plug LED 1-23
+
+PAGE 16
+1-4 Chapter 1: Product Introduction
+Chapter
+1
+1. CPU socket
+The motherboard comes with an AM5 socket designed for AMD Ryzen™ 7000 Series
+Desktop Processors.
+SOCKET AM5
+• The AM5 socket has a different pinout design. Ensure that you use a CPU designed
+for the AM5 socket.
+• The CPU fits in only one correct orientation. DO NOT force the CPU into the socket
+to prevent bending the connectors on the socket and damaging the CPU.
+• Ensure that all power cables are unplugged before installing the CPU.
+• Upon purchase of the motherboard, ensure that the PnP cap is on the socket and
+the socket contacts are not bent. Contact your retailer immediately if the PnP cap
+is missing, or if you see any damage to the PnP cap/socket contacts/motherboard
+components. ASUS will shoulder the cost of repair only if the damage is shipment/
+transit-related.
+• Keep the cap after installing the motherboard. ASUS will process Return
+Merchandise Authorization (RMA) requests only if the motherboard comes with the
+cap on the AM5 socket.
+• The product warranty does not cover damage to the socket contacts resulting from
+incorrect CPU installation/removal, or misplacement/loss/incorrect removal of the
+PnP cap.
+
+PAGE 17
+ROG STRIX B650-A GAMING WIFI 1-5
+1
+retpahC
+2. DIMM slots
+The motherboard comes with Dual Inline Memory Modules (DIMM) slots designed for DDR5
+(Double Data Rate 5) memory modules.
+A DDR5 memory module is notched differently from a DDR, DDR2, DDR3 or DDR4
+module. DO NOT install a DDR, DDR2, DDR3 or DDR4 memory module to the DDR5 slot.
+1A_MMID 2A_MMID 1B_MMID 2B_MMID
+1st
+Recommended memory configurations
+DIMM_A1
+DIMM_A2 DIMM_A2 DIMM_A2
+DIMM_B2 DIMM_B1
+DIMM_B2
+
+PAGE 18
+1-6 Chapter 1: Product Introduction
+Chapter
+1
+Memory configurations
+You may install 8GB, 16GB, and 32GB unbuffered, ECC or non-ECC DDR5 DIMMs into the
+DIMM sockets.
+You may install varying memory sizes in Channel A and Channel B. The system maps
+the total size of the lower-sized channel for the dual-channel configuration. Any excess
+memory from the higher-sized channel is then mapped for single-channel operation.
+• The default memory operation frequency is dependent on its Serial Presence Detect
+(SPD), which is the standard way of accessing information from a memory module.
+Under the default state, some memory modules for overclocking may operate at a
+lower frequency than the vendor-marked value.
+• For system stability, use a more efficient memory cooling system to support a full
+memory load or overclocking condition.
+• Always install the DIMMs with the same CAS Latency. For an optimum compatibility,
+we recommend that you install memory modules of the same version or data code
+(D/C) from the same vendor. Check with the vendor to get the correct memory
+modules.
+• Visit the ASUS website for the latest QVL, and memory frequency support depends
+on the CPU types.
+
+PAGE 19
+ROG STRIX B650-A GAMING WIFI 1-7
+1
+retpahC
+3. Expansion slots
+Unplug the power cord before adding or removing expansion cards. Failure to do so may
+cause you physical injury and damage motherboard components.
+BATTERY
+PCIEX16_2
+Please refer to the following tables for the recommended VGA configuration.
+)3TEKCOS(3_2.M
+Configuration 1 2
+PCIEX16_2 V -
+M.2_3 - V
+• Additional PCIe bifurcation and M.2 settings for RAID function are also supported
+when a Hyper M.2 x16 series card is installed.
+• For full details on the PCIe bifurcation, you may visit the support site at
+https://www.asus.com/support/FAQ/1037507/.
+• The Hyper M.2 x16 series card is sold separately.
+• Adjust the PCIe bifurcation under BIOS settings.
+
+PAGE 20
+1-8 Chapter 1: Product Introduction
+Chapter
+1
+4. Fan and Pump headers
+The Fan and Pump headers allow you to connect fans or pumps to cool the system.
+FAN PWM
+FAN IN
+FAN PWR
+GND
+MWP
+NAF
+DNG
+NI
+NAF
+RWP
+NAF
+RWP
+NAF
+NI
+NAF
+DNG
+MWP
+NAF
+A
+A AIO_PUMP
+B
+B CPU_OPT
+C
+C CPU_FAN
+D CHA_FAN4
+E CHA_FAN3
+D
+F CHA_FAN1
+E G CHA_FAN2
+F G
+• DO NOT forget to connect the fan cables to the fan headers. Insufficient air flow
+inside the system may damage the motherboard components. These are not
+jumpers! Do not place jumper caps on the fan headers!
+• Ensure to remove the Fan Header Covers on the CPU_FAN, CPU_OPT, and AIO_
+PUMP headers when installing a fan cable to these headers.
+• Ensure the cable is fully inserted into the header.
+For water cooling kits, connect the pump connector to the AIO_PUMP header.
+Header Max. Current Max. Power Default Speed Shared Control
+CPU_FAN 1A 12W Q-Fan Controlled A
+CPU_OPT 1A 12W Q-Fan Controlled A
+CHA_FAN1 1A 12W Q-Fan Controlled -
+CHA_FAN2 1A 12W Q-Fan Controlled -
+CHA_FAN3 1A 12W Q-Fan Controlled -
+CHA_FAN4 1A 12W Q-Fan Controlled -
+AIO_PUMP 1A 12W Full-Speed -
+
+PAGE 21
+ROG STRIX B650-A GAMING WIFI 1-9
+1
+retpahC
+5. Power connectors
+These Power connectors allow you to connect your motherboard to a power supply.
+The power supply plugs are designed to fit in only one orientation. Find the proper
+orientation and push down firmly until the power supply plugs are fully inserted.
+A ATX_12V_2 B ATX_12V_1
+CCCC DDDD
+V V V V
+A B 21+ 21+ 21+ 21+
+PIN 1 PIN 1
+DDDD
+NNNN
+GGGG
+C ATX_PWR
++3 Volts GND
++12 Volts +5 Volts
++12 Volts +5 Volts
++5V Standby +5 Volts
+Power OK -5 Volts
+GND GND
++5 Volts GND
+GND GND
++5 Volts PSON#
+GND GND
++3 Volts -12 Volts
++3 Volts +3 Volts
+PIN 1
+NI_CD+
+DNG
+NI_CD+
+DNG
+C
+Ensure to connect the 8-pin power plug, or connect both the 8-pin and 4-pin power plugs.
+• We recommend that you use a PSU with a higher power output when configuring a
+system with more power-consuming devices. The system may become unstable or
+may not boot up if the power is inadequate.
+• If you want to use two or more high-end PCI Express x16 cards, use a PSU with
+1000W power or above to ensure the system stability.
+
+PAGE 22
+1-10 Chapter 1: Product Introduction
+Chapter
+1
+6. M.2 slots
+The M.2 slots allow you to install M.2 devices such as M.2 SSD modules.
+A M.2_1(SOCKET3)
+B M.2_2(SOCKET3)
+A C M.2_3(SOCKET3)
+B
+C
+• AMD Ryzen™ 7000 Series Desktop Processors:
+- M.2_1 slot supports PCIe 5.0 x4 mode M Key design and type 2242/2260/2280
+storage devices.
+- M.2_2 slot supports PCIe 4.0 x4 mode M key design and type 2242/2260/2280
+storage devices.
+• AMD B650 Chipset:
+- M.2_3 slot supports PCIe 4.0 x4 mode M key design and type
+2242/2260/2280/22110 storage devices.
+• The M.2 SSD module is purchased separately.
+• AMD RAIDXpert2 Technology supports NVMe RAID 0, 1, and 10 configurations.
+• M.2_3 slot shares bandwidth with PCIEx16_2 slot (supports x4 mode). When
+PCIEx16_2 slot is operating, M.2_3 will be disabled.
+
+PAGE 23
+ROG STRIX B650-A GAMING WIFI 1-11
+1
+retpahC
+7. SATA 6Gb/s ports
+The SATA 6Gb/s ports allow you to connect SATA devices such as optical disc drives
+and hard disk drives via a SATA cable.
+GND
+A A SATA6G_1 RSATA_TXP
+B B SATA6G_2 RSATA_TXN
+GND
+C C SATA6G_3 RSATA_RXN
+D D SATA6G_4 RSATA_RXP
+GND
+If you installed SATA storage devices, you can create a RAID 0/1/10 configuration with
+AMD RAID Xpert2 Technology through the onboard AMD B650 chipset.
+Before creating a RAID set, refer to the RAID Configuration Guide. You can download
+the RAID Configuration Guide from the ASUS website.
+
+PAGE 24
+1-12 Chapter 1: Product Introduction
+Chapter
+1
+8. USB 3.2 Gen 2 Type-C® Front Panel connector
+The USB 3.2 Gen 2 Type-C® connector allows you to connect a USB 3.2 Gen 2
+Type-C® module for an additional USB 3.2 Gen 2 Type-C® port on the front panel. The
+USB 3.2 Gen 2 Type-C® connector provides data transfer speeds of up to 10 Gb/s.
+U32G2_C10
+NC VBUS
+NC TX2+
+CC1 TX2-
+VBUS GND
+RX1- RX2+
+RX1+ RX2-
+GND GND
+TX1- D-
+TX1+ D+
+VBUS CC2
+The USB 3.2 Gen 2 Type-C® module is purchased separately.
+9. USB 3.2 Gen 1 header
+The USB 3.2 Gen 1 header allows you to connect a USB 3.2 Gen 1 module for
+additional USB 3.2 Gen 1 ports. The USB 3.2 Gen 1 header provides data transfer
+speeds of up to 5 Gb/s.
+U32G1_8_9
+PIN 1
+USB3+5V
+USB3+5V IntA_P8_SSRX-
+IntA_P9_SSRX- IntA_P8_SSRX+
+IntA_P9_SSRX+ GND
+GND IntA_P8_SSTX-
+IBntA_P9_SSTX- IntA_P8_SSTX+
+IntA_P9_SSTX+ GND
+GND IntA_P8_D-
+IntA_P9_D- IntA_P8_D+
+IntA_P9_D+ GND
+The USB 3.2 Gen 1 module is purchased separately.
+
+PAGE 25
+ROG STRIX B650-A GAMING WIFI 1-13
+1
+retpahC
+10. USB 2.0 headers
+The USB 2.0 headers allow you to connect USB modules for additional USB 2.0 ports.
+The USB 2.0 headers provide data transfer speeds of up to 480 Mb/s.
+A B
+USB_E12
+A B
+V5+BSU
+V5+BSU
+-1P_BSU
+-2P_BSU
++1P_BSU
++2P_BSU
+DNG
+DNG
+CN
+USB_E34
+PIN 1
+V5+BSU
+V5+BSU
+-3P_BSU
+-4P_BSU
++3P_BSU
++4P_BSU
+DNG
+DNG
+CN
+PIN 1
+DO NOT connect a 1394 cable to the USB connectors. Doing so will damage the
+motherboard!
+The USB 2.0 module is purchased separately.
+
+PAGE 26
+1-14 Chapter 1: Product Introduction
+Chapter
+1
+11. Addressable Gen 2 headers
+The Addressable Gen 2 headers allow you to connect individually addressable RGB
+WS2812B LED strips or WS2812B based LED strips.
+A ADD_GEN 2_1
+A
+B ADD_GEN 2_3
+C ADD_GEN 2_2
+B C
+V5+ ataD dnuorG
+Ground
+Data
+5V
+PIN 1
+PIN 1
+The Addressable Gen 2 header supports WS2812B addressable RGB LED strips (5V/
+Data/Ground), with a maximum power rating of 3A (5V) and the addressable headers on
+this board can handle a combined maximum of 500 LEDs.
+Before you install or remove any component, ensure that the power supply is switched off
+or the power cord is detached from the power supply. Failure to do so may cause severe
+damage to the motherboard, peripherals, or components.
+• Actual lighting and color will vary with LED strip.
+• If your LED strip does not light up, check if the addressable RGB LED strip is
+connected in the correct orientation, and the 5V connector is aligned with the 5V
+header on the motherboard.
+• The addressable RGB LED strip will only light up when the system is powered on.
+• The addressable RGB LED strip is purchased separately.
+
+PAGE 27
+ROG STRIX B650-A GAMING WIFI 1-15
+1
+retpahC
+12. Aura RGB header
+The Aura RGB header allows you to connect RGB LED strips.
+RGB_HEADER
+PIN 1
++12VG R B
+The Aura RGB header supports 5050 RGB multi-color LED strips (12V/G/R/B), with a
+maximum power rating of 3A (12V).
+Before you install or remove any component, ensure that the power supply is switched off
+or the power cord is detached from the power supply. Failure to do so may cause severe
+damage to the motherboard, peripherals, or components.
+• Actual lighting and color will vary with LED strip.
+• If your LED strip does not light up, check if the RGB LED extension cable and the
+RGB LED strip is connected in the correct orientation, and the 12V connector is
+aligned with the 12V header on the motherboard.
+• The LED strip will only light up when the system is powered on.
+• The LED strip is purchased separately.
+
+PAGE 28
+1-16 Chapter 1: Product Introduction
+Chapter
+1
+13. Clear CMOS header
+The Clear CMOS header allows you to clear the Real Time Clock (RTC) RAM in
+the CMOS, which contains the date, time, system passwords, and system setup
+parameters.
+CLRTC
+TAB_V3+ DNG
+PIN 1
+To erase the RTC RAM:
+1. Turn OFF the computer and unplug the power cord.
+2. Short-circuit pin 1-2 with a metal object or jumper cap for about 5-10 seconds.
+3. Plug the power cord and turn on the computer.
+4. Hold down the <Del> key during the boot process and enter BIOS setup to re-
+enter data.
+DO NOT short-circuit the pins except when clearing the RTC RAM. Short-circuiting or
+placing a jumper cap will cause system boot failure!
+If the steps above do not help, remove the onboard button cell battery and move the
+jumper again to clear the CMOS RTC RAM data. After clearing the CMOS, reinstall the
+button cell battery.
+
+PAGE 29
+ROG STRIX B650-A GAMING WIFI 1-17
+1
+retpahC
+15. Front Panel Audio header
+The front panel audio header is for a chassis-mounted front panel audio I/O module
+that supports HD Audio. Connect one end of the front panel audio I/O module cable to
+this header.
+DNGA
+L1TROP
+CN
+R1TROP
+RUTER_1ESNES
+R2TROP DNES_ESNES
+RUTER_2ESNES
+L2TROP
+14. CPU Over Voltage jumper
+The CPU Over Voltage jumper allows you to set a higher CPU voltage for a flexible
+overclocking system (depending on the type of the installed CPU). Set to pins 2-3 to
+increase the CPU voltage setting, or set to pins 1-2 to use the default CPU voltage
+setting.
+CPU_OV
+1 2 2 3
+Disable Enable
+(Default)
+AAFP
+PIN 1
+HD-audio-compliant
+pin definition
+We recommend that you connect a high-definition front panel audio module to this
+connector to avail of the motherboard’s high-definition audio capability.
+
+PAGE 30
+1-18 Chapter 1: Product Introduction
+Chapter
+1
+16. S/PDIF Out header
+This header is for an additional Sony/Philips Digital Interface (S/PDIF) port. Connect
+the S/PDIF Out module cable to this header, then install the module to a slot opening
+at the back of the system chassis.
+SPDIF_OUT
+V5+ TUOFIDPS DNG
+PIN 1
+The S/PDIF module is purchased separately.
+
+PAGE 31
+ROG STRIX B650-A GAMING WIFI 1-19
+1
+retpahC
+17. System Panel header
+The System Panel header supports several chassis-mounted functions.
+PLEDPWRSWSPEAKER
+PIN 1
+HDD_LED RESET PLED
++DELP
++DEL_DDH
+-DELP
+-DEL_DDH
+#NTBRWP
+dnuorG
+DNG
+#NOCTSR CN
+V5+
++DELP
+dnuorG dnuorG
+-DELP
+rekaepS #redurtnI
+DNG
+PANEL CHASSIS
+• System Power LED header (PLED)
+The 2-pin and/or 3-1 pin headers allow you to connect the System Power LED. The
+System Power LED lights up when the system is connected to a power source, or
+when you turn on the system power, and blinks when the system is in sleep mode.
+• Storage Device Activity LED header (HDD_LED)
+The 2-pin header allows you to connect the Storage Device Activity LED. The Storage
+Device Activity LED lights up or blinks when data is read from or written to the storage
+device or storage device add-on card.
+• System Warning Speaker header (SPEAKER)
+The 4-pin header allows you to connect the chassis-mounted system warning
+speaker. The speaker allows you to hear system beeps and warnings.
+• Power Button/Soft-off Button header (PWRSW)
+The 3-1 pin header allows you to connect the system power button. Press the
+power button to power up the system, or put the system into sleep or soft-off mode
+(depending on the operating system settings).
+• Reset button header (RESET)
+The 2-pin header allows you to connect the chassis-mounted reset button. Press the
+reset button to reboot the system.
+• Chassis intrusion header (CHASSIS)
+The 2-pin header allows you to connect the chassis-mounted intrusion detection
+sensor or switch. The chassis intrusion sensor or switch sends a high-level signal
+to the header when a chassis component is removed or replaced, the signal is then
+generated as a chassis intrusion event.
+
+PAGE 32
+1-20 Chapter 1: Product Introduction
+Chapter
+1
+18. Thermal Sensor header
+The Thermal Sensor header allows you to connect a sensor to monitor the
+temperature of the devices and the critical components inside the motherboard.
+Connect the thermal sensor and place it on the device or the motherboard’s
+component to detect its temperature.
+T_SENSOR
+NI
+ROSNES
+DNG
+PIN 1
+The thermal sensor is purchased separately.
+
+PAGE 33
+ROG STRIX B650-A GAMING WIFI 1-21
+1
+retpahC
+19. ThunderboltTM header
+The Thunderbolt™ header allows you to connect an add-on Thunderbolt™ I/O
+card that supports Intel®’s Thunderbolt™ Technology, allowing you to connect
+Thunderbolt™-enabled devices to form a daisy chain-configuration.
+PIN 1
+LCS_C2I
+RWP_ECROF
+ADS_C2I
+TNEVE_GULP_OIC_BT
+#QRI_C2I
+#3S_PLS
+NE_REWOP_3DTR
+#5S_PLS
+CN
+DNG
+N_TSREP
+#EKAW
+WS_3DTR
+TB_HEADER
+• The add-on Thunderbolt™ I/O card and Thunderbolt™ cables are purchased
+separately.
+• Please visit the official website of your purchased Thunderbolt™ card for more details
+on compatibility.
+Ensure to install the Thunderbolt™ series card to a PCIe slot from PCH.
+
+PAGE 34
+1-22 Chapter 1: Product Introduction
+Chapter
+1
+20. BIOS FlashBack™ LED
+The FlashBack™ LED lights up or blinks to indicate the status of the BIOS
+FlashBack™ LED.
+FLBK_LED
+Refer to the BIOS update utility section for more information on using the BIOS
+FlashBack™ feature.
+21. Q-LEDs
+The Q-LEDs check key components (CPU, DRAM, VGA, and booting devices) during
+the motherboard booting process. If an error is found, the critical component’s LED
+stays lit up until the problem is solved.
+CPU (RED)
+DRAM (YELLOW)
+VGA (WHITE)
+BOOT (YELLOW GREEN)
+The Q-LEDs provide the most probable cause of an error code as a starting point for
+troubleshooting. The actual cause may vary from case to case.
+
+PAGE 35
+ROG STRIX B650-A GAMING WIFI 1-23
+1
+retpahC
+22. 8-pin Power Plug LED
+The 8-pin Power Plug LED lights up to indicate that the 8-pin power plug is not
+connected.
+PLUG_8PIN_PWR
+
+PAGE 36
+1-24 Chapter 1: Product Introduction
+Chapter
+1
+
+PAGE 37
+ROG STRIX B650-A GAMING WIFI 2-1
+2
+retpahC
+Chapter 2: Basic Installation
+2
+Basic Installation
+2.1 Building your PC system
+The diagrams in this section are for reference only. The motherboard layout may vary with
+models, but the installation steps are the same for all models.
+2.1.1 CPU installation
+• Ensure that you use a CPU designed for the AM5 socket. The CPU fits in only one
+correct orientation. DO NOT force the CPU into the socket to prevent bending the
+pins and damaging the CPU.
+• ASUS will not cover damages resulting from incorrect CPU installation/removal,
+incorrect CPU orientation/placement, or other damages resulting from negligence by
+the user.
+Unplug all power cables before installing the CPU.
+
+PAGE 38
+2-2 Chapter 2: Basic Installation
+Chapter
+2
+
+PAGE 39
+ROG STRIX B650-A GAMING WIFI 2-3
+2
+retpahC
+2.1.2 Cooling system installation
+Apply the Thermal Interface Material
+to the CPU cooling system and CPU
+before you install the cooling system, if
+necessary.
+We recommend using AM5 compatible
+coolers with stock AM5 backplate to
+prevent potential damages to the pins in
+the socket.
+To install a CPU heatsink and fan assembly (Type 1)
+
+PAGE 40
+2-4 Chapter 2: Basic Installation
+Chapter
+2
+To install a CPU heatsink and fan assembly (Type 2)
+When using this type of CPU fan, remove the screws and
+the retention module only. Do not remove the plate on the
+bottom.
+
+PAGE 41
+ROG STRIX B650-A GAMING WIFI 2-5
+2
+retpahC
+To install an AIO cooler
+If you wish to install an AIO cooler, we recommend installing the AIO cooler after installing
+the motherboard into the chassis.
+AIO_PUMP
+CPU_FAN
+CPU_OPT
+
+PAGE 42
+2-6 Chapter 2: Basic Installation
+Chapter
+2
+2.1.3 DIMM installation
+To remove a DIMM
+
+PAGE 43
+ROG STRIX B650-A GAMING WIFI 2-7
+2
+retpahC
+2.1.4 M.2 installation
+Supported M.2 type varies per motherboard.
+If the thermal pad on the M.2 heatsink becomes damaged, we recommend replacing it
+with a thermal pad with a thickness of 1.25mm.
+• The illustrations only show the installation steps for a single M.2 slot, the steps are
+the same for the other M.2 slots if you wish to install an M.2 to another M.2 slot.
+• Use a Phillips screwdriver when removing or installing the screws or screw stands
+mentioned in this section.
+• The M.2 is purchased separately.
+1. Loosen the screws from the M.2 heatsink.
+2. Lift and remove the heatsink.
+1
+1 2
+1
+2
+1
+1
+2
+1
+
+PAGE 44
+2-8 Chapter 2: Basic Installation
+Chapter
+2
+3. Install your M.2 to your M.2 slot. The steps may differ between installing M.2 of
+different lengths, please refer to the different types and their installation steps below:
+• To install an M.2 to M.2_3 slot
+For 2242, 2260, 2280, 22110 length
+A. R otate and adjust the M.2 Q-latch so that the handle points away
+from the M.2 slot.
+B. Install your M.2 to the M.2 slot.
+C. Rotate the M.2 Q-Latch clockwise to secure the M.2 in place.
+
+PAGE 45
+ROG STRIX B650-A GAMING WIFI 2-9
+2
+retpahC
+• To install an M.2 to M.2_1 and M.2_2 slot
+For 2280, 2260, 2242 length
+A. ( optional) Install the bundled M.2 rubber pad if you are installing a
+single sided M.2 storage device. DO NOT install the bundled M.2
+rubber pads when installing a double-sided M.2 storage device. The
+rubber pad installed by default is compatible with double sided M.2
+storage devices.
+B. R otate and adjust the M.2 Q-latch so that the handle points away
+from the M.2 slot.
+C. Install your M.2 to the M.2 slot.
+D. Rotate the M.2 Q-Latch clockwise to secure the M.2 in place.
+A
+OPTIONAL
+B
+D
+C
+A
+OPTIONAL
+B
+D
+C
+
+PAGE 46
+2-10 Chapter 2: Basic Installation
+Chapter
+2
+4. Remove the plastic film from the thermal pad on the bottom of the heatsink.
+If the thermal pad on the M.2 heatsink becomes damaged and needs to replaced, we
+recommend replacing it with a thermal pad with a thickness of 1.25mm.
+5. Replace the heatsink.
+6. Secure the heatsink using the screws removed previously.
+6
+4
+6
+5 6
+5
+6
+6
+4
+5
+6
+4
+
+PAGE 47
+ROG STRIX B650-A GAMING WIFI 2-11
+2
+retpahC
+2.1.5 Motherboard installation
+1. Place the motherboard into the chassis, ensuring that its rear I/O ports are aligned to
+the chassis’ rear I/O panel.
+2. Place nine (9) screws into the holes indicated by circles to secure the motherboard to
+the chassis.
+DO NOT over tighten the screws! Doing so can damage the motherboard.
+
+PAGE 48
+2-12 Chapter 2: Basic Installation
+Chapter
+2
+2.1.6 ATX power connection
+OR AND
+• DO NOT connect the 4-pin power plug only, the motherboard may overheat under
+heavy usage.
+• Ensure to connect the 8-pin power plug, or both the 8-pin and 4-pin power plugs.
+
+PAGE 49
+ROG STRIX B650-A GAMING WIFI 2-13
+2
+retpahC
+2.1.7 SATA device connection
+OR
+
+PAGE 50
+2-14 Chapter 2: Basic Installation
+Chapter
+2
+2.1.8 Front I/O connector
+To install front panel connector To install USB 3.2 Gen 2 Type-C®
+connector
+USB 3.2 Gen 2 Type-C®
+This connector will only fit in one
+orientation. Push the connector until it
+clicks into place.
+To install USB 3.2 Gen 1 connector To install USB 2.0 connector
+USB 2.0
+USB 3.2 Gen 1
+To install front panel audio connector
+AAFP
+
+PAGE 51
+ROG STRIX B650-A GAMING WIFI 2-15
+2
+retpahC
+2.1.9 Expansion card installation
+To install PCIe x16 cards
+To install PCIe x1 card
+
+PAGE 52
+2-16 Chapter 2: Basic Installation
+Chapter
+2
+To install Thunderbolt™ series card
+6-pin PCIe power connector
+USB Type-C®
+port connects
+to Thunderbolt
+devices
+MiniDP in port
+connects to DP
+out port on the
+motherboard
+or a VGA card
+USB 2.0 header
+Thunderbolt™ header
+Ensure to install the Thunderbolt™ series card to a PCIe slot from PCH.
+• Step 6 is optional, please connect a 6-pin PCIe power connector when you wish to
+use the USB Type-C® port Thunderbolt™ quick charge feature to charge a 5V or
+more device.
+• The TypeC_1 port can support up to 20V devices, and the TypeC_2 port can support
+up to 9V devices when the 6-pin PCIe power connector is connected.
+• The Thunderbolt™ series card is sold separately.
+• Please visit the official website of your purchased ThunderboltTM card for more details
+on compatibility.
+
+PAGE 53
+ROG STRIX B650-A GAMING WIFI 2-17
+2
+retpahC
+Using the PCIe Slot Q-Release
+The PCIEX16_1 slot comes with a PCIe Slot Q-Release button allowing you to easily
+remove an expansion card installed to this PCIe slot, even when the expansion card may be
+blocking the PCIe push-latch, such as a graphics card.
+Before installing an expansion card:
+Pressing the PCIe Slot Q-Release button before installing an expansion card to this slot will
+ensure the PCIe push-latch is completely pushed down before installation.
+To release an expansion card using the PCIe Slot Q-Release:
+Slightly lift the expansion card with one hand and press the PCIe Slot Q-Release button with
+the other hand. This should release the expansion card so that you can remove it with ease.
+The illustration below is for reference only. The motherboard and PCIe Slot Q-Release
+button may differ between models, but the steps for using the PCIe Slot Q-Release remain
+the same.
+
+PAGE 54
+2-18 Chapter 2: Basic Installation
+Chapter
+2
+2.1.10 Wi-Fi moving antenna installation
+Installing the ASUS Wi-Fi moving antenna
+Connect the bundled Wi-Fi moving antenna connectors to the Wi-Fi ports at the back of the
+chassis.
+• Ensure that the Wi-Fi moving antenna is securely installed to the Wi-Fi ports.
+• Ensure that the antenna is at least 20 cm away from all persons.
+The illustration above is for reference only. The I/O port layout may vary with models, but
+the Wi-Fi antenna installation procedure is the same for all models.
+
+PAGE 55
+ROG STRIX B650-A GAMING WIFI 2-19
+2
+retpahC
+2.2 BIOS update utility
+BIOS FlashBack™
+BIOS FlashBack™ allows you to easily update the BIOS without entering the existing BIOS
+or operating system.
+To use BIOS FlashBack™:
+1. Insert a USB storage device to the BIOS FlashBack™ port.
+We recommend you to use a USB 2.0 storage device to save the latest BIOS version for
+better compatibility and stability.
+2. Visit https://www.asus.com/support/ and download the latest BIOS version for this
+motherboard.
+3. Manually rename the file as SB650A.CAP, or launch the BIOSRenamer.exe
+application to automatically rename the file, then copy it to your USB storage device.
+The BIOSRenamer.exe application is zipped together with your BIOS file when you
+download a BIOS file for a BIOS FlashBack™ compatible motherboard.
+4. Shut down your computer.
+5. Press the BIOS FlashBack™ button for three (3) seconds until the BIOS FlashBack™
+LED blinks three times, indicating that the BIOS FlashBack™ function is enabled.
+BIOS FlashBack™ button BIOS FlashBack™ port
+6. Wait until the light goes out, indicating that the BIOS updating process is completed.
+For more BIOS update utilities in BIOS setup, refer to the section Updating BIOS in
+Chapter 3.
+• Do not unplug portable disk, power system, or press the CLR_CMOS button while
+BIOS update is ongoing, otherwise update will be interrupted. In case of interruption,
+please follow the steps again.
+• If the light flashes for five seconds and turns into a solid light, this means that the
+BIOS FlashBack™ is not operating properly. This may be caused by improper
+installation of the USB storage device and filename/file format error. If this scenario
+happens, please restart the system to turn off the light.
+• Updating BIOS may have risks. If the BIOS program is damaged during the process
+and results to the system’s failure to boot up, please contact your local ASUS Service
+Center.
+
+PAGE 56
+2-20 Chapter 2: Basic Installation
+Chapter
+2
+For more information on using the BIOS FlashBack™ feature, please refer to
+https://www.asus.com/support/, or by scanning the QR code below.
+2.3 Motherboard rear and audio connections
+2.3.1 Rear I/O connection
+1 2 3 4
+5 6 7 8 9 10 11
+Rear panel connectors
+1. DisplayPort
+2. USB 3.2 Gen 2 Type-A ports 1 and 2
+3. USB 2.0 ports 5, 15, 16, and 17
+4. Intel® 2.5Gb Ethernet port*
+5. HDMI® port
+6. BIOS Flashback™ button
+7. USB 3.2 Gen 2 Type-A port 11
+8. USB 3.2 Gen 2 Type-C® port C3
+9. Wi-Fi module
+10. USB 3.2 Gen 2x2 Type-C® port C1
+11. Audio Jacks**
+* and ** : Refer to the tables on the next page for LAN port LEDs, and audio port definitions.
+We strongly recommend that you connect your devices to ports with matching data
+transfer rate. Please connect your USB 3.2 Gen 1 devices to USB 3.2 Gen 1 ports and
+your USB 3.2 Gen 2 devices to USB 3.2 Gen 2 ports for faster and better performance for
+your devices.
+
+PAGE 57
+ROG STRIX B650-A GAMING WIFI 2-21
+2
+retpahC
+* Intel® 2.5Gb Ethernet port LED indications
+Activity Link LED Speed LED ACT/LINK SPEED
+LED LED
+Status Description Status Description
+OFF No link OFF No link
+GREEN Linked OFF 100 Mbps / 10 Mbps
+connection
+BLINKING Data activity Ethernet port
+GREEN 2.5 Gbps connection
+ORANGE 1 Gbps connection
+** Audio 2, 4, 5.1 or 7.1-channel configuration
+Port 2-channel 4-channel 5.1-channel 7.1-channel
+Light Blue - - - Side Speaker
+(Rear panel) Out
+Lime Front Speaker Front Speaker Front Speaker Front Speaker
+(Rear panel) Out Out Out Out
+Pink - - - -
+(Rear panel)
+Black - Rear Speaker Rear Speaker Rear Speaker
+(Rear panel) Out Out Out
+Orange - - Center/ Center/
+(Rear panel) Subwoofer Subwoofer
+2.3.2 Audio I/O connections
+Audio I/O ports
+Connect to Headphone and Mic
+
+PAGE 58
+2-22 Chapter 2: Basic Installation
+Chapter
+2
+Connect to 2-channel Speakers
+Connect to 4-channel Speakers
+Connect to 5.1-channel Speakers
+
+PAGE 59
+ROG STRIX B650-A GAMING WIFI 2-23
+2
+retpahC
+Connect to 7.1-channel Speakers
+
+PAGE 60
+2-24 Chapter 2: Basic Installation
+Chapter
+2
+2.4 Starting up for the first time
+1. After making all the connections, replace the system case cover.
+2. Ensure that all switches are off.
+3. Connect the power cord to the power connector at the back of the system chassis.
+4. Connect the power cord to a power outlet that is equipped with a surge protector.
+5. Turn on the devices in the following order:
+a. Monitor
+b. External storage devices (starting with the last device on the chain)
+c. System power
+6. After applying power, the system power LED on the system front panel case lights
+up. For systems with ATX power supplies, the system LED lights up when you press
+the ATX power button. If your monitor complies with the “green” standards or if it has
+a “power standby” feature, the monitor LED may light up or change from orange to
+green after the system LED turns on.
+The system then runs the power-on self tests (POST). While the tests are running,
+the BIOS beeps (refer to the BIOS beep codes table) or additional messages appear
+on the screen. If you do not see anything within 30 seconds from the time you turned
+on the power, the system may have failed a power-on test. Check the jumper settings
+and connections or call your retailer for assistance.
+BIOS Beep Description
+VGA detected
+One short beep Quick boot set to disabled
+No keyboard detected
+One continuous beep followed by two
+No memory detected
+short beeps then a pause (repeated)
+One continuous beep followed by three
+No VGA detected
+short beeps
+One continuous beep followed by four
+Hardware component failure
+short beeps
+7. At power on, hold down the <Delete> key to enter the BIOS Setup. Follow the
+instructions in Chapter 3.
+2.5 Turning off the computer
+While the system is ON, press the power button for less than four seconds to put the system
+on sleep mode or soft-off mode, depending on the BIOS setting. Press the power button
+for more than four seconds to let the system enter the soft-off mode regardless of the BIOS
+setting.
+
+PAGE 61
+ROG STRIX B650-A GAMING WIFI 3-1
+3
+retpahC
+Chapter 3: BIOS and RAID Support
+3
+BIOS and RAID Support
+For more details on BIOS and RAID configurations, please refer to www.asus.com/
+support.
+3.1 Knowing BIOS
+The new ASUS UEFI BIOS is a Unified Extensible Interface that complies with UEFI
+architecture, offering a user-friendly interface that goes beyond the traditional keyboard-
+only BIOS controls to enable a more flexible and convenient mouse input. You can easily
+navigate the new UEFI BIOS with the same smoothness as your operating system. The
+term “BIOS” in this user manual refers to “UEFI BIOS” unless otherwise specified.
+BIOS (Basic Input and Output System) stores system hardware settings such as storage
+device configuration, overclocking settings, advanced power management, and boot
+device configuration that are needed for system startup in the motherboard CMOS. In
+normal circumstances, the default BIOS settings apply to most conditions to ensure
+optimal performance. DO NOT change the default BIOS settings except in the following
+circumstances:
+• An error message appears on the screen during the system bootup and requests you
+to run the BIOS Setup.
+• You have installed a new system component that requires further BIOS settings or
+update.
+Inappropriate BIOS settings may result to instability or boot failure. We strongly
+recommend that you change the BIOS settings only with the help of a trained
+service personnel.
+BIOS settings and options may vary due to different BIOS release versions. Please refer
+to the latest BIOS version for settings and options.
+
+PAGE 62
+3-2 Chapter 3: BIOS and RAID Support
+Chapter
+3
+3.2 BIOS Setup program
+Use the BIOS Setup to update the BIOS or configure its parameters. The BIOS screens
+include navigation keys and brief onscreen help to guide you in using the BIOS Setup
+program.
+Entering BIOS at startup
+To enter BIOS Setup at startup, press <Delete> or <F2> during the Power-On Self Test
+(POST). If you do not press <Delete> or <F2>, POST continues with its routines.
+Entering BIOS Setup after POST
+To enter BIOS Setup after POST:
+• Press <Ctrl>+<Alt>+<Delete> simultaneously.
+• Press the reset button on the system chassis.
+• Press the power button to turn the system off then back on. Do this option only if you
+failed to enter BIOS Setup using the first two options.
+After doing either of the three options, press <Delete> key to enter BIOS.
+• Ensure that a USB mouse is connected to your motherboard if you want to use the
+mouse to control the BIOS setup program.
+• If the system becomes unstable after changing any BIOS setting, load the default
+settings to ensure system compatibility and stability. Select the Load Optimized
+Defaults item under the Exit menu or press hotkey <F5>.
+• If the system fails to boot after changing any BIOS setting, try to clear the CMOS and
+reset the motherboard to the default value.
+• The BIOS setup program does not support Bluetooth devices.
+BIOS menu screen
+The BIOS Setup program can be used under two modes: EZ Mode and Advanced Mode.
+You can change modes from Setup Mode in Boot menu or by pressing the <F7> hotkey.
+
+PAGE 63
+ROG STRIX B650-A GAMING WIFI 3-3
+3
+retpahC
+3.3 ASUS EZ Flash 3
+The ASUS EZ Flash 3 feature allows you to update the BIOS without using an OS-based
+utility.
+Ensure to load the BIOS default settings to ensure system compatibility and stability.
+Select the Load Optimized Defaults item under the Exit menu or press hotkey <F5>.
+To update the BIOS:
+• This function can support devices such as a USB flash disk with FAT 32/16 format
+and single partition only.
+• DO NOT shut down or reset the system while updating the BIOS to prevent system
+boot failure!
+1. Insert the USB flash disk that contains the latest BIOS file to the USB port.
+2. Enter the Advanced Mode of the BIOS setup program. Go to the Tool menu to select
+ASUS EZ Flash 3 Utility and press <Enter>.
+3. Press the Left/Right arrow keys to switch to the Drive field.
+4. Press the Up/Down arrow keys to find the USB flash disk that contains the latest
+BIOS, and then press <Enter>.
+5. Press the Left/Right arrow keys to switch to the Folder field.
+6. Press the Up/Down arrow keys to find the BIOS file, and then press <Enter> to
+perform the BIOS update process. Reboot the system when the update process is
+done.
+
+PAGE 64
+3-4 Chapter 3: BIOS and RAID Support
+Chapter
+3
+3.4 ASUS CrashFree BIOS 3
+The ASUS CrashFree BIOS 3 utility is an auto recovery tool that allows you to restore the
+BIOS file when it fails or gets corrupted during the updating process. You can restore a
+corrupted BIOS file using a USB flash drive that contains the BIOS file.
+Recovering the BIOS
+1. Download the latest BIOS version for this motherboard from
+https://www.asus.com/support/.
+2. Rename the BIOS file as ASUS.CAP or SB650A.CAP and copy the renamed BIOS
+file to a USB flash drive.
+3. Turn on the system.
+4. Insert the USB flash drive containing the BIOS file to a USB port.
+5. The utility automatically checks the devices for the BIOS file. When found, the utility
+reads the BIOS file and enters ASUS EZ Flash 3 automatically.
+6. The system requires you to enter BIOS Setup to recover the BIOS setting. To ensure
+system compatibility and stability, we recommend that you press <F5> to load default
+BIOS values.
+DO NOT shut down or reset the system while updating the BIOS! Doing so can cause
+system boot failure!
+
+PAGE 65
+ROG STRIX B650-A GAMING WIFI 3-5
+3
+retpahC
+3.5 RAID configurations
+The motherboard comes with the RaidXpert2 Configuration Utility that supports Volume,
+RAIDABLE, RAID 0, RAID 1, and RAID 10 (depends on system licensing) configurations.
+For more information on configuring your RAID sets, please
+refer to the RAID Configuration Guide which you can find at
+https://www.asus.com/support, or by scanning the QR code.
+RAID definitions
+Volume provides the ability to link-together storage from one or several disks, regardless
+of the size of the space on those disks. This configuration is useful in scavenging space on
+disks unused by other disks in the array. This configuration does not provide performance
+benefits or data redundancy, disk failure will result in data loss.
+RAIDABLE arrays (also known as RAID Ready) are a special type of Volume (JBOD) that
+allows the user to add more storage space or create a redundant array after a system is
+installed. RAIDABLE arrays are created using Option ROM, UEFI, or rcadm.
+The ability to create RAIDABLE arrays may vary per system.
+RAID 0 (Data striping) optimizes two identical hard disk drives to read and write data in
+parallel, interleaved stacks. Two hard disks perform the same work as a single drive but at a
+sustained data transfer rate, double that of a single disk alone, thus improving data access
+and storage. Use of two new identical hard disk drives is required for this setup.
+RAID 1 (Data mirroring) copies and maintains an identical image of data from one drive to
+a second drive. If one drive fails, the disk array management software directs all applications
+to the surviving drive as it contains a complete copy of the data in the other drive. This RAID
+configuration provides data protection and increases fault tolerance to the entire system.
+Use two new drives or use an existing drive and a new drive for this setup. The new drive
+must be of the same size or larger than the existing drive.
+RAID 10 is data striping and data mirroring combined without parity (redundancy data)
+having to be calculated and written. With the RAID 10 configuration you get all the benefits
+of both RAID 0 and RAID 1 configurations. Use four new hard disk drives or use an existing
+drive and three new drives for this setup.
+
+PAGE 66
+3-6 Chapter 3: BIOS and RAID Support
+Chapter
+3
+
+PAGE 67
+ROG STRIX B650-A GAMING WIFI A-1
+xidneppA
+Appendix
+Appendix
+Notices
+FCC Compliance Information
+Responsible Party: Asus Computer International
+Address: 48720 Kato Rd., Fremont, CA 94538, USA
+Phone / Fax No: (510)739-3777 / (510)608-4555
+This device complies with part 15 of the FCC Rules. Operation is subject to the following
+two conditions: (1) This device may not cause harmful interference, and (2) this device must
+accept any interference received, including interference that may cause undesired operation.
+This equipment has been tested and found to comply with the limits for a Class B digital
+device, pursuant to part 15 of the FCC Rules. These limits are designed to provide
+reasonable protection against harmful interference in a residential installation. This
+equipment generates, uses and can radiate radio frequency energy and, if not installed
+and used in accordance with the instructions, may cause harmful interference to radio
+communications. However, there is no guarantee that interference will not occur in a
+particular installation. If this equipment does cause harmful interference to radio or television
+reception, which can be determined by turning the equipment off and on, the user is
+encouraged to try to correct the interference by one or more of the following measures:
+- Reorient or relocate the receiving antenna.
+- Increase the separation between the equipment and receiver.
+- Connect the equipment into an outlet on a circuit different from that to which the receiver
+is connected.
+- Consult the dealer or an experienced radio/TV technician for help.
+RF exposure warning
+This equipment must be installed and operated in accordance with provided instructions and
+the antenna(s) used for this transmitter must be installed to provide a separation distance of
+at least 20 cm from all persons and must not be co-located or operating in conjunction with
+any other antenna or transmitter. End-users and installers must be provide with antenna
+installation instructions and transmitter operating conditions for satisfying RF exposure
+compliance.
+HDMI Trademark Notice
+The terms HDMI, HDMI High-Definition Multimedia Interface, and the HDMI Logo are
+trademarks or registered trademarks of HDMI Licensing Administrator, Inc.
+
+PAGE 68
+A-2 Appendix
+Appendix
+Compliance Statement of Innovation, Science and Economic
+Development Canada (ISED)
+This device complies with Innovation, Science and Economic Development Canada licence
+exempt RSS standard(s). Operation is subject to the following two conditions: (1) this device
+may not cause interference, and (2) this device must accept any interference, including
+interference that may cause undesired operation of the device.
+Operation in the band 5150–5250 MHz is only for indoor use to reduce the potential for
+harmful interference to co-channel mobile satellite systems.
+CAN ICES-003(B)/NMB-003(B)
+Déclaration de conformité de Innovation, Sciences et
+Développement économique Canada (ISED)
+Le présent appareil est conforme aux CNR d’Innovation, Sciences et Développement
+économique Canada applicables aux appareils radio exempts de licence. L’exploitation est
+autorisée aux deux conditions suivantes : (1) l’appareil ne doit pas produire de brouillage,
+et (2) l’utilisateur de l’appareil doit accepter tout brouillage radioélectrique subi, même si le
+brouillage est susceptible d’en compromettre le fonctionnement.
+La bande 5150–5250 MHz est réservée uniquement pour une utilisation à l’intérieur afin de
+réduire les risques de brouillage préjudiciable aux systèmes de satellites mobiles utilisant
+les mêmes canaux.
+CAN ICES-003(B)/NMB-003(B)
+VCCI: Japan Compliance Statement
+Class B ITE
+Japan JATE
+本製品は電気通信事業者（移動通信会社、固定通信会社、インターネットプロバイダ等）の通信
+回線（公衆無線LANを含む）に直接接続することができません。本製品をインターネットに接続す
+る場合は、必ずルーター等を経由し接続してください。
+KC: Korea Warning Statement
+
+PAGE 69
+ROG STRIX B650-A GAMING WIFI A-3
+xidneppA
+Google™ License Terms
+Copyright© 2022 Google Inc. All Rights Reserved.
+Licensed under the Apache License, Version 2.0 (the “License”); you may not use this file
+except in compliance with the License. You may obtain a copy of the License at:
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software distributed under the
+License is distributed on an “AS IS” BASIS, WITHOUT WARRANTIES OR CONDITIONS
+OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and limitations under the
+License.
+NCC: Wireless Statement
+取得審驗證明之低功率射頻器材，非經核准，公司、商號或使用者均不得擅自變更頻
+率、加大功率或變更原設計之特性及功能。低功率射頻器材之使用不得影響飛航安全及
+干擾合法通信；經發現有干擾現象時，應 立即停用，並改善至無干擾時方得繼續使用。
+前述合法通信，指依電信管理法規定作業之無線電通信。低功率射頻器材須忍受合法通
+信或工業、科學及醫療用電波輻射性電機設備之干擾。
+應避免影響附近雷達系統之操作。
+Japan RF Equipment Statement
+屋外での使用について
+本製品は、5GHz帯域での通信に対応しています。電波法の定めにより5.2GHz、5.3GHz帯域の電
+波は屋外で使用が禁じられています。
+法律および規制遵守
+本製品は電波法及びこれに基づく命令の定めるところに従い使用してください。日本国外では、
+その国の法律または規制により、本製品の使用ができないことがあります。このような国では、本
+製品を運用した結果、罰せられることがありますが、当社は一切責任を負いかねますのでご了承
+ください。
+Précautions d’emploi de l’appareil :
+a. Soyez particulièrement vigilant quant à votre sécurité lors de l’utilisation de cet
+appareil dans certains lieux (les avions, les aéroports, les hôpitaux, les stations-
+service et les garages professionnels).
+b. Évitez d’utiliser cet appareil à proximité de dispositifs médicaux implantés. Si
+vous portez un implant électronique (stimulateurs cardiaques, pompes à insuline,
+neurostimulateurs…), veuillez impérativement respecter une distance minimale de 15
+centimètres entre cet appareil et l’implant pour réduire les risques d’interférence.
+c. Utilisez cet appareil dans de bonnes conditions de réception pour minimiser le niveau
+de rayonnement. Ce n’est pas toujours le cas dans certaines zones ou situations,
+notamment dans les parkings souterrains, dans les ascenseurs, en train ou en voiture
+ou tout simplement dans un secteur mal couvert par le réseau.
+d. Tenez cet appareil à distance du ventre des femmes enceintes et du bas-ventre des
+adolescents.
+
+PAGE 70
+A-4 Appendix
+Appendix
+Declaration of compliance for product environmental
+regulation
+ASUS follows the green design concept to design and manufacture our products, and
+makes sure that each stage of the product life cycle of ASUS product is in line with global
+environmental regulations. In addition, ASUS disclose the relevant information based on
+regulation requirements.
+Please refer to http://csr.asus.com/Compliance.htm for information disclosure based on
+regulation requirements ASUS is complied with:
+EU REACH and Article 33
+Complying with the REACH (Registration, Evaluation, Authorisation, and Restriction of
+Chemicals) regulatory framework, we published the chemical substances in our products at
+ASUS REACH website at http://csr.asus.com/english/REACH.htm.
+EU RoHS
+This product complies with the EU RoHS Directive. For more details, see
+http://csr.asus.com/english/article.aspx?id=35.
+India RoHS
+This product complies with the “India E-Waste (Management) Rules, 2016” and prohibits
+use of lead, mercury, hexavalent chromium, polybrominated biphenyls (PBBs) and
+polybrominated diphenyl ethers (PBDEs) in concentrations exceeding 0.1% by weight in
+homogenous materials and 0.01% by weight in homogenous materials for cadmium, except
+for the exemptions listed in Schedule II of the Rule.
+Vietnam RoHS
+ASUS products sold in Vietnam, on or after September 23, 2011,meet the requirements of
+the Vietnam Circular 30/2011/TT-BCT.
+Các sản phẩm ASUS bán tại Việt Nam, vào ngày 23 tháng 9 năm2011 trở về sau, đều phải đáp ứng
+các yêu cầu của Thông tư 30/2011/TT-BCT của Việt Nam.
+Türkiye RoHS
+AEEE Yönetmeliğine Uygundur
+ASUS Recycling/Takeback Services
+ASUS recycling and takeback programs come from our commitment to the highest
+standards for protecting our environment. We believe in providing solutions for you to
+be able to responsibly recycle our products, batteries, other components as well as the
+packaging materials. Please go to http://csr.asus.com/english/Takeback.htm for detailed
+recycling information in different regions.
+
+PAGE 71
+ROG STRIX B650-A GAMING WIFI A-5
+xidneppA
+DO NOT throw the motherboard in municipal waste. This product has been designed to
+enable proper reuse of parts and recycling. This symbol of the crossed out wheeled bin
+indicates that the product (electrical and electronic equipment) should not be placed in
+municipal waste. Check local regulations for disposal of electronic products.
+DO NOT throw the mercury-containing button cell battery in municipal waste. This symbol
+of the crossed out wheeled bin indicates that the battery should not be placed in municipal
+waste.
+France sorting and recycling information
+FR
+À DÉPOSER À DÉPOSER
+Cet appareil EN MAGASIN EN DÉCHÈTERIE
+et ses accessoires
+se recyclent OU
+Points de collecte sur www.quefairedemesdechets.fr
+Privilégiez la répara�on ou le don de votre appareil !
+Safety Precautions
+Accessories that came with this product have been designed and verified for the use in
+connection with this product. Never use accessories for other products to prevent the risk of
+electric shock or fire.
+安全上のご注意
+付属品は当該専用品です。他の機器には使用しないでください。機器の破損もしくは、火災や感
+電の原因となることがあります。
+
+PAGE 72
+A-6 Appendix
+Appendix
+Simplified UKCA Declaration of Conformity
+ASUSTek Computer Inc. hereby declares that this device is in compliance with the essential requirements and other relevant provisions of The Radio
+Equipment Regulations 2017 (S.I. 2017/1206). Full text of UKCA declaration of conformity is available at https://www.asus.com/support/.
+The WiFi operating in the band 5150-5350MHz shall be restricted to indoor use for the country listed below:
+UKCA RF Output table (The Radio Equipment Regulations 2017)
+AMD Wi-Fi 6E RZ616 (Model: MT7922A22M):
+a. Low Power Indoor (LPI) Wi-Fi 6E devices:
+The device is restricted to indoor use only when operating in the 5925 to 6425 MHz frequency range in UK.
+b. Very Low Power (VLP) Wi-Fi 6E devices (portable devices):
+The device is not permitted to be used on Unmanned Aircraft Systems (UAS) when operating in the 5925 to 6425 MHz frequency range in UK.
+Function Frequency Maximum Output Power
+(EIRP)
+2412-2472 MHz 18.66 dBm
+5150-5250 MHz 19.17 dBm
+WiFi 5470-5725 MHz 18.38 dBm
+5725-5850 MHz 10.03 dBm
+5955-6415 MHz 20.08 dBm
+Bluetooth 2402-2480 MHz 14.08 dBm
+* Receiver caegory 1
+
+PAGE 73
+ROG STRIX B650-A GAMING WIFI A-7
+xidneppA
+Simplified EU Declaration of Conformity Упрощенное заявление о соответствии европейской директиве
+ASUSTek Computer Inc. hereby declares that this device is in compliance ASUSTek Computer Inc. заявляет, что устройство соответствует основным
+with the essential requirements and other relevant provisions of Directive требованиям и другим соответствующим условиям директивы 2014/53/EU.
+2014/53/EU. Full text of EU declaration of conformity is available at Полный текст декларации соответствия ЕС доступен на
+https://www.asus.com/support/. https://www.asus.com/support/.
+The WiFi operating in the band 5150-5350MHz shall be restricted to indoor Работа WiFi в диапазоне частот 5150-5350 должна быть ограничена
+use for countries listed in the table below: использованием в помещениях для стран, перечисленных в таблице ниже:
+a. Low Power Indoor (LPI) Wi-Fi 6E devices: a. Устройства Wi-Fi 6E с низким энергопотреблением в помещении
+The device is restricted to indoor use only when operating in the 5945 (LPI):
+to 6425 MHz frequency range in Belgium (BE), Bulgaria (BG), Cyprus (CY), Устройство разрешено ис-пользовать только в помещении при
+Czech Republic (CZ), Estonia (EE), France (FR), Iceland (IS), Ireland (IE), работе в диапазоне частот от 5945 до 6425 МГц в Бельгии (BE),
+Lithuania (LT), Germany (DE), Netherlands (NL), Spain (ES). Болгарии (BG), Кипре (CY), Чехии (CZ), Эстонии (EE), Франции
+b. Very Low Power (VLP) Wi-Fi 6E devices (portable devices): (FR), Исландии (IS), Ирландии (IE), Литве (LT), Германии (DE),
+The device is not permitted to be used on Unmanned Aircraft Systems Нидерландах (NL), Испании (ES).
+(UAS) when operating in the 5945 to 6425 MHz frequency range in b. Устройства Wi-Fi 6E с очень низким энергопотреблением (VLP)
+Belgium (BE), Bulgaria (BG), Cyprus (CY), Czech Republic (CZ), Estonia (портативные устройства):
+(EE), France (FR), Iceland (IS), Ireland (IE), Lithuania (LT), Germany (DE), Устройство не разрешается использовать в беспилотных авиационных
+Netherlands (NL), Spain (ES). системах (БАС) при ра-боте в диапазоне частот от 5945 до 6425 МГц в
+Déclaration simplifiée de conformité de l’UE Бельгии (BE), Болгарии (BG), Кипре (CY), Чехии (CZ), Эстонии (EE),
+ASUSTek Computer Inc. déclare par la présente que cet appareil est conforme Франции (FR), Исландии (IS), Ирландии (IE), Литве (LT), Германии
+aux critères essentiels et autres clauses pertinentes de la directive 2014/53/ (DE), Нидерландах (NL), Испании (ES).
+EU. La déclaration de conformité de l’UE peut être téléchargée à partir du site يبورولأا داحتلاا نع رداصلا طسبملا قفاوتلا نلاعإ
+internet suivant : https://www.asus.com/support/. ماكحلأاو ةيساسلأا تابلطتملا عم قفاوتي زاهجلا اذه نأ ASUSTek Computer ةكرش رقت
+Dans la plage de fréquence 5150-5350 MHz, le Wi-Fi est restreint à une قفاوتلا نلاعلإ لماكلا صنلا رفوتي .2014/53/EU هيجوتب ةصاخلا ةلصلا تاذ ىرخلأا
+utilisation en intérieur dans les pays listés dans le tableau ci-dessous: : ىلع يبورولأا داحتلاا نع رداصلا
+a. Pour les appareils Wi-Fi 6E LPI (Low Power Indoor) : .https://www.asus.com/support/
+L’appareil est limité à une utilisation en intérieur uniquement lorsqu’il نادلبلل يلزنملا مادختسلاا ىلع زتره اجيم 5150-5350 ـب ةلماعلا WiFi مادختسا رصح بجي
+fonctionne dans la plage de fréquences 5945-6425MHz en Belgique (BE), .لودجلاب ةجردملا
+Bulgarie (BG), Chypre (CY), République tchèque (CZ), Estonie (EE), France :)LPI( ةقاطلا ةضفخنم ةيلخادلا Wi-Fi 6E ةزهجأ a.
+(FR), Islande (IS), Irlande (IE), Lituanie (LT), Allemagne (DE), Pays-Bas اجيم 6425 ـل 5945 نم يددرت قاطن يف لمعي امدنع لاإ يلخاد مادختسا زاهجلا مادختسا رظحي
+(NL), Espagne (ES). ايناوتيلو ادنلريأو ادنلسيأو اسنرفو اينوتسإو كيشتلا ةيروهمجو صربقو ايراغلبو اكيجلب يف زتره
+b. Pour les appareils portables Wi-Fi 6E VLP (Very Low Power) : .اينابسإو ادنلوهو ايناملأو
+L’appareil n’est pas autorisé à être utilisé sur des systèmes d’aéronefs
+sans pilote (UAS) lorsqu’il fonctionne dans la plage de fréquences 5945- :)ةلومحملا ةزهجلأا( )VLP( ةدشب ةقاطلا ةضفخنم Wi-Fi 6E ةزهجأ b.
+6425MHz en Belgique (BE), en Bulgarie (BG), Chypre (CY), République 5945 نم يددرت قاطن يف لمعي امدنع ةيللآا ناريطلا ةمظنأ ىلع زاهجلا مادختساب حمسي لا
+tchèque (CZ), Estonie (EE), France (FR), Islande (IS), Irlande (IE), Lituanie ادنلسيأو اسنرفو اينوتسإو كيشتلا ةيروهمجو صربقو ايراغلبو اكيجلب يف زتره اجيم 6425 ـل
+(LT), Allemagne (DE), Pays-Bas (NL), Espagne (ES). .اينابسإو ادنلوهو ايناملأو ايناوتيلو ادنلريأو
+Vereinfachte EU-Konformitätserklärung Опростена декларация за съответствие на ЕС
+ASUSTek COMPUTER INC erklärt hiermit, dass dieses Gerät mit den С настоящото ASUSTek Computer Inc. декларира, че това устройство е
+grundlegenden Anforderungen und anderen relevanten Bestimmungen в съответствие със съществените изисквания и другите приложими
+der Richtlinie 2014/53/EU übereinstimmt. Der gesamte Text der EU- постановления на свързаната Директива 2014/53/EC. Пълният текст на ЕС
+Konformitätserklärung ist verfügbar unter: https://www.asus.com/support/. декларация за съвместимост е достъпен на адрес
+https://www.asus.com/support/.
+Der WLAN-Betrieb im Band von 5150-5350 MHz ist für die in der unteren
+Tabelle aufgeführten Länder auf den Innenbereich beschränkt: WiFi, работеща в диапазон 5150-5350MHz, трябва да се ограничи до
+употреба на закрито за страните, посочени в таблицата по-долу:
+a. Low Power Indoor (LPI) Wi-Fi 6E-Geräte:
+Das Gerät ist auf den Innenbereich beschränkt, wenn es im а. Ниско захранване на закрито (LPI) Wi-Fi 6E устройства:
+Frequenzbereich von 5945 MHz bis 6425 MHz in Belgien (BE), Bulgarien Устройството е ограничено до употреба само на закрито, когато
+(BG), Zypern (CY), der Tschechischen Republik (CZ), Estland (EE), работи в честотния диапазон от 5945 до 6425 в Белгия (BE), България
+Frankreich (FR), Island (IS), Irland (IE), Litauen (LT), Deutschland (DE), den (BG), Кипър (CY), Чехия (CZ), Естония (EE), Франция (FR), Исландия
+Niederlanden (NL), Spanien (ES) betrieben wird. (IS), Ирландия (IE), Литва (LT), Германия (DE), Нидерландия (NL),
+Испания (ES).
+b. Very Low Power (VLP) Wi-Fi 6E-Geräte (tragbare Geräte):
+Das Gerät darf nicht auf unbemannten Luftfahrzeugsystemen (UAS) б. Много ниско захранване (VLP) Wi-Fi 6E устройства (преносими
+verwendet werden, wenn es im Frequenzbereich von 5945 MHz bis устройства):
+6425 MHz in Belgien (BE), Bulgarien (BG), Zypern (CY), der Tschechischen Устройството не е разрешено за употреба в безпилотни летателни
+Republik (CZ), Estland (EE), Frankreich (FR), Island (IS), Irland (IE), средства (UAS) при работа в честотния диапазон от 5945 до 6425
+Litauen (LT), Deutschland (DE), den Niederlanden (NL), Spanien (ES) MHz в Белгия (BE), България (BG), Кипър (CY), Чехия (CZ), Естония (EE),
+betrieben wird. Франция (FR), Исландия (IS), Ирландия (IE), Литва (LT), Германия (DE),
+Нидерландия (NL), Испания (ES).
+Dichiarazione di conformità UE semplificata
+ASUSTek Computer Inc. con la presente dichiara che questo dispositivo è Declaração de Conformidade UE Simplificada
+conforme ai requisiti essenziali e alle altre disposizioni pertinenti con la ASUSTek Computer Inc. declara que este dispositivo está em conformidade
+direttiva 2014/53/EU. Il testo completo della dichiarazione di conformità UE è com os requisitos essenciais e outras disposições relevantes relacionadas às
+disponibile all’indirizzo: https://www.asus.com/support/. diretivas 2014/53/UE. O texto completo da declaração de conformidade CE
+está disponível em https://www.asus.com/support/.
+L’utilizzo della rete Wi-Fi con frequenza compresa nell’intervallo 5150-
+5350MHz deve essere limitato all’interno degli edifici per i paesi presenti O WiFi operando na banda 5150-5350MHz deve ser restrito para uso interno
+nella seguente tabella: para os países listados na tabela abaixo:
+a. Dispositivi LPI (Low Power Indoor) Wi-Fi 6E: a. Dispositivos Wi-Fi 6E Internos de Baixa Potência (LPI):
+Il dispositivo è limitato all’uso in ambienti interni quando funziona nella O dispositivo é restrito apenas para uso interno quando operar na faixa
+gamma di frequenza da 5945 a 6425 MHz in Belgio (BE), Bulgaria (BG), de frequência de 5945 a 6425 MHz na Bélgica (BE), Bulgária (BG), Chipre
+Cipro (CY), Repubblica Ceca (CZ), Estonia (EE), Francia (FR), Islanda (IS), (CY), República Tcheca (CZ), Estônia (EE), França (FR), Islândia (IS), Irlanda
+Irlanda (IE), Lituania (LT), Germania (DE), Paesi Bassi (NL), Spagna (ES). (IE), Lituânia (LT), Alemanha (DE), Países Baixos (NL), Espanha (ES).
+b. Dispositivi VLP (Very Low Power) Wi-Fi 6E (dispositivi portatili): b. Dispositivos Wi-Fi 6E de Potência Muito Baixa (VLP) (dispositivos
+Il dispositivo non può essere utilizzato su Unmanned Aircraft Systems portáteis):
+(UAS) quando opera nella gamma di frequenza da 5945 a 6425 MHz in O dispositivo não é permitido para uso nos Sistemas de Aeronaves Não
+Belgio (BE), Bulgaria (BG), Cipro (CY), Repubblica Ceca (CZ), Estonia (EE Tripuladas (UAS) quando operar na faixa de frequência de 5945 a 6425
+), Francia (FR), Islanda (IS), Irlanda (IE), Lituania (LT), Germania (DE), Paesi MHz na Bélgica (BE), Bulgária (BG), Chipre (CY), República Tcheca (CZ),
+Bassi (NL), Spagna (ES). Estônia (EE), França (FR), Islândia (IS), Irlanda (IE), Lituânia (LT), Alemanha
+(DE), Países Baixos (NL), Espanha (ES).
+
+PAGE 74
+A-8 Appendix
+Appendix
+Pojednostavljena EU Izjava o sukladnosti Lihtsustatud EÜ vastavusdeklaratsioon
+ASUSTeK Computer Inc. ovim izjavljuje da je ovaj uređaj sukladan s bitnim Käesolevaga kinnitab ASUSTek Computer Inc, et seade vastab direktiivi
+zahtjevima i ostalim odgovarajućim odredbama direktive 2014/53/EU. Cijeli 2014/53/EÜ olulistele nõuetele ja teistele asjakohastele sätetele. EL
+tekst EU izjave o sukladnosti dostupan je na https://www.asus.com/support/. vastavusdeklaratsiooni täistekst on saadaval veebisaidil
+WiFi koji radi na opsegu frekvencija 5150-5350 MHz bit će ograničen na https://www.asus.com/support/.
+upotrebu u zatvorenom prostoru u zemljama na donjem popisu: Sagedusvahemikus 5150-5350 MHz töötava WiFi kasutamine on järgmistes
+a. Unutarnji uređaji male snage (LPI) Wi-Fi 6E: riikides lubatud ainult siseruumides:
+Uređaj je ograničen na upotrebu u zatvorenom prostoru samo kada radi a. Madala võimsusega (LPI) Wi-Fi 6E seadmed:
+u frekvencijskom pojasu od 5945 do 6425 MHz u Belgiji (BE), Bugarskoj Sagedusalas 5945 kuni 6425 MHz töötavate seadmete kasutamine on
+(BG), Cipru (CY), Češkoj (CZ), Estoniji (EE), Francuskoj (FR), Islandu (IS), siseruumides piiratud järgmistes riikides: Belgia (BE), Bulgaaria (BG),
+Irskoj (IE), Litvi (LT), Njemačkoj (DE), Nizozemskoj (NL), Španjolskoj (ES). Küpros (CY), Tšehhi Vabariik (CZ), Eesti (EE), Prantsusmaa (FR), Island (IS),
+b. Uređaji vrlo male snage (VLP) Wi-Fi 6E (prijenosni uređaji): Iirimaa (IE), Leedu (LT), Saksamaa (DE), Holland (NL), Hispaania (ES).
+Uređaj nije dopušteno koristiti u sustavima bespilotnih letjelica (UAS) b. Väga madala võimsusega (VLP) Wi-Fi 6E seadmed (kantavad seadmed):
+kada radi u frekvencijskom pojasu od 5945 do 6425 MHz u Belgiji (BE), Sagedusalas 5945 kuni 6425 MHz töötavate seadmete kasutamine
+Bugarskoj (BG), Cipru (CY), Češkoj (CZ), Estoniji (EE), Francuskoj (FR), on mehitamata õhusüsteemides (UAS) keelatud järgmistes riikides:
+Islandu (IS), Irskoj (IE), Litvi (LT), Njemačkoj (DE), Nizozemskoj (NL), Belgia (BE), Bulgaaria (BG), Küpros (CY), Tšehhi Vabariik (CZ), Eesti (EE),
+Španjolskoj (ES). Prantsusmaa (FR), Island (IS), Iirimaa (IE), Leedu (LT), Saksamaa (DE),
+Zjednodušené prohlášení o shodě EU Holland (NL), Hispaania (ES).
+Společnost ASUSTek Computer Inc. tímto prohlašuje, že toto zařízení splňuje Eurooppa - EY:n vaatimustenmukaisuusvakuutus
+základní požadavky a další příslušná ustanovení směrnice 2014/53/ EU. Plné ASUSTek Computer Inc. ilmoittaa täten, että tämä laite on direktiivin 2014/53/
+znění prohlášení o shodě EU je k dispozici na adrese EU olennaisten vaatimusten ja muiden asiaankuuluvien lisäysten mukainen.
+https://www.asus.com/support/. Koko EY:n vaatimustenmukaisuusvakuutuksen teksti on luettavissa
+V zemích uvedených v tabulce je provoz sítě Wi-Fi ve frekvenčním rozsahu 5 osoitteessa https://www.asus.com/support/.
+150 - 5 350 MHz povolen pouze ve vnitřních prostorech: 5 150 - 5 350 MHz:in taajuudella toimiva WiFi on rajoitettu sisäkäyttöön
+a. Zařízení Wi-Fi 6E s nízkým výkonem („LPI“): taulukossa luetelluissa maissa:
+Při provozu ve frekvenčním pásmu 5945 až 6425 MHz je používání a. Pienitehoiset sisäkäyttöön (LPI) Wi-Fi 6E -laitteet:Laite on rajoitettu
+tohoto zařízení omezeno pouze na interiér v Belgii (BE), Bulharsku (BG), sisäkäyttöön vain, kun se toimii 5945-6425 MHz taajuusalueella Belgiassa
+Kypru (CY), České republice (CZ), Estonsku (EE), Francii (FR), Islandu (IS), (BE), Bulgariassa (BG), Kyproksella (CY), Tšekin tasavallassa (CZ), Virossa
+Irsku (IE), Litvě (LT), Německu (DE), Nizozemsku (NL), Španělsku (ES). (EE), Ranskassa (FR), Islannissa (IS), Irlannissa (IE), Liettuassa (LT), Saksassa
+b. Zařízení Wi-Fi 6E s velmi nízkým výkonem („VLP“) (přenosná zařízení): (DE), Alankomaissa (NL), Espanjassa (ES).
+Při provozu ve frekvenčním pásmu 5945 až 6425 MHz není povoleno b. Erittäin pienitehoiset (VLP) Wi-Fi 6E -laitteet (kannettavat laitteet):
+používat toto zařízení v systémech bezpilotních letadel (UAS) v Belgii Laitetta ei saa käyttää miehittämättömissä lentokonejärjestelmissä (UAS)
+(BE), Bulharsku (BG), Kypru (CY), České republice (CZ), Estonsku (EE), toimittaessa 5945–6425 MHz taajuusalueella Belgiassa (BE), Bulgariassa
+Francii (FR), Islandu (IS), Irsku (IE), Litvě (LT), Německu (DE), Nizozemsku (BG), Kyproksella (CY), Tšekin tasavallassa (CZ), Virossa (EE), Ranskassa
+(NL), Španělsku (ES). (FR), Islannissa (IS), Irlannissa (IE), Liettuassa (LT), Saksassa (DE),
+Forenklet EU-overensstemmelseserklæring Alankomaissa (NL), Espanjassa (ES).
+ASUSTeK Computer Inc. erklærer hermed at denne enhed er i اپورا هیداحتا هینایب هدش هداس هخسن زا تیعبت
+overensstemmelse med hovedkravene og øvrige relevante bestemmelser i رياس و یساسا یاهزاين اب هاگتسد نيا هک دنک یم ملاعا اجنيا رد ASUSTek Computer Inc
+direktivet 2014/53/EU. Hele EU-overensstemmelseserklæringen kan findes på هيداحتا هينايب نيا زا یوريپ لماک نتم .دراد تقباطم .2014/53/EU هينايب هب طوبرم تاررقم
+https://www.asus.com/support/. :تسا دوجوم سردآ نيا رد اپورا
+Wi-Fi, der bruger 5150-5350 MHz skal begrænses til indendørs brug i lande, .https://www.asus.com/support/
+der er anført i tabellen: یارب نامتخاس لخاد یاضف رد هدافتسا یارب دياب WiFi یارب زترهاگم 5150-5350 درکلمع
+a. Lav strøm indendørs (LPI) Wi-Fi 6E-enheder: .دوش دودحم ،لودج رد هدش تسرهف یاهروشک
+Enheden må kun bruges indendørs, når den bruges inden for
+frekvensområdet 5945 til 6425 MHz i Belgien (BE), Bulgarien (BG), Cypern :هتسبرد یاضف رد )LPI( مک قرب ناوت اب Wi-Fi 6E یاه هاگتسد a.
+(CY), Tjekkiet (CZ), Estland (EE), Frankrig (FR), Island (IS), Irland (IE), اهروشک نيا رد زترهاگم 6425 ات 5945 سناکرف هدودحم رد هک ینامز اهنت هاگتسد نيا
+Litauen (LT), Tyskland (DE), Holland (NL), Spanien (ES). ،)BG( ناتسراغلب ،)BE( کيژلب :تسا هتسبرد یاضف رد درکراک هب دودحم دوش یم هدافتسا
+،)IE( دنلريا ،)IS( دنلسيا ،)FR( هسنارف ،)EE( ینوتسا ،)CZ( کچ یروهمج ،)CY( سربق
+b. Meget lav strøm indendørs (VLP) Wi-Fi 6E-enheder (bærbare enheder): .)ES( ايناپسا ،)NL( دنله ،)DE( ناملآ ،)LT( یناوتيل
+Enheden må kun bruges i ubemandede flysystemer (UAS), når den
+bruges inden for frekvensområdet 5945 til 6425 MHz i Belgien (BE), :)یياجباج لباق یاه هاگتسد( )VLP( مک رايسب قرب ناوت اب Wi-Fi 6E یاه هاگتسد b.
+Bulgarien (BG), Cypern (CY), Tjekkiet (CZ), Estland (EE), Frankrig (FR), هب زاجم دنک یم راک زترهاگم 6425 ات 5945 سناکرف هدودحم رد هک ینامز هاگتسد نيا
+Island (IS), Irland (IE), Litauen (LT), Tyskland (DE), Holland (NL), Spanien ناتسراغلب ،)BE( کيژلب :تسين اهروشک نيا رد )UAS( مان نودب یياوه یاه متسيس رد هدافتسا
+(ES). ،)IS( دنلسيا ،)FR( هسنارف ،)EE( ینوتسا ،)CZ( کچ یروهمج ،)CY( سربق ،)BG(
+Vereenvoudigd EU-conformiteitsverklaring .)ES( ايناپسا ،)NL( دنله ،)DE( ناملآ ،)LT( یناوتيل ،)IE( دنلريا
+ASUSTeK Computer Inc. verklaart hierbij dat dit apparaat voldoet aan de Απλοποιημένη Δήλωση Συμμόρφωσης ΕΕ
+essentiële vereisten en andere relevante bepalingen van Richtlijn 2014/53/ Διά του παρόντος η ASUSTek Computer Inc. δηλώνει ότι αυτή η συσκευή
+EU. De volledige tekst van de EU-conformiteitsverklaring is beschikbaar op είναι σύμμορφη με τις βασικές προϋποθέσεις και άλλες σχετικές διατάξεις της
+https://www.asus.com/support/. Οδηγίας 2014/53/ΕE. Το πλήρες κείμενο της δήλωσης συμμόρφωσης της ΕΕ
+είναι διαθέσιμο στη διεύθυνση https://www.asus.com/support/.
+De WiFi op 5150-5350MHz zal beperkt zijn tot binnengebruik voor in de tabel
+vermelde landen: Το WiFi που λειτουργεί στη ζώνη 5150-5350MHz περιορίζεται για χρήση σε
+εσωτερικούς χώρους για τις χώρες που αναφέρονται στον παρακάτω πίνακα:
+a. LPI (Low Power Indoor=laag vermogen binnenshuis) Wi-Fi 6E-apparaten:
+Het apparaat is beperkt tot enkel binnengebruik bij bedienen in het a. Συσκευές Wi-Fi 6E χαμηλής ισχύος για εσωτερικούς χώρους (LPI):
+frequentiebereik van 5945 tot 6425 MHz in België (BE), Bulgarije (BG), Η συσκευή περιορίζεται σε χρήση σε εσωτερικούς χώρους μόνο όταν
+Cyprus (CY), Tsjechische Republiek (CZ), Estland (EE), Frankrijk (FR), λειτουργεί στο εύρος συχνοτήτων 5945 έως 6425 MHz στο Βέλγιο
+IJsland (IS), Ierland (IE), Litouwen (LT), Duitsland (DE), Nederland (NL), (BE), τη Βουλγαρία (BG), την Κύπρο (CY), την Τσεχική Δημοκρατία (CZ), Spanje (ES). την Εσθονία (EE), τη Γαλλία (FR), την Ισλανδία (IS), την Ιρλανδία (IE), τη
+Λιθουανία (LT), τη Γερμανία (DE), την Ολλανδία (NL), την Ισπανία (ES).
+b. VLP (Very Low Power = zeer laag vermogen) Wi-Fi 6E-apparaten
+(draagbare apparaten): b. Συσκευές Wi-Fi 6E πολύ χαμηλής ισχύος (VLP) (φορητές συσκευές):
+Het apparaat mag niet worden gebruikt in onbemande Η συσκευή δεν επιτρέπεται να χρησιμοποιείται σε μη επανδρωμένα
+luchtvaartsystemen (UAS) bij bedienen in het frequentiebereik van συστήματα αεροσκαφών (UAS) όταν λειτουργεί στο εύρος συχνοτήτων
+5945 tot 6425 MHz in België (BE), Bulgarije (BG), Cyprus (CY), Tsjechische 5945 έως 6425 MHz στο Βέλγιο (BE), τη Βουλγαρία (BG), την Κύπρο
+Republiek (CZ), Estland (EE), Frankrijk (FR), IJsland (IS), Ierland (IE), (CY), την Τσεχική Δημοκρατία (CZ), την Εσθονία (EE), τη Γαλλία (FR), την
+Litouwen (LT), Duitsland (DE), Nederland (NL), Spanje (ES). Ισλανδία (IS), την Ιρλανδία (IE), τη Λιθουανία (LT), τη Γερμανία (DE), την
+Ολλανδία (NL), την Ισπανία (ES).
+
+PAGE 75
+ROG STRIX B650-A GAMING WIFI A-9
+xidneppA
+יפוריא דוחיאה רובע תרצוקמ תירוטלוגר תומיאת תרהצה Supaprastinta ES atitikties deklaracija
+תושירדל םאות הז רישכמ יכ תאזב הריהצמ ASUSTek Computer Inc. Šiame dokumente bendrovė „ASUSTek Computer Inc.“ pareiškia, kad šis
+תא אורקל ןתינ . 2014/53/EU הנקת לש םייטנוולרה םיפיעסה ראשלו תוינויחה prietaisas atitinka pagrindinius reikalavimus ir kitas susijusias Direktyvos
+: תבותכב יפוריאה דוחיאה רובע תירוטלוגרה תומיאתה תרהצה לש אלמה חסונה 2014/53/ES nuostatas. Visas ES atitikties deklaracijos tekstas pateikiamas čia:
+.https://www.asus.com/support/ https://www.asus.com/support/.
+שומישל 5150-5350MHz םירדתה תעוצרב תולעופה Wi-Fi תותשר ליבגהל שי Toliau nurodytose šalyse „WiFi“ ryšiu, veikiančiu 5 150–5 350 MHz dažnio
+:האבה המישרב תוטרופמה תוצראב םירוגס םינבמ ךותב juostoje, galima naudotis tik patalpose:
+a. Mažos galios, patalpose naudojami (angl. Low Power Indoor – LPI) „Wi-Fi“
+:)LPI( ךומנ קפסהב תיבל Wi-Fi 6E ירישכמ a. 6E įrenginiai:
+דע 5945 םירדתה חווטב שומישב דבלב ימינפ שומישל לבגומ רישכמה Šį įrenginį galima naudoti tik patalpoje, kai jis veikia 5 945–6 425 MHz
+הינוטסא ,)CZ( היכ'צ ,)CY( ןיסירפק ,)BG( הירגלוב ,)BE( היגלבב 6425MHz dažnių diapazone Belgijoje (BE), Bulgarijoje (BG), Kipre (CY), Čekijoje
+דנלוה ,)DE( הינמרג ,)LT( אטיל ,)IE( דנלריא ,)IS( דנלסיא ,)FR( תפרצ ,)EE( (CZ), Estijoje (EE), Prancūzijoje (FR), Islandijoje (IS), Airijoje (IE), Lietuvoje
+.)ES( דרפס ,)NL( (LT), Vokietijoje (DE), Nyderlanduose (NL), Ispanijoje (ES).
+:)םידיינ םירישכמ( )VLP( דואמ ךומנ קפסהב Wi-Fi 6E ירישכמ b. b. Labai mažos, patalpose naudojami (angl. Very Low Power – VLP) „Wi-Fi“
+חווטב שומישב )UAS( סיט אלל םיסוטמ לש תוכרעמב שומישל רוסא רישכמה 6E įrenginiai (nešiojamieji įrenginiai):
+,)CY( ןיסירפק ,)BG( הירגלוב ,)BE( היגלבב 6425MHz דע 5945 םירדתה Šio įrenginio neleidžiama naudoti bepiločių orlaivių sistemose (UAS), kai
+,)LT( אטיל ,)IE( דנלריא ,)IS( דנלסיא ,)FR( תפרצ ,)EE( הינוטסא ,)CZ( היכ'צ jis veikia 5 945–6 425 MHz dažnių diapazone Belgijoje (BE), Bulgarijoje
+.)ES( דרפס ,)NL( דנלוה ,)DE( הינמרג (BG), Kipre (CY), Čekijoje (CZ), Estijoje (EE), Prancūzijoje (FR), Islandijoje
+Egyszerűsített EU megfelelőségi nyilatkozat (IS), Airijoje (IE), Lietuvoje (LT), Vokietijoje (DE), Nyderlanduose (NL),
+Az ASUSTek Computer Inc. ezennel kijelenti, hogy ez az eszköz megfelel az Ispanijoje (ES).
+2014/53/EU sz. irányelv alapvető követelményeinek és egyéb vonatkozó Forenklet EU-samsvarserklæring
+rendelkezéseinek. Az EU megfelelőségi nyilatkozat teljes szövegét a ASUSTek Computer Inc. erklærer herved at denne enheten er i samsvar med
+következő weboldalon tekintheti meg: https://www.asus.com/support/. hovedsaklige krav og andre relevante forskrifter i direktivet 2014/53/EU.
+Az 5150-5350 MHz-es sávban működő Wi-Fi-t beltéri használatra kell Fullstendig tekst for EU-samsvarserklæringen finnes på:
+korlátozni az alábbi táblázatban felsorolt országokban: https://www.asus.com/support/.
+a. Kis fogyasztású beltéri (LPI) Wi-Fi 6E eszközök: Wi-Fi-området 5150–5350 MHz skal begrenses til innendørs bruk for landene
+A készülék csak beltéri használatra korlátozódik, ha az 5945-6425 som er oppført i tabellen:
+MHz-es frekvenciatartományban működik Belgiumban (BE), Bulgáriában a. Lavstrøms innendørs (LPI) Wi-Fi 6E-enheter:
+(BG), Cipruson (CY), a Cseh Köztársaságban (CZ), Észtországban (EE), Enheten er begrenset til kun innendørs bruk når den brukes i
+Franciaországban (FR), Izlandon (IS), Írországban (IE), Litvániában (LT), frekvensområdet 5945 til 6425 MHz i Belgia (BE), Bulgaria (BG), Kypros
+Németországban (DE), Hollandiában (NL), illetve Spanyolországban (ES). (CY), Tsjekkia (CZ), Estland (EE), Frankrike (FR), Island (IS), Irland (IE),
+b. Nagyon kis fogyasztású (VLP) Wi-Fi 6E eszközök (hordozható eszközök): Litauen (LT), Tyskland (DE), Nederland (NL) og Spania (ES).
+A készülék nem használható pilóta nélküli légi járműveken (UAS) b. Veldig lavstrøms (VLP) Wi-Fi 6E-enheter (bærbare enheter):
+az 5945-6425 MHz-es frekvenciatartományban Belgiumban (BE), Enheten får ikke brukes på ubemannede flysystemer (UAS) når den
+Bulgáriában (BG), Cipruson (CY), a Cseh Köztársaságban (CZ), brukes i frekvensområdet 5945 til 6425 MHz i Belgia (BE), Bulgaria (BG),
+Észtországban (EE), Franciaországban (FR), Izlandon (IS), Írországban Kypros (CY), Tsjekkia (CZ), Estland (EE), Frankrike (FR), Island (IS), Irland
+(IE), Litvániában (LT), Németországban (DE), Hollandiában (NL), illetve (IE), Litauen (LT), Tyskland (DE), Nederland (NL) og Spania (ES).
+Spanyolországban (ES).
+Uproszczona deklaracja zgodności UE
+Pernyataan Kesesuaian UE yang Disederhanakan Firma ASUSTek Computer Inc. niniejszym oświadcza, że urządzenie to jest
+ASUSTeK Computer Inc. dengan ini menyatakan bahwa perangkat ini zgodne z zasadniczymi wymogami i innymi właściwymi postanowieniami
+memenuhi persyaratan utama dan ketentuan relevan lainnya yang terdapat dyrektywy 2014/53/EU. Pełny tekst deklaracji zgodności UE jest dostępny pod
+pada Petunjuk 2014/53/EU. Teks lengkap pernyataan kesesuaian EU tersedia adresem https://www.asus.com/support/.
+di: https://www.asus.com/support/.
+W krajach wymienionych w tabeli działanie sieci Wi-Fi w paśmie 5150–
+WiFi yang Beroperasi pada 5150-5350 MHz akan terbatas untuk penggunaan 5350 MHz powinno być ograniczone wyłącznie do pomieszczeń:
+dalam ruangan di negara yang tercantum dalam tabel
+a. Urządzenia Wi-Fi 6E o niskim poziomie mocy w pomieszczeniach (LPI):
+a. Perangkat Wi-Fi 6E Dalam Ruangan Daya Rendah (LPI): W Belgii (BE), Bułgarii (BG), Cyprze (CY), Czechach (CZ), Estonii (EE),
+Perangkat ini dibatasi untuk digunakan di dalam ruangan, hanya jika Francji (FR), Islandii (IS), Irlandii (IE), Litwie (LT), Niemczech (DE), Holandii
+beroperasi dalam kisaran frekuensi 5945 hingga 6425 MHz di Belgia (NL) i Hiszpanii (ES) działanie urządzenia w zakresie częstotliwości od
+(BE), Bulgaria (BG), Siprus (CY), Republik Ceko (CZ), Estonia (EE), Prancis 5945 do 6425 MHz jest ograniczone do użytku wewnątrz pomieszczeń.
+(FR), Islandia (IS), Irlandia (IE), Lithuania (LT), Jerman (DE), Belanda (NL),
+Spanyol (ES). b. Urządzenia Wi-Fi 6E o bardzo niskim poziomie mocy (VLP) (urządzenia
+przenośne):
+b. Perangkat Wi-Fi 6E Daya Sangat Rendah (VLP): W Belgii (BE), Bułgarii (BG), Cyprze (CY), Czechach (CZ), Estonii (EE),
+Perangkat ini tidak diizinkan untuk digunakan dalam Sistem Pesawat Francji (FR), Islandii (IS), Irlandii (IE), Litwie (LT), Niemczech (DE), Holandii
+Tanpa Awak (UAS) jika beroperasi dalam kisaran frekuensi 5945 hingga (NL) i Hiszpanii (ES) urządzenie działające w zakresie częstotliwości od
+6425 MHz di Belgia (BE), Bulgaria (BG), Siprus (CY), Republik Ceko (CZ), 5945 do 6425 MHz nie może być używane w bezzałogowych systemach
+Estonia (EE), Prancis (FR), Islandia (IS), Irlandia (IE), Lithuania (LT), Jerman latających (UAS).
+(DE), Belanda (NL), Spanyol (ES).
+Declaração de Conformidade Simplificada da UE
+Vienkāršota ES atbilstības paziņojums A ASUSTek Computer Inc. declara que este dispositivo está em conformidade
+ASUSTeK Computer Inc. ar šo paziņo, ka šī ierīce atbilst Direktīvas com os requisitos essenciais e outras disposições relevantes da Diretiva
+2014/53/ES būtiskajām prasībām un citiem citiem saistošajiem nosacījumiem. 2014/53/UE. O texto integral da declaração de conformidade da UE está
+Pilns ES atbilstības paziņojuma teksts pieejams šeit: disponível em https://www.asus.com/support/.
+https://www.asus.com/support/.
+A utilização das frequências WiFi de 5150 a 5350MHz está restrita a
+Wi-Fi darbība 5150–5350 MHz ir jāierobežo lietošanai telpās valstīs, kuras ambientes interiores nos países apresentados na tabela:
+norādītas tālāk.
+a. Dispositivos Wi-Fi 6E de interior de baixa potência (LPI):
+a. Zema enerģijas patēriņa iekštelpu (LPI) Wi-Fi 6E ierīces: O dispositivo restringe-se à utilização em locais interiores apenas Ierīce ir paredzēta lietošanai telpās tikai tad, ja tā darbojas 5945 līdz 6425 quando funcionar na gama de frequências de 5945 a 6425 MHz na
+MHz frekvenču diapazonā Beļģijā (BE), Bulgārijā (BG), Kiprā (CY), Čehijā Bélgica (BE), Bulgária (BG), Chipre (CY), República Checa (CZ), Estónia
+(CZ), Igaunijā (EE), Francijā (FR), Islandē (IS), Īrijā (IE), Lietuvā (LT), Vācijā (EE), França (FR), Islândia (IS), Irlanda (IE), Lituânia (LT), Alemanha (DE),
+(DE), Nīderlandē (NL), Spānijā (ES). Países Baixos (NL), Espanha (ES).
+b. Ļoti zema enerģijas patēriņa iekštelpu (VLP) Wi-Fi 6E ierīces: b. Dispositivos Wi-Fi 6E de muito baixa potência (VLP) (dispositivos
+Ierīci nav atļauts izmantot bezpilota gaisa kuģu sistēmās (UAS), ja tā portáteis):
+darbojas 5945 līdz 6425 MHz frekvenču diapazonā Beļģijā (BE), Bulgārijā Não é permitida a utilização do dispositivo em veículos aéreos não
+(BG), Kiprā (CY), Čehijā (CZ), Igaunijā (EE), Francijā (FR), Islandē (IS), Īrijā tripulados (UAS) quando o mesmo funcionar na gama de frequências de
+(IE), Lietuvā (LT), Vācijā (DE), Nīderlandē (NL), Spānijā (ES). 5945 a 6425 MHz na Bélgica (BE), Bulgária (BG), Chipre (CY), República
+Checa (CZ), Estónia (EE), França (FR), Islândia (IS), Irlanda (IE), Lituânia
+(LT), Alemanha (DE), Países Baixos (NL), Espanha (ES).
+
+PAGE 76
+A-10 Appendix
+Appendix
+Declarație de conformitate UE, versiune simplificată Declaración de conformidad simplificada para la UE
+Prin prezenta, ASUSTek Computer Inc. declară că acest dispozitiv este în Por la presente, ASUSTek Computer Inc. declara que este dispositivo cumple
+conformitate cu reglementările esențiale și cu celelalte prevederi relevante los requisitos básicos y otras disposiciones pertinentes de la directiva
+ale Directivei 2014/53/UE. Textul complet al declarației de conformitate UE 2014/53/EU. En https://www.asus.com/support/ está disponible el texto
+este disponibil la adresa https://www.asus.com/support/. completo de la declaración de conformidad para la UE.
+Pentru ţările listate în tabelul de mai jos, reţelele WiFi care funcţionează în La conexión WiFi con una frecuencia de funcionamiento de 5150-5350 MHz
+banda de frecvenţă de 5.150-5.350 MHz trebuie utilizate doar în interior: se restringirá al uso en interiores para los países enumerados en la tabla:
+a. Dispozitive Wi-Fi 6E cu consum redus de energie pentru interior (LPI): a. Dispositivos con Wi-Fi 6E de baja potencia para interiores (LPI):
+Dispozitivul este restricționat pentru utilizare exclusivă în interior atunci El dispositivo está restringido al uso en interiores únicamente cuando
+când funcționează în gama de frecvențe de la 5945 la 6425 MHz în Belgia funciona en el intervalo de frecuencias de 5945 a 6425 MHz en Bélgica
+(BE), Bulgaria (BG), Cipru (CY), Republica Cehă (CZ), Estonia (EE), Franța (BE), Bulgaria (BG), Chipre (CY), República Checa (CZ), Estonia (EE),
+(FR), Islanda (IS), Irlanda (IE), Lituania (LT), Germania (DE), Țările de Jos Francia (FR), Islandia (IS), Irlanda (IE), Lituania (LT), Alemania (DE), Países
+(NL), Spania (ES). Bajos (NL) y España (ES).
+b. Dispozitive Wi-Fi 6E de foarte mică putere (VLP) (dispozitive portabile): b. Dispositivos con Wi-Fi 6E de muy baja potencia (VLP) (dispositivos
+Nu este permisă utilizarea dispozitivului pe sisteme de aeronave fără portátiles):
+pilot la bord (UAS) atunci când funcționează în gama de frecvențe 5945- No está permitido usar el dispositivo en sistemas de aeronaves no
+6425 MHz în Belgia (BE), Bulgaria (BG), Cipru (CY), Republica Cehă (CZ), tripuladas cuando funciona en el intervalo de frecuencias de 5945 a
+Estonia (EE), Franța (FR), Islanda (IS), Irlanda (IE), Lituania (LT), Germania 6425 MHz en Bélgica (BE), Bulgaria (BG), Chipre (CY), República Checa
+(DE), Țările de Jos (NL), Spania (ES). (CZ), Estonia (EE), Francia (FR), Islandia (IS), Irlanda (IE), Lituania (LT),
+Pojednostavljena Deklaracija o usaglašenosti EU Alemania (DE), Países Bajos (NL) y España (ES).
+ASUSTek Computer Inc. ovim izjavljuje da je ovaj uređaj usaglašen sa Förenklad EU-försäkran om överensstämmelse
+osnovnim zahtevima i drugim relevantnim odredbama Direktive 2014/53/EU. ASUSTek Computer Inc. deklarerar härmed att denna enhet överensstämmer
+Ceo tekst Deklaracije o usaglašenosti EU dostupan je na lokaciji med de grundläggande kraven och andra relevanta bestämmelser i direktiv
+https://www.asus.com/support/. 2014/53/EU. Fullständig text av EU-försäkran om överensstämmelse finns på
+WiFi koji radi u frekventnom opsegu od 5150 MHz do 5350 MHz ograničen https://www.asus.com/support/.
+je isključivo na upotrebu u zatvorenom prostoru za zemlje navedene u WiFi som använder 5150-5350 MHz kommer att begränsas för användning
+tabeli ispod: inomhus i de länder som anges i tabellen:
+a. Wi-Fi 6E uređaji s niskom potrošnjom za zatvoren prostor (LPI): a. Wi-Fi 6E-enheter med låg effekt inomhus (LPI):
+Ovaj uređaj je ograničen na upotrebu samo u zatvorenom prostoru Enheten är begränsad till användning inomhus enbart när den använder
+kada radi u frekventnom opsegu od 5945 do 6425 MHz u Belgiji (BE), 5 945 till 6 425 MHz frekvensband i Belgien (BE), Bulgarien (BG), Cypern
+Bugarskoj (BG), Kipru (CY), Češkoj Republici (CZ), Estoniji (EE), Francuskoj (CY), Tjeckien (CZ), Estland (EE), Frankrike (FR), Island (IS), Irland (IE),
+(FR), Islandu (IS), Irskoj (IE), Litvaniji (LT), Nemačkoj (DE), Holandiji (NL), Litauen (LT), Tyskland (DE), Nederländerna (NL), Spanien (ES).
+Španiji (ES). b. Wi-Fi 6E-enheter med mycket låg effekt (VLP) (bärbara enheter):
+b. Wi-Fi 6E uređaji s veoma niskom potrošnjom (VLP) (prenosivi uređaji): Enheten får inte användas på obemannade luftfartyg (UAS) när den
+Nije dozvoljeno da se ovaj uređaj koristi na sistemima bespilotnih använder 5 945 till 6 425 MHz frekvensband i Belgien (BE), Bulgarien
+letelica (UAS) kada radi u frekventnom opsegu od 5945 do 6425 MHz (BG), Cypern (CY), Tjeckien (CZ), Estland (EE), Frankrike (FR), Island (IS),
+u Belgiji (BE), Bugarskoj (BG), Kipru (CY), Češkoj Republici (CZ), Estoniji Irland (IE), Litauen (LT), Tyskland (DE), Nederländerna (NL), Spanien (ES).
+(EE), Francuskoj (FR), Islandu (IS), Irskoj (IE), Litvaniji (LT), Nemačkoj (DE),
+Holandiji (NL), Španiji (ES). ประกาศเกี่ยวกับความสอดคล้องของสหภาพยุโรปแบบย่อ
+ASUSTek Computer Inc. ขอประกาศในที่น่�ว่่�า่อปุกรณ์น์มี่�ค่ว่ามีสอดคล้อ้ง
+Zjednodušené vyhlásenie o zhode platné pre EÚ กบัคว่ามี
+Spoločnosť ASUSTek Computer Inc. týmto vyhlasuje, že toto zariadenie je ต้อ้งการที่จำ่�ำาเป็นแล้ะเงอ่�นไขที่เ่�กย่�ว่ขอ้งอน่� ๆ ของบที่บญั ญัต้ขิอ้กำาหนด
+v súlade so základnými požiadavkami a ďalšími príslušnými ustanoveniami 2014/53/EU เนอ่�หาที่ส่�มีบรูณ์ข์องประกาศคว่ามีสอดคล้อ้งกบั EU มีอ่ยทีู่่ ่�
+smernice č. 2014/53/EÚ. Plné znenie vyhlásenia o zhode pre EÚ je k dispozícii https://www.asus.com/support/
+na lokalite https://www.asus.com/support/.
+การที่ำางานของ WiFi ที่ ่�5150-5350MHz ถูกูจำำากดัใหใ้ช้ใ้นอาคารสำาหรับประเที่ศ
+Činnosť WiFi v pásme 5150 - 5350 MHz bude obmedzená na použitie vo ที่แ่�สดงในต้าราง
+vnútornom prostredí pre krajiny uvedené v tabuľke nižšie:
+a. อปุกรณ์ใ์นอาคารพล้งังานต้ำา� (LPI) Wi-Fi 6E:
+a. Zariadenia s Wi-Fi 6E s nízkym výkonom určené do vnútorného อปุกรณ์น์จำ่�ำากดัใหใ้ช้เ้ฉพาะภายในอาคารเที่า่นัน� เมีอ่�ใช้ง้านที่ช้่�ว่่งคว่ามีถู ่�
+prostredia (LPI): 5945 ถูงึ 6425 MHz ในเบล้เยย่�มี (BE), บล้ัแกเรย่ (BG), ไซปรัส (CY), สา
+Toto zariadenie je obmedzené len na použitie vo vnútornom prostredí ธารณ์รัฐเช้ก็ (CZ), เอสโที่เนย่ (EE), ฝรั�งเศส (FR), ไอซแ์ล้นด ์(IS),
+pri prevádzke vo frekvenčnom pásme 5945 až 6425 MHz v Belgicku (BE), ไอรแ์ล้นด ์(IE), ล้ธิว่ัเนย่ (LT), เยอรมีน ่(DE), เนเธอรแ์ล้นด ์(NL), สเปน
+Bulharsku (BG), na Cypre (CY), v Českej republike (CZ), Estónsku (EE), (ES)
+vo Francúzsku (FR), na Islande (IS), v Írsku (IE), Litve (LT), Nemecku (DE),
+Holandsku (NL), Španielsku (ES). b. อปุกรณ์พ์ ล้งังานต้ำา�มีาก (VLP) Wi-Fi 6E (อปุกรณ์พ์ กพา):
+b. Zariadenia s Wi-Fi 6E s veľmi nízkym výkonom (VLP) (prenosné ไมีอ่นุญาต้ใหใ้ช้อ้ปุกรณ์น์ก่�บัระบบอากาศยานไรค้นขบั (UAS) เมีอ่�ใช้ง้านที่่�
+zariadenia): ช้ว่่งคว่ามีถู ่�5945 ถูงึ 6425 MHz ในเบล้เยย่�มี (BE), บล้ัแกเรย่ (BG), ไซปรัส
+Toto zariadenie sa nesmie používať v bezpilotných leteckých systémoch (CY), สาธารณ์รัฐเช้ก็ (CZ), เอสโที่เนย่ (EE), ฝรั�งเศส (FR), ไอซแ์ล้นด ์
+(UAS) pri prevádzke vo frekvenčnom pásme 5945 až 6425 MHz v (IS), ไอรแ์ล้นด ์(IE), ล้ธิว่ัเนย่ (LT), เยอรมีน ่(DE), เนเธอรแ์ล้นด ์(NL),
+Belgicku (BE), Bulharsku (BG), na Cypre (CY), v Českej republike (CZ), Bas ส i เ t ป le น ş t ( i E r S il ) miş AB Uyumluluk Bildirimi
+Estónsku (EE), vo Francúzsku (FR), na Islande (IS), v Írsku (IE), Litve (LT), ASUSTek Computer Inc., bu aygıtın 2014/53/EU Yönergesinin temel
+Nemecku (DE), Holandsku (NL), Španielsku (ES). gereksinimlerine ve diğer ilgili hükümlerine uygun olduğunu bildirir. AB
+Poenostavljena izjava EU o skladnosti uygunluk bildiriminin tam metni şu adreste bulunabilir:
+ASUSTek Computer Inc. tukaj izjavlja, da je ta naprava skladna s temeljnimi https://www.asus.com/support/.
+zahtevami in drugimi relevantnimii določili Direktive 2014/53/EU. Polno 5150-5350 MHz arasındaki WiFi çalışması, tabloda listelenen ülkeler için iç
+besedilo izjave EU o skladnosti je na voljo na https://www.asus.com/support/. mekân kullanımıyla kısıtlanacaktır.
+WiFi, ki deluje v pasovnem območju 5150–5350 MHz, mora biti v državah,
+navedenih v spodnjem seznamu, omejen na notranjo uporabo: a. Düşük Güç İç Mekan (LPI) Wi-Fi 6E cihazları:
+Belçika (BE), Bulgaristan (BG), Kıbrıs (CY), Çek Cumhuriyeti (CZ), Estonya
+a. Notranje naprave z nizko močjo (LPI) Wi-Fi 6E: (EE), Fransa (FR), İzlanda (IS), İrlanda (IE), Litvanya (LT), Almanya (DE),
+Naprava je omejena na uporabo v zaprtih prostorih, kadar deluje v Hollanda (NL), İspanya (ES)’da 5945 ila 6425 Mhz frekans aralığında
+frekvenčnem območju 5945 do 6425 MHz v Belgiji (BE), Bolgariji (BG), çalışırken cihaz yalnızca iç mekanda kullanım ile sınırlandırılmıştır.
+na Cipru (CY), Češkem (CZ), v Estoniji (EE), Franciji (FR), na Islandiji (IS),
+Irskem (IE), v Litvi (LT), Nemčiji (DE), na Nizozemskem (NL), v Španiji (ES). b. Çok Düşük Güç (VLP) Wi-Fi 6E cihazları (taşınabilir cihazlar):
+Belçika (BE), Bulgaristan (BG), Kıbrıs (CY), Çek Cumhuriyeti (CZ), Estonya
+b. Naprave z zelo nizko močjo (VLP) Wi-Fi 6E (prenosne naprave): (EE), Fransa (FR), İzlanda (IS), İrlanda (IE), Litvanya (LT), Almanya (DE),
+Naprave ni dovoljeno uporabljati v sistemih brezpilotnih zrakoplovov Hollanda (NL), İspanya (ES)’da 5945 ila 6425 Mhz frekans aralığında
+(UAS), kadar delujejo v frekvenčnem območju 5945 do 6425 MHz v çalışırken cihazın İnsansız Hava Aracı Sistemleri (UAS)’ta kullanımı izinli
+Belgiji (BE), Bolgariji (BG), na Cipru (CY), Češkem (CZ), v Estoniji (EE), değildir.
+Franciji (FR), na Islandiji (IS), Irskem (IE), v Litvi (LT), Nemčiji (DE), na
+Nizozemskem (NL), v Španiji (ES).
+
+PAGE 77
+ROG STRIX B650-A GAMING WIFI A-11
+xidneppA
+Спрощена декларація про відповідність нормам ЄС
+ASUSTek Computer Inc. заявляє, що цей пристрій відповідає основним
+вимогам та іншим відповідним вимогам Директиви 2014 / 53 / EU.
+Повний текст декларації відповідності нормам ЄС доступний на
+https://www.asus.com/support/.
+Робота Wi-Fi на частоті 5150-5350 МГц обмежується використанням у
+приміщенні для країн, поданих у таблиці нижче:
+a. Пристрої низької потужності для приміщень (LPI) Wi-Fi 6E:
+Використання пристрою обмежено лише приміщенням із діапазоном
+частот від 5945 МГц до 6425 МГц у Бельгії (BE), Болгарії (BG), на Кіпрі (CY),
+у Чеській Республіці (CZ), Естонії (EE), Франції (FR), Ісландії (IS), Ірландії
+(IE), Литві (LT), Німеччині (DE), Нідерландах (NL), Іспанії (ES).
+b. Пристрої дуже низької потужності (VLP) Wi-Fi 6E (портативні пристрої):
+Використання пристрою не дозволено на безпілотних літальних
+апаратах (UAS) із діапазоном частот від 5945 МГц до 6425 МГц у Бельгії
+(BE), Болгарії (BG), на Кіпрі (CY), у Чеській Республіці (CZ), Естонії
+(EE), Франції (FR), Ісландії (IS), Ірландії (IE), Литві (LT), Німеччині (DE),
+Нідерландах (NL), Іспанії (ES).
+AT BE BG CZ DK EE FR
+DE IS IE IT EL ES CY
+LV LI LT LU HU MT NL
+NO PL PT RO SI SK TR
+FI SE CH HR UK(NI)
+CE RED RF Output table (Directive 2014/53/EU)
+AMD Wi-Fi 6E RZ616 (Model: MT7922A22M):
+Function Frequency Maximum Output Power
+(EIRP)
+2412-2472 MHz 18.66 dBm
+5150-5250 MHz 19.17 dBm
+WiFi 5470-5725 MHz 18.38 dBm
+5725-5850 MHz 10.03 dBm
+5955-6415 MHz 20.08 dBm
+Bluetooth 2402-2480 MHz 14.08 dBm
+* Receiver category 1
+
+PAGE 78
+A-12 Appendix
+Appendix
+Warranty
+EN: ASUS Guarantee Information CR: Informacije o ASUS jamstvu
+• ASUS offers a voluntary manufacturer’s Commercial Guarantee. • ASUS dragovoljno nudi komercijalno proizvođačko jamstvo.
+• ASUS reserves the right to interpret the provisions of the ASUS • ASUS zadržava prava na tumačenje odredbi ASUS komercijalnog
+Commercial Guarantee. jamstva.
+• This ASUS Commercial Guarantee is provided independently and • Ovo ASUS komercijalno jamstvo daje se neovisno i kao dodatak
+in addition to the statutory Legal Guarantee and in no way affects zakonskom jamstvu i ni na koji način ne ograničuje prava iz okvira
+or limits the rights under the Legal Guarantee. zakonskog jamstva.
+For all the guarantee information, please visit Sve informacije o jamstvu potražite na
+https://www.asus.com/support. https://www.asus.com/support.
+F: Garantie ASUS DU: ASUS-garantie-informatie
+• ASUS fournit une garantie commerciale en tant que garantie • SUS biedt een vrijwillige commerciële garantie van de fabrikant.
+volontaire du fabricant. • ASUS behoudt zich het recht voor om de bepalingen van de
+• ASUS se réserve le droit d'interpréter et de clarifier les commerciële garantie van ASUS uit te leggen.
+informations relatives à la garantie commerciale ASUS. • Deze commerciële garantie van ASUS wordt onafhankelijk en
+• Cette garantie commerciale ASUS est fournie indépendamment als aanvulling op de statutaire Wettelijke garantie geboden en
+et parallèlement à la garantie légale, elle n'affecte ou ne limite beïnvloedt of beperkt in geen geval de rechten onder de wettelijke
+d'aucune façon les droits acquis par la garantie légale. garantie.
+Pour plus d'informations sur la garantie, consultez le site Voor alle informatie over de garantie, gaat u naar
+https://www.asus.com/fr/support/. https://www.asus.com/nl/support/.
+G: ASUS Garantieinformationen EE: Teave ASUS-e garantii kohta
+• ASUS bietet eine freiwillige Warengarantie des Herstellers an. • ASUS pakub vabatahtlikku tasulist tootjagarantiid.
+• ASUS behält sich das Recht zur Auslegung der Bestimmungen in • ASUS jätab endale õiguse tõlgendada ASUS-e tasulise garantii
+der ASUS Warengarantie vor. tingimusi.
+• Diese ASUS Warengarantie wird unabhängig und zusätzlich zur • See ASUS-e tasuline garantii on sõltumatu lisagarantii seadusega
+rechtmäßigen gesetzlichen Garantie gewährt und beeinträchtigt kehtestatud garantiile ega mõjuta mingil määral seadusega
+oder beschränkt in keiner Weise die Rechte aus der gesetzlichen kehtestatud garantiid ning seadusega kehtestatud garantii
+Garantie. piiranguid.
+Die vollständigen Garantieinformationen finden Sie unter Vaadake garantiiga seotud teavet veebisaidilt
+https://www.asus.com/de/support/. https://www.asus.com/ee/.
+I: Informativa sulla Garanzia ASUS GK: Πληροφορίες εγγύησης ASUS
+• ASUS offre una Garanzia Commerciale volontaria del produttore. • Η ASUS προσφέρει μια εθελοντική Εμπορική εγγύηση κατασκευαστή.
+• ASUS si riserva il diritto di interpretare le disposizioni della • Η ASUS διατηρεί το δικαίωμα ερμηνείας των διατάξεων της Εμπορικής
+Garanzia Commerciale ASUS. εγγύησης ASUS.
+• La presente Garanzia Commerciale ASUS viene fornita in modo • Αυτή η Εμπορική εγγύηση ASUS παρέχεται ανεξάρτητα και
+indipendente e in aggiunta alla Garanzia Legale prevista per επιπροσθέτως της θεσμικής Νομικής εγγύησης και σε καμία περίπτωση
+legge e non pregiudica o limita in alcun modo i diritti previsti dalla δεν επηρεάζει ή περιορίζει τα δικαιώματα βάσει της Νομικής εγγύησης.
+Garanzia Legale. Για όλες τις πληροφορίες εγγύησης, επισκεφθείτε τη διεύθυνση
+Per tutte le informazioni sulla garanzia, visitare https://www.asus.com/gr-el/.
+https://www.asus.com/it/support. HUG: ASUS garanciális információk
+R: Информация о гарантии ASUS • Az ASUS önkéntes gyártói kereskedelmi garanciát kínál.
+• ASUS предлагает добровольную гарантию от производителя. • Az ASUS fenntartja magának a jogot, hogy értelmezze az ASUS
+• ASUS оставляет за собой право интерпретирование положений kereskedelmi garanciára vonatkozó rendelkezéseket.
+гарантии ASUS. • Ezt a kereskedelmi garanciát az ASUS függetlenül és a törvényes
+• Настоящая гарантия ASUS никоим образом не ограничивает Ваши garancia mellett nyújtja és semmilyen módon nem befolyásolja,
+права, предусмотренные локальным законодательством. vagy korlátozza a jogi garancia nyújtotta jogokat.
+Для получения полной информации о гарантии посетите A garanciára vonatkozó teljes körű információkért látogasson el a
+https://www.asus.com/ru/support/. https://www.asus.com/hu/support/ oldalra.
+DA: ASUS garantioplysninger LV: ASUS garantijas informācija
+• ASUS tilbyder en valgfri handelsmæssig garanti. • ASUS piedāvā brīvprātīgu ražotāja komerciālo garantiju.
+• ASUS forbeholder sig retten til at fortolke bestemmelserne i ASUS’ • ASUS patur tiesības interpretēt ASUS komerciālās garantijas
+handelsmæssige garanti. noteikumus.
+• Denne handelsmæssige garanti fra ASUS tilbydes uafhængigt, • Šī ASUS komerciālā garantija tiek piedāvāta neatkarīgi un
+som en tilføjelse til den lovbestemte juridiske garanti og den papildus likumā noteiktajai juridiskajai garantijai, un tā nekādi
+påvirker eller begrænser på ingen måde rettighederne i den neietekmē vai neierobežo juridiskajā garantijā noteiktās tiesības.
+juridiske garanti. Lai iegūtu informāciju par garantiju, apmeklējiet vietni
+Alle garantioplysningerne kan findes på https://www.asus.com/lv/.
+https://www.asus.com/dk/support/. LT: Informacija apie ASUS garantiją
+BG: Информация за гаранцията от ASUS
+• ASUS siūlo savanorišką komercinę gamintojo garantiją.
+• ASUS предлага доброволна търговска гаранция от производителя.
+• ASUS pasilieka teisę savo nuožiūra aiškinti šios komercinės ASUS
+• ASUS си запазва правото да тълкува условията на търговската garantijos nuostatas.
+гаранция на ASUS.
+• Ši komercinė ASUS garantija suteikiama nepriklausoma, be
+• Тази търговска гаранция на ASUS се предлага независимо от įstatyminės teisinės garantijos, ir jokiu būdu nepaveikia ar
+и в допълнение на законовата гаранция. Тя по никакъв начин neapriboja teisinės garantijos suteikiamų teisių. не оказва влияние върху правата на потребителя в законовата
+гаранция и по никакъв начин не ги ограничава. Norėdami gauti visą informaciją apie garantiją, apsilankykite
+https://www.asus.com/lt/.
+За цялостна информация относно гаранцията, моля, посетете
+https://www.asus.com/support. PL: Informacje o gwarancji firmy ASUS
+CZ: Informace o záruce společnosti ASUS • Firma ASUS oferuje dobrowolną gwarancję handlową producenta.
+• Společnost ASUS nabízí dobrovolnou komerční záruku výrobce. • Firma ASUS zastrzega sobie prawo do interpretacji warunków
+gwarancji handlowej firmy ASUS.
+• Společnost ASUS si vyhrazuje právo vykládat ustanovení
+komerční záruky společnosti ASUS. • Niniejsza gwarancja handlowa firmy ASUS jest udzielana
+niezależnie, jako dodatek do wymaganej ustawowo gwarancji
+• Tato komerční záruka společnosti ASUS je poskytována nezávisle prawnej i w żaden sposób nie wpływa na prawa przysługujące na
+a jako doplněk zákonné záruky a žádným způsobem neovlivňuje mocy gwarancji prawnej ani ich nie ogranicza.
+ani neomezuje práva vyplývající ze zákonné záruky.
+Wszelkie informacje na temat gwarancji można znaleźć na stronie
+Všechny informace o záruce najdete na adrese https://www.asus.com/pl/support.
+https://www.asus.com/cz/support/.
+
+PAGE 79
+ROG STRIX B650-A GAMING WIFI A-13
+xidneppA
+PG: Informações de Garantia ASUS SW: ASUS garantiinformation
+• A ASUS oferece uma Garantia Comercial voluntária do fabricante. • ASUS erbjuder en frivillig kommersiell tillverkningsgaranti.
+• A ASUS reserva o direito de interpretar as disposições da • ASUS förbehåller sig rätten att tolka bestämmelserna i ASUS
+Garantia Comercial da ASUS. kommersiella garanti.
+• Esta Garantia Comercial da ASUS é fornecida de forma • Denna kommersiella garanti från ASUS tillhandahålles separat
+independente além da Garantia Legal estatutária e não afeta nem och som tillägg till den lagstadgade garantin, och påverkar eller
+limita de qualquer forma os direitos estabelecidos na Garantia begränsar på intet sätts rättigheterna under den lagstadgade
+Legal. garantin.
+Para consultar todas as informações sobre a garantia, visite För all garantiinformation, besök https://www.asus.com/se/support/.
+https://www.asus.com/pt/support/. UA: Інформація про Гарантію ASUS
+RO: Informații despre garanția ASUS • ASUS пропонує добровільну Комерційну Гарантію виробника.
+• ASUS oferă o garanție comercială voluntară a producătorului. • ASUS застерігає за собою право тлумачити положення Комерційної
+• ASUS își rezervă dreptul de a interpreta prevederile garanției Гарантії ASUS
+comerciale ASUS. • Цю Комерційну Гарантію надано незалежно і на додаток до
+• Această garanție comercială ASUS este oferită independent și în plus обов’язкової Законної Гарантії; вона жодним чином не впливає на
+față de garanția obligatorie legal și nu afectează sau limitează în niciun права за Законною Гарантією і не обмежує їх.
+fel drepturile acordate conform garanției legale. Всю інформацію про гарантію подано тут:
+Pentru toate informațiile legate de garanție, vizitați https://www.asus.com/ua/support.
+https://www.asus.com/ro/support. MX: Garantía y Soporte
+SL: Informacije o garanciji ASUS Esta Garantía aplica en el país de compra. Usted acepta que en esta
+• ASUS ponuja prostovoljno tržno garancijo proizvajalca. garantía:
+• ASUS si pridržuje pravico do razlage določb tržne garancije • Los procedimientos de servicio pueden variar en función del país.
+družbe ASUS.
+• Algunos servicios y/o piezas de reemplazo pudieran no estar
+• Ta tržna garancija družbe ASUS je na voljo neodvisno in kot disponibles en todos los países.
+dodatek zakonsko predpisani pravni garanciji ter na noben način
+ne vpliva na pravice, ki jih zagotavlja pravna garancija, oziroma jih • Algunos países pueden tener tarifas y restricciones que se
+omejuje. apliquen en el momento de realizar el servicio, visite el sitio de
+soporte de ASUS en https://www.asus.com/mx/support/ para ver
+Vse informacije o garanciji najdete na spletnem mestu más detalles.
+https://www.asus.com/support.
+• Si tiene alguna queja o necesidad de un centro de reparación local
+SK: Informácie o záruke ASUS o el periodo de garantía del producto ASUS, por favor visite el sitio
+• ASUS ponúka dobrovoľnú obchodnú záruku výrobcu. de Soporte de ASUS en https://www.asus.com/mx/support/ para
+• ASUS si vyhradzuje právo interpretovať ustanovenia obchodnej mayores detalles.
+záruky ASUS. Información de contacto ASUS
+• Táto obchodná záruka ASUS je poskytnutá nezávisle a navyše Esta garantía está respaldada por:
+k zákonnej záruke a v žiadnom prípade neovplyvňuje ani ASUSTeK Computer Inc.
+neobmedzuje tieto práva podľa tejto zákonnej záruky. Centro de Atención ASUS +52 (55) 1946-3663
+Všetky ďalšie informácie o záruke nájdete na BP: Informações de garantia ASUS
+https://www.asus.com/sk/support.
+Esta garantia aplica-se ao período definido pela garantia legal (90
+ES: Información de garantía de ASUS dias) mais o período de garantia comercial oferecido pela ASUS.
+• ASUS ofrece una garantía comercial voluntaria del fabricante. Por exemplo: 12M significa 12 meses de garantia no total (3 meses
+• ASUS se reserva el derecho de interpretar las disposiciones de de garantia legal mais 9 meses de garantia contratual), 24 meses
+esta garantía comercial de ASUS. significa 24 meses de garantia no total (3 meses de garantia legal
+• Esta garantía comercial de ASUS se proporciona de forma mais 21 meses de garantia contratual) e 36 meses significa 36 meses
+independiente y adicional a la garantía estatutaria y de ninguna de garantia no total (3 meses de garantia legal e 33 de garantia
+manera afecta a los derechos bajo la garantía legal ni los limita. contratual) a contar da data da garantia declarada (Data de Início
+da Garantia).
+Para obtener toda la información sobre la garantía, visite
+https://www.asus.com/ES/support/. Para todas as informações de garantia, visite
+TR: ASUS Garanti Bilgileri https://www.asus.com/br/support/.
+• ASUS, gönüllü olarak üretici Ticari Garantisi sunar. ID: Informasi Garansi ASUS
+• ASUS, ASUS Ticari Garantisinin hükümlerini yorumlama hakkını Garansi ini berlaku di negara tempat pembelian.
+saklı tutar. Periode Garansi tertera pada kemasan/kotak dari Produk dan Masa
+• Bu ASUS Ticari Garantisi, bağımsız olarak ve hukuki Yasal Garansi dimulai sejak tanggal pembelian Produk ASUS dengan
+Garanti’ye ek olarak sağlanır ve hiçbir şekilde Yasal Garanti kondisi baru.
+kapsamındaki hakları etkilemez veya sınırlandırmaz.
+z T i ü y m ar e g t a e ra d n in ti . bilgileri için lütfen https://www.asus.com/tr/support adresini S K m i a e la r n t h u g k e G a n n a a r p i a i j n n a d s m i a i v n i e a K r n o s d i g W e a r Q e a b n R s d d i a P i la b ro m a d g u f ia o k n r m A b S a a t U w P S a D . h F h u a n la t m uk a l n e b te ih ra i k n h fo ir r m un a t s u i k j elas
+FI: ASUS-takuutiedot
+• ASUS tarjoaa vapaaehtoisen valmistajan kaupallisen takuun. • I h n t f t o p r s m :// a w s w i D w u .a k s u u n s g . a co n m A / S id U /s S u , p s p il o a r k t. an kunjungi
+• ASUS pidättää oikeuden tulkita ASUS-kaupallisen takuun ehdot. • Informasi Lokasi Layanan, silakan kunjungi
+• Tämä ASUS-kaupallinen takuu tarjotaan itsenäisesti lakisääteisen https://www.asus.com/id/support/Service-Center/Indonesia.
+o ta ik k e u u u d n e o ll i i k s e e u n k t s a i k in u u ta n i r li a s j ä o k it s a i n e i i i k tä ä . se vaikuta millään tavoin laillisen • Layanan Call Center: 1500128
+VI: Thông tin đảm bảo của ASUS
+Saadaksesi kaikki takuutiedot, siirry osoitteeseen
+https://www.asus.com/fi/support. • ASUS cung cấp Bảo hành thương mại tự nguyện của nhà sản xuất.
+NW: Informasjon om ASUS-garanti • ASUS bảo lưu quyền giải thích các điều khoản của Bảo hành thương
+• ASUS tilbyr som produsent en frivillig kommersiell garanti. mại của ASUS.
+• A ko S m U m S e f r o s r i b e e ll h e o g ld a e ra r n s t e i. g retten til å tolke bestemmelsene i ASUS sin • B B h ả ả o o o ặ c h đ g à ả i n m ớ h i p h t h h ạ á ư n p ơ c n l á ý g c t q m h u e ạ y o i ề n l n u à ậ y t t h c đ e ủ o ị a n B h A ả S v o U à l S k ã h n đ ô h ư n ợ p g c h c á c ó p u n c lý g á . c Đ c h ấ ể p n b à đ i o ế ộ t ả c t n l ấ ậ h t p h c v ả ư à ở c n á n c g g o t đ h à ế ô i n n g
+• ASUS sin kommersielle garanti gis uavhengig og i tillegg til den tin bảo hành, vui lòng truy cập
+l r o e v tt b ig e h s e te te m n t e e u ju n r d id e is r k d e e n g a ju ra ri n d t i i s e k n e , g o a g r v a e n r t k ie e n n p p å å v n i o rk e e n r m el å le te r . begrenser https://www.asus.com/vn/support
+Du finner fullstendig informasjon om garanti på
+https://www.asus.com/no/support/.
+SB: Informacije o ASUS garanciji
+• ASUS nudi dobrovoljnu proizvođačku komercijalnu garanciju.
+• ASUS zadržava pravo da tumači odredbe svoje ASUS
+komercijalne garancije.
+• Ova ASUS komercijalna garancija daje se nezavisno, kao dodatak
+zakonskoj pravnoj garanciji, i ni ka koji način ne utiče na i ne
+ograničava prava data pravnom garancijom.
+Za sve informacije o garanciji, posetite
+https://www.asus.com/support/.
+
+PAGE 80
+A-14 Appendix
+Appendix
+ASUS contact information
+ASUSTeK COMPUTER INC.
+Address: 1F., No. 15, Lide Rd., Beitou Dist., Taipei City 112
+ASUS COMPUTER INTERNATIONAL (America)
+Address: 48720 Kato Rd., Fremont, CA 94538, USA
+ASUS COMPUTER GmbH (Germany and Austria)
+Address: Harkortstrasse 21-23, 40880 Ratingen, Germany
+ASUSTeK (UK) LIMITED
+Address: 1st Floor, Sackville House, 143-149 Fenchurch Street, London, EC3M 6BL,
+England, United Kingdom
+Service and Support
+Visit our multi-language website at https://www.asus.com/support.

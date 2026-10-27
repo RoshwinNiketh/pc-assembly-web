@@ -1,0 +1,132 @@
+{
+  "retrieved": "2026-10-27",
+  "usage": "Local visual reconstruction references. Manufacturer photography and trademarks retain their original ownership; redistribution rights not established.",
+  "references": [
+    {
+      "file": "asus-front.png",
+      "url": "https://dlcdnwebimgs.asus.com/gain/8B4FE1A6-E69B-4214-A278-8FB708F3AD97/w2500/h1830",
+      "sha256": "9804c89e49f7fc9cab825440cd20b69e9f3b26081aff6bd42020e62ab3b7810a",
+      "bytes": 3917871
+    },
+    {
+      "file": "asus-angle-left.png",
+      "url": "https://dlcdnwebimgs.asus.com/gain/552ADA59-70E4-4AD6-AC6C-0FB4F655E9DC/w2500/h1830",
+      "sha256": "956a41831c2686b0d284f15c576e5b4b88d0674688308cb04d9e03ebecbe2d05",
+      "bytes": 2527969
+    },
+    {
+      "file": "asus-angle-right.png",
+      "url": "https://dlcdnwebimgs.asus.com/gain/D0C27B57-3E37-4AE5-92BE-A0C592CBD573/w2500/h1830",
+      "sha256": "e865631c96fd456685a707282dcca48b5e6be2e6e95bcba243a1d425fb9ecf94",
+      "bytes": 4099676
+    },
+    {
+      "file": "asus-io.png",
+      "url": "https://dlcdnwebimgs.asus.com/gain/34ABEFAB-DC00-445C-81F7-349F321A4859/w2500/h1830",
+      "sha256": "2528747bca38cbc14161b879dcfea43fb8262a56810760aa49116b973c0bf2e0",
+      "bytes": 2136744
+    },
+    {
+      "file": "asus-manual.pdf",
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/Socket%20AM5/ROG%20STRIX%20B650-A%20GAMING%20WIFI/E20268_ROG_STRIX_B650-A_GAMING_WIFI_UM_WEB.pdf",
+      "sha256": "0aa8080c48dcebcb1cf2a599a4adc1e3399513a76786c5885b4cc99a1cdaf50a",
+      "bytes": 6386249
+    },
+    {
+      "file": "msi-1.png",
+      "url": "https://storage-asset.msi.com/global/picture/product/product_1664263772b3786d2325692e608833b79f41e12dd8.webp",
+      "sha256": "87dd794992991d603a53dd87965acd7c2a94a64ff2fad3cfbbdf8930bbb1d02e",
+      "bytes": 113112
+    },
+    {
+      "file": "msi-2.png",
+      "url": "https://storage-asset.msi.com/global/picture/product/product_1664263774504a381c6f9401209b6764d0ae455b67.webp",
+      "sha256": "db1b1977865e4a0e49867418dc9a5201f5341394ec243d4cc8238e462349773a",
+      "bytes": 92544
+    },
+    {
+      "file": "msi-3.png",
+      "url": "https://storage-asset.msi.com/global/picture/product/product_1664263774ac4e09b0fb84d371147ca9970623fd9b.webp",
+      "sha256": "450dc8f7d272a94e6ce3b9c99ab6fcabcb80bd970fb664cafad399d4f95181ae",
+      "bytes": 83548
+    },
+    {
+      "file": "msi-4.png",
+      "url": "https://storage-asset.msi.com/global/picture/product/product_1664263776384fb7b068db66c93fc27ce0c388c429.webp",
+      "sha256": "914db8012a0c7a11abd9b541c8a2b2bad8ccdedc1cb221e183220b1e4a74e104",
+      "bytes": 31366
+    },
+    {
+      "file": "msi-hero.png",
+      "url": "https://storage-asset.msi.com/global/picture/image/feature/mb/Z790/PRO-Z790-P-WIFI/images/msi-pro_z790-p_wifi-3d2.png",
+      "sha256": "c5a61559c71550538ff59c0b64b057bdfaf22dd7e9935832a693d9433c0bcdf3",
+      "bytes": 417669
+    },
+    {
+      "file": "msi-manual.pdf",
+      "url": "https://download-2.msi.com/archive/mnu_exe/mb/PROZ790-P_PROZ790-PWIFI.pdf",
+      "sha256": "8cb455e70cb8c448e40c62f9529d8a60d723290532179e24b5c5113339bfe6ec",
+      "bytes": 34980409
+    },
+    {
+      "file": "b550m-front.png",
+      "url": "https://static.gigabyte.com/StaticFile/Image/Global/f71d1908a477e0c6e66135c54dbd255f/ProductRemoveBg/25219",
+      "sha256": "9ec02e6db1041beb89fe797273353cb5421f42329062367b558c5281fcfb3d8a",
+      "bytes": 527594
+    },
+    {
+      "file": "b550i-front.png",
+      "url": "https://static.gigabyte.com/StaticFile/Image/Global/24882d3bcdcba9711521ad2788f69000/ProductRemoveBg/25227",
+      "sha256": "3f125d1b7714ec0db9c55679996e47d3033b0fe9583e4fd0b370ef4d387301a0",
+      "bytes": 1553368
+    },
+    {
+      "file": "b550i-manual.pdf",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550i-aorus-pro-ax_e_1101.pdf",
+      "sha256": "78aca00b786c5684455bc58fede165f76cfd4768b1b53dbe211ea297c1de7488",
+      "bytes": 12003257
+    },
+    {
+      "file": "b550i-angle.png",
+      "url": "https://static.gigabyte.com/StaticFile/Image/Global/341252998ddd273b2a5573a6e8bd5fd8/ProductRemoveBg/25228",
+      "sha256": "2432d1bc07624fcb255fc4021520cd6bcf8ba97a852b2dc0846b3cdcb16d7b6d",
+      "bytes": 1167221
+    },
+    {
+      "file": "b550i-back.png",
+      "url": "https://static.gigabyte.com/StaticFile/Image/Global/7f3a7a73de425861df40fcb9db3c2cc5/ProductRemoveBg/25229",
+      "sha256": "983e814196b17b1afd72e3a3b724132d1b2b3f9ed945e667582281d6d56c306e",
+      "bytes": 1136574
+    },
+    {
+      "file": "b550i-io.png",
+      "url": "https://static.gigabyte.com/StaticFile/Image/Global/b75e84be4e6ff4f30fa5fb7c65d2b89d/ProductRemoveBg/25230",
+      "sha256": "310fd0f1c291cf5ca23e489f938407cac30f3eff2558b2cc27e3a5d3f550cfa0",
+      "bytes": 173576
+    },
+    {
+      "file": "b550m-angle.png",
+      "url": "https://static.gigabyte.com/StaticFile/Image/Global/06e12938be0cca52d48d3a1f6fc05276/ProductRemoveBg/25220",
+      "sha256": "c81d1876c4ee1abe9d904e99169243758cacd6f749e2391532691550d7cfb853",
+      "bytes": 1135032
+    },
+    {
+      "file": "b550m-back.png",
+      "url": "https://static.gigabyte.com/StaticFile/Image/Global/2e9809b37bbe405a6462fc2ff93c991a/ProductRemoveBg/25221",
+      "sha256": "e417daca9bebb339054730c65ff9a04cba192df0ee14cd9047a7af1b83dd1b44",
+      "bytes": 530561
+    },
+    {
+      "file": "b550m-io.png",
+      "url": "https://static.gigabyte.com/StaticFile/Image/Global/c06912dab4c225b4ecdfbf6b7c49b3c6/ProductRemoveBg/25222",
+      "sha256": "c63db83b53c90eb822e87a6b1ee9ddfe65b44104a52ff06694abf982f8082a17",
+      "bytes": 86493
+    },
+    {
+      "file": "b550m-manual.pdf",
+      "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_b550m-ds3h-ac_e_1301.pdf",
+      "sha256": "8b5e7c2967f0ee8faae83e81b6f8ffe9447c2b31e54abed706696cf4ff700c38",
+      "bytes": 13430305
+    }
+  ]
+}

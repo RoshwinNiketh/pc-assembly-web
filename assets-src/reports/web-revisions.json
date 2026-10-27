@@ -1,0 +1,533 @@
+[
+  {
+    "id": "case_lancool_216",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_lancool_216_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\case_lancool_216_web_r001.glb",
+    "sha256": "a55f57982043ffc3ba4e4373feb9f08afb812e348fd54587fee276aae7673943",
+    "dimensionsMm": [
+      234.99999940395355,
+      491.6999936103821,
+      481.3999980688095
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Limited floor-filter slots to PSU region; preserved perforated shroud (not the floor).",
+      "Rear fan/pivot raised together 12 mm for I/O separation; visual fit estimate.",
+      "Added side-access cage support; no HDD product is currently selectable."
+    ]
+  },
+  {
+    "id": "case_nr200p",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_nr200p_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\case_nr200p_web_r001.glb",
+    "sha256": "c2942170cdb08ca72dbc98591ff160e435e4b10df3ffa50631460452a656288f",
+    "dimensionsMm": [
+      185.0000023841858,
+      291.9999957084656,
+      376.4999806880951
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added original-model SFX bracket, reinforcement and front detail; estimated inaccessible internal geometry."
+    ]
+  },
+  {
+    "id": "cooler_ax120",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_ax120_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cooler_ax120_web_r001.glb",
+    "sha256": "fbf57994018e7377cda564a32770c7744b7fafb659622110f97ff239ed738806",
+    "dimensionsMm": [
+      148.00000190734863,
+      119.99999731779099,
+      97.99999743700027
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added supported captive-mount hardware. Platform brackets remain separate named groups; viewer selects one kit."
+    ]
+  },
+  {
+    "id": "cooler_laminar",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_laminar_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cooler_laminar_web_r001.glb",
+    "sha256": "efbe85bc99cadeda9204ac462cfc85e7e12da919ddea3d264ca2fb99c638ac4a",
+    "dimensionsMm": [
+      47.80000075697899,
+      97.99999743700027,
+      97.99999743700027
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added connected push-pin support arms; RM1 is restricted to supported 65 W Intel CPUs and cannot be used with catalogue K CPUs."
+    ]
+  },
+  {
+    "id": "cooler_le520",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cooler_le520_web_r001.glb",
+    "sha256": "fb77ee13f0b713bed998da12cee57e5c3991f883899fd319cc7da50e7088385a",
+    "dimensionsMm": [
+      52.20000073313713,
+      87.00000122189522,
+      97.99999743700027
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added supported captive-mount hardware. Platform brackets remain separate named groups; viewer selects one kit."
+    ]
+  },
+  {
+    "id": "cooler_u12s_redux",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_u12s_redux_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cooler_u12s_redux_web_r001.glb",
+    "sha256": "c4ef9cc844cbe1c679dec2e632a1a16e117471f3e2fb61738865bc4d02cf93a0",
+    "dimensionsMm": [
+      158.00000727176666,
+      125.0,
+      93.55000033974648
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Corrected AMD bracket axis; 71 mm body/fan depth is distinct from the optional mounting-kit envelope.",
+      "Added supported captive-mount hardware. Platform brackets remain separate named groups; viewer selects one kit."
+    ]
+  },
+  {
+    "id": "cpu_i5_14600k",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i5_14600k_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cpu_i5_14600k_web_r001.glb",
+    "sha256": "6c532f8666def9164e2667b5609a3a322dd66205a966a26276d181d753efcb50",
+    "dimensionsMm": [
+      4.2800004594028,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "missingNodes": [],
+    "changes": []
+  },
+  {
+    "id": "cpu_i9_14900k",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i9_14900k_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cpu_i9_14900k_web_r001.glb",
+    "sha256": "5e44081ca2a27f777c2cefa17c766d04ad6ca31620e68c5bea6099278940416a",
+    "dimensionsMm": [
+      4.2800004594028,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "missingNodes": [],
+    "changes": []
+  },
+  {
+    "id": "cpu_r5_5600x",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r5_5600x_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cpu_r5_5600x_web_r001.glb",
+    "sha256": "edaa1e1fe29be5df196ca4bdca0cc642d3c80953867ecd91227b9302bb7f14aa",
+    "dimensionsMm": [
+      6.335000274702907,
+      39.99999910593033,
+      39.99999910593033
+    ],
+    "missingNodes": [],
+    "changes": []
+  },
+  {
+    "id": "cpu_r7_7800x3d",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r7_7800x3d_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cpu_r7_7800x3d_web_r001.glb",
+    "sha256": "e13caf04bbcbb656e10bc0abc8dc5fec0ba1d1b6ae7b7b72f48333467b79aff6",
+    "dimensionsMm": [
+      4.2800001792784315,
+      39.99999910593033,
+      39.99999910593033
+    ],
+    "missingNodes": [],
+    "changes": []
+  },
+  {
+    "id": "gpu_rtx4070s",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rtx4070s_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\gpu_rtx4070s_web_r001.glb",
+    "sha256": "d54fa1fc06d3de22f7c1f05adedad70c680bc380d330dd59b57a07015138392f",
+    "dimensionsMm": [
+      137.5499963760376,
+      41.90000146627426,
+      251.50000303983688
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added recessed power socket/contact geometry; cable type is product-specific. Existing display ports annotated by web hotspot metadata."
+    ]
+  },
+  {
+    "id": "gpu_rtx4090",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rtx4090_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\gpu_rtx4090_web_r001.glb",
+    "sha256": "22b8abbdf764f42c0a73464ee08445c8be7db0c164f2d8e56644429e1acfd37e",
+    "dimensionsMm": [
+      144.99999582767487,
+      62.90000304579735,
+      311.5000054240227
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added recessed power socket/contact geometry; cable type is product-specific. Existing display ports annotated by web hotspot metadata."
+    ]
+  },
+  {
+    "id": "gpu_rx7800xt",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rx7800xt_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\gpu_rx7800xt_web_r001.glb",
+    "sha256": "66a6504c64bfd9d2a7edf3d8cc6b524636ba1f7f0885cf63600d9aa9b512b566",
+    "dimensionsMm": [
+      137.5499963760376,
+      51.80000141263008,
+      274.5000049471855
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added recessed power socket/contact geometry; cable type is product-specific. Existing display ports annotated by web hotspot metadata."
+    ]
+  },
+  {
+    "id": "mb_asus_b650a",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_asus_b650a_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\mb_asus_b650a_web_r001.glb",
+    "sha256": "22f4221b51bd46f87c7b51217e1546e1023eadf822b25b0506329ea633bd7175",
+    "dimensionsMm": [
+      39.639999449718744,
+      305.0000071525574,
+      246.50000035762787
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added PCB-connected I/O support geometry; nominal PCB and total accessory bounds reported separately."
+    ]
+  },
+  {
+    "id": "mb_gigabyte_b550m",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_gigabyte_b550m_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\mb_gigabyte_b550m_web_r001.glb",
+    "sha256": "24234b7310400a190b8012ef7f41e9526058c395cc0a8129aec5ba4ebb988f90",
+    "dimensionsMm": [
+      35.94000014709309,
+      244.00000274181366,
+      245.9999993443489
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added PCB-connected I/O support geometry; nominal PCB and total accessory bounds reported separately."
+    ]
+  },
+  {
+    "id": "mb_msi_z790p",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_msi_z790p_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\mb_msi_z790p_web_r001.glb",
+    "sha256": "02ed98c1b5b1dd7bc0dfc7c20c6d5608f24ee2d24bf4d0f4c9f03e9fa8466564",
+    "dimensionsMm": [
+      39.639999449718744,
+      305.0000071525574,
+      246.50000035762787
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added PCB-connected I/O support geometry; nominal PCB and total accessory bounds reported separately."
+    ]
+  },
+  {
+    "id": "psu_focus1000",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_focus1000_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\psu_focus1000_web_r001.glb",
+    "sha256": "3575a313b22d2d111a43a146117c3b96b6bca27786f0b3d65d1af2b7ca493d0e",
+    "dimensionsMm": [
+      150.1699984073639,
+      88.33999931812286,
+      140.56500047445297
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added illustrative opaque inlet housing and internal PCB/heatsinks; not an electrical servicing model."
+    ]
+  },
+  {
+    "id": "psu_rm650e",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_rm650e_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\psu_rm650e_web_r001.glb",
+    "sha256": "e6ce02c50cc1666546cba87fd17900ae3a8b2856fbfcf3852c06cbf9410158be",
+    "dimensionsMm": [
+      150.83499997854233,
+      87.63282001018524,
+      140.56500047445297
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added illustrative opaque inlet housing and internal PCB/heatsinks; not an electrical servicing model."
+    ]
+  },
+  {
+    "id": "psu_rm850x",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_rm850x_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\psu_rm850x_web_r001.glb",
+    "sha256": "92906847e1ba495fbd4e078b8edf3ff2147f1b5ff6a6a130d488a1b96ffdc993",
+    "dimensionsMm": [
+      150.1450091600418,
+      87.63282001018524,
+      160.56503355503082
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added illustrative opaque inlet housing and internal PCB/heatsinks; not an electrical servicing model."
+    ]
+  },
+  {
+    "id": "ram_corsair_ddr5",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ram_corsair_ddr5_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\ram_corsair_ddr5_web_r001.glb",
+    "sha256": "999986aa1c8fedb3c53231eecffeeb793a98d2de1ff2174c1ae5bc0c0e84ea55",
+    "dimensionsMm": [
+      43.99999976158142,
+      135.00000536441803,
+      26.24500310048461
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added per-module capacity label tied to documented SKU."
+    ]
+  },
+  {
+    "id": "ram_kingston_ddr4",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ram_kingston_ddr4_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\ram_kingston_ddr4_web_r001.glb",
+    "sha256": "5764e1c7f9207b8a0284beb7b100895c960ca305ca6a38bf7a5338b544471bc6",
+    "dimensionsMm": [
+      34.1000035405159,
+      133.34999978542328,
+      24.510002229362726
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Added per-module capacity label tied to documented SKU."
+    ]
+  },
+  {
+    "id": "ssd_990pro",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ssd_990pro_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\ssd_990pro_web_r001.glb",
+    "sha256": "fc0482adf91f6d8ddc05ab483b4bf408bd9056633dbc0f7ee24db06a74e20151",
+    "dimensionsMm": [
+      2.3700006313447375,
+      21.99999988079071,
+      79.99999821186066
+    ],
+    "missingNodes": [],
+    "changes": []
+  },
+  {
+    "id": "ssd_sn770",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ssd_sn770_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\ssd_sn770_web_r001.glb",
+    "sha256": "df57342673f4c7971f7c4a5d6e031869f92e70dd9429bef65daa2b600e3eae2a",
+    "dimensionsMm": [
+      2.45000077484292,
+      21.99999988079071,
+      79.99999821186066
+    ],
+    "missingNodes": [],
+    "changes": []
+  },
+  {
+    "id": "cooler_le520_radiator",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_radiator_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cooler_le520_radiator_web_r001.glb",
+    "sha256": "5c5540226197f107c7b51115e4aa99544f21a0a6fc965606525df036740d0393",
+    "dimensionsMm": [
+      119.99999731779099,
+      53.64000052213669,
+      291.9999957084656
+    ],
+    "missingNodes": [],
+    "changes": []
+  },
+  {
+    "id": "case_lancool_216_aio",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_lancool_216_aio_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\case_lancool_216_aio_web_r001.glb",
+    "sha256": "12456dc98ac7844d33e4c87c5fd2b0aabf72ac3e7396b8989017ed88b8444db3",
+    "dimensionsMm": [
+      234.99999940395355,
+      491.6999936103821,
+      481.3999980688095
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Limited floor-filter slots to PSU region; preserved perforated shroud (not the floor).",
+      "Rear fan/pivot raised together 12 mm for I/O separation; visual fit estimate.",
+      "Added side-access cage support; no HDD product is currently selectable."
+    ]
+  },
+  {
+    "id": "mb_b550i_aorus",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_b550i_aorus_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\mb_b550i_aorus_web_r001.glb",
+    "sha256": "f6a1077966c17e260049563c175ee6e9927b11da1a4e408b9bc672aeb2c74c3a",
+    "dimensionsMm": [
+      46.300002781208605,
+      171.50000482797623,
+      184.00000035762787
+    ],
+    "missingNodes": [],
+    "changes": [
+      "New Blender-authored product model from manufacturer dimensions and layout imagery. Internal/connector details are visual estimates."
+    ]
+  },
+  {
+    "id": "psu_sf750",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_sf750_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\psu_sf750_web_r001.glb",
+    "sha256": "f2af2eb81f31b893eeecb37efc5d1fb20370f546c718b203a7deb5b63280fb59",
+    "dimensionsMm": [
+      125.11000037193298,
+      63.50000202655792,
+      105.99999874830246
+    ],
+    "missingNodes": [],
+    "changes": [
+      "New Blender-authored product model from manufacturer dimensions and layout imagery. Internal/connector details are visual estimates."
+    ]
+  },
+  {
+    "id": "plug_atx24",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_atx24_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\plug_atx24_web_r001.glb",
+    "sha256": "47fe6fd32d75c7b5871f5dc89ec34ab6b1afd934180b2d710acf52d69a2ae5bd",
+    "dimensionsMm": [
+      17.000000923871994,
+      12.500000186264515,
+      50.999999046325684
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Blender-authored training connector with pin-count/key distinction; PSU-end wiring is specific to selected PSU, not interchangeable."
+    ]
+  },
+  {
+    "id": "plug_eps8",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_eps8_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\plug_eps8_web_r001.glb",
+    "sha256": "ec5fb8903aae25d176b638db4483fe0ae0e954f94f29f255925a4ea4cd8129a9",
+    "dimensionsMm": [
+      17.000000923871994,
+      12.500000186264515,
+      20.999999716877937
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Blender-authored training connector with pin-count/key distinction; PSU-end wiring is specific to selected PSU, not interchangeable."
+    ]
+  },
+  {
+    "id": "plug_pcie8",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_pcie8_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\plug_pcie8_web_r001.glb",
+    "sha256": "ec5fb8903aae25d176b638db4483fe0ae0e954f94f29f255925a4ea4cd8129a9",
+    "dimensionsMm": [
+      17.000000923871994,
+      12.500000186264515,
+      20.999999716877937
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Blender-authored training connector with pin-count/key distinction; PSU-end wiring is specific to selected PSU, not interchangeable."
+    ]
+  },
+  {
+    "id": "plug_gpu16",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_gpu16_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\plug_gpu16_web_r001.glb",
+    "sha256": "08accf395d595fa46e739cf48267013e85b555b99cd02ef63e2ad690e460c5ad",
+    "dimensionsMm": [
+      17.000000923871994,
+      12.500000186264515,
+      32.00000151991844
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Blender-authored training connector with pin-count/key distinction; PSU-end wiring is specific to selected PSU, not interchangeable."
+    ]
+  },
+  {
+    "id": "plug_fan4",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_fan4_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\plug_fan4_web_r001.glb",
+    "sha256": "7a439bf45a5534df2478aa356946905709765eff034b10f2dec41a63255f6383",
+    "dimensionsMm": [
+      17.000000923871994,
+      12.500000186264515,
+      9.999999776482582
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Blender-authored training connector with pin-count/key distinction; PSU-end wiring is specific to selected PSU, not interchangeable."
+    ]
+  },
+  {
+    "id": "plug_front2",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_front2_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\plug_front2_web_r001.glb",
+    "sha256": "714ade0643b95d98826add61b277c40913436e8256f4bc0e8c4056a6455e5fdc",
+    "dimensionsMm": [
+      17.000000923871994,
+      12.500000186264515,
+      7.000000216066837
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Blender-authored training connector with pin-count/key distinction; PSU-end wiring is specific to selected PSU, not interchangeable."
+    ]
+  },
+  {
+    "id": "screw_m3",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\screw_m3_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\screw_m3_web_r001.glb",
+    "sha256": "9aaa5368f0365d4b804e536bd49416981fa45c1887e6ae71b64986a7743c7784",
+    "dimensionsMm": [
+      7.350000087171793,
+      6.000000052154064,
+      6.000000052154064
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Blender-authored training tool."
+    ]
+  },
+  {
+    "id": "paste_tool",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\paste_tool_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\paste_tool_web_r001.glb",
+    "sha256": "86ed447cc95a1f217aee8c8d57c2c1b0ead062cc4d48d082a7e945aab4b2f2cc",
+    "dimensionsMm": [
+      87.00000122189522,
+      16.00000075995922,
+      16.00000075995922
+    ],
+    "missingNodes": [],
+    "changes": [
+      "Blender-authored training tool."
+    ]
+  },
+  {
+    "id": "cpu_i5_14400",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i5_14400_web_r001.blend",
+    "glb": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\public\\assets\\models\\web\\cpu_i5_14400_web_r001.glb",
+    "sha256": "b232b66e6d261d68f6c71a688dca69bae34d221b97d6e2602d96ffc019dc450e",
+    "dimensionsMm": [
+      4.2800004594028,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "missingNodes": [],
+    "changes": [
+      "New web-only LGA1700 package variant with i5-14400 marking. Intel documents this boxed CPU with RM1. Underside contacts are illustrative."
+    ]
+  }
+]

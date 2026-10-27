@@ -1,0 +1,8 @@
+assets-src/
+test-artifacts/
+design-system/
+docs/
+browser-validation.json
+asset-import-report.json
+ASSET_AUDIT.md
+viewer-preview.png

@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-10-26T20:37:06.839Z",
+  "checks": [
+    {
+      "id": "mb_asus_b650a",
+      "dimensions": [
+        "48.65 \u00d7 321.44 \u00d7 270.46 mm"
+      ],
+      "revision": "r002",
+      "selectedGlbSha256": "4b475e5adbf19b63fb77d4216f2ed36dccd4b38a5534efa2bcfc6fddd17e35bc",
+      "pass": true
+    },
+    {
+      "id": "mb_msi_z790p",
+      "dimensions": [
+        "43.82 \u00d7 310.01 \u00d7 258.20 mm"
+      ],
+      "revision": "r002",
+      "selectedGlbSha256": "a114cff9e222d004c14a3afe3b5af2603968be18a99771aa1a70e88c175f2399",
+      "pass": true
+    },
+    {
+      "id": "mb_gigabyte_b550m",
+      "dimensions": [
+        "43.45 \u00d7 244.50 \u00d7 257.18 mm"
+      ],
+      "revision": "r002",
+      "selectedGlbSha256": "79ff48d743db4413bdfc36dfe261f71f36efef41e111c65112098ede47555413",
+      "pass": true
+    },
+    {
+      "id": "mb_b550i_aorus",
+      "dimensions": [
+        "49.45 \u00d7 170.00 \u00d7 178.85 mm"
+      ],
+      "revision": "r002",
+      "selectedGlbSha256": "9e0f5b7dcc92751f7da98874fd35b2049ab711235b8927bbec39cc106ddf6285",
+      "pass": true
+    }
+  ],
+  "errorLogs": [],
+  "summary": "Four r002 models rendered and measured in the live desktop browser; no console errors. Measurements match selected GLB extents."
+}

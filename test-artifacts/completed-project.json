@@ -1,0 +1,189 @@
+{
+  "format": "pc-labz",
+  "version": 1,
+  "cart": {
+    "case_lancool_216": 1,
+    "mb_msi_z790p": 1,
+    "cpu_i5_14600k": 1,
+    "cooler_le520": 1,
+    "ram_corsair_ddr5": 2,
+    "gpu_rtx4070s": 1,
+    "ssd_990pro": 1,
+    "psu_rm850x": 1
+  },
+  "session": {
+    "items": [
+      {
+        "id": "case_lancool_216:0",
+        "productId": "case_lancool_216",
+        "position": [
+          0.65,
+          0.045,
+          0.05
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": []
+      },
+      {
+        "id": "mb_msi_z790p:0",
+        "productId": "mb_msi_z790p",
+        "position": [
+          -0.82,
+          0.065,
+          -0.44
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "target": "motherboard"
+      },
+      {
+        "id": "cpu_i5_14600k:0",
+        "productId": "cpu_i5_14600k",
+        "position": [
+          -0.53,
+          0.065,
+          -0.44
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [],
+        "target": "cpu"
+      },
+      {
+        "id": "cooler_le520:0",
+        "productId": "cooler_le520",
+        "position": [
+          -0.24,
+          0.065,
+          -0.44
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "target": "cooler"
+      },
+      {
+        "id": "ram_corsair_ddr5:0",
+        "productId": "ram_corsair_ddr5",
+        "position": [
+          0.04999999999999993,
+          0.065,
+          -0.44
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [],
+        "target": "ram_A2"
+      },
+      {
+        "id": "ram_corsair_ddr5:1",
+        "productId": "ram_corsair_ddr5",
+        "position": [
+          -0.82,
+          0.065,
+          -0.010000000000000009
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [],
+        "target": "ram_B2"
+      },
+      {
+        "id": "gpu_rtx4070s:0",
+        "productId": "gpu_rtx4070s",
+        "position": [
+          -0.53,
+          0.065,
+          -0.010000000000000009
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3
+        ],
+        "target": "gpu"
+      },
+      {
+        "id": "ssd_990pro:0",
+        "productId": "ssd_990pro",
+        "position": [
+          -0.24,
+          0.065,
+          -0.010000000000000009
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3
+        ],
+        "target": "ssd0"
+      },
+      {
+        "id": "psu_rm850x:0",
+        "productId": "psu_rm850x",
+        "position": [
+          0.04999999999999993,
+          0.065,
+          -0.010000000000000009
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "target": "psu"
+      },
+      {
+        "id": "radiator:0",
+        "productId": "cooler_le520_radiator",
+        "position": [
+          -0.5,
+          0.065,
+          0.48
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "target": "radiator"
+      }
+    ],
+    "detail": "detailed",
+    "guidance": "guided",
+    "caseOpen": true,
+    "socketOpen": false,
+    "cpuLocked": true,
+    "latches": [],
+    "paste": 1,
+    "connections": [
+      "atx24",
+      "eps8",
+      "gpu0",
+      "cpu_fan",
+      "front_power",
+      "pump"
+    ],
+    "errors": []
+  },
+  "coolingAcknowledged": false,
+  "notes": {}
+}

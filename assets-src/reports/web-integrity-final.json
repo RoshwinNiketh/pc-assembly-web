@@ -1,0 +1,290 @@
+[
+  {
+    "id": "case_lancool_216",
+    "sha256": "a55f57982043ffc3ba4e4373feb9f08afb812e348fd54587fee276aae7673943",
+    "blendSha256": "d8411dfd57c187960ce4d1d590458b56b48b7cba1fda2d4bce95fa29b6c7fd33",
+    "bytes": 3379124,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "case_nr200p",
+    "sha256": "c2942170cdb08ca72dbc98591ff160e435e4b10df3ffa50631460452a656288f",
+    "blendSha256": "11a33f5f1698863072f5553b4150a27b48ac6e4f6e2da32d1f2876df9c9cdb08",
+    "bytes": 2013284,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cooler_ax120",
+    "sha256": "fbf57994018e7377cda564a32770c7744b7fafb659622110f97ff239ed738806",
+    "blendSha256": "99139f846dd6ceac534bf4e02db40e0804ae928cb26be7fc8d70c281fd9945be",
+    "bytes": 434256,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cooler_laminar",
+    "sha256": "efbe85bc99cadeda9204ac462cfc85e7e12da919ddea3d264ca2fb99c638ac4a",
+    "blendSha256": "7225094530852cfc1068f326693bd9d32e7ee13dd9603e4378fc55a13ee21db8",
+    "bytes": 252240,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cooler_le520",
+    "sha256": "fb77ee13f0b713bed998da12cee57e5c3991f883899fd319cc7da50e7088385a",
+    "blendSha256": "a65073cd7557856e4e184e8a483a27cc57938ed86375fadcaf2a8e3775b17728",
+    "bytes": 213084,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cooler_u12s_redux",
+    "sha256": "c4ef9cc844cbe1c679dec2e632a1a16e117471f3e2fb61738865bc4d02cf93a0",
+    "blendSha256": "1692aa4700b94bf3b5497d13968dd1c18ee3afc5ebacd36473b960a05f816cbc",
+    "bytes": 443184,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cpu_i5_14600k",
+    "sha256": "6c532f8666def9164e2667b5609a3a322dd66205a966a26276d181d753efcb50",
+    "blendSha256": "d25358cd8a506c8183473845893f66c9a95eb3ee81c994f7d6c39e4724ba63d3",
+    "bytes": 2467352,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cpu_i9_14900k",
+    "sha256": "5e44081ca2a27f777c2cefa17c766d04ad6ca31620e68c5bea6099278940416a",
+    "blendSha256": "a8c3db9243ba2d4dc5ae3589a14c4f29a38c407c9e5c0a3008725ba22063d936",
+    "bytes": 2477624,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cpu_r5_5600x",
+    "sha256": "edaa1e1fe29be5df196ca4bdca0cc642d3c80953867ecd91227b9302bb7f14aa",
+    "blendSha256": "2dbc0d7a63b0fbd4f80cd6ad9569e7f72b42f45b74c8bc3f74fce9b840befc16",
+    "bytes": 1741424,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cpu_r7_7800x3d",
+    "sha256": "e13caf04bbcbb656e10bc0abc8dc5fec0ba1d1b6ae7b7b72f48333467b79aff6",
+    "blendSha256": "a1a567f3b07fda02f7d1771a7f2f81706dcb1a6dbd5e09ffb705e004ab8d0be8",
+    "bytes": 2404972,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4070s",
+    "sha256": "d54fa1fc06d3de22f7c1f05adedad70c680bc380d330dd59b57a07015138392f",
+    "blendSha256": "9b2541afb22f82edc3b238486485b44d3379f6a448fd2f6c519bae766d5f2947",
+    "bytes": 2417524,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4090",
+    "sha256": "22b8abbdf764f42c0a73464ee08445c8be7db0c164f2d8e56644429e1acfd37e",
+    "blendSha256": "c9b57bb85cb2f21df916d1aba69d51e95d13f026be4a9fb072067a68050ebb5b",
+    "bytes": 2469604,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "gpu_rx7800xt",
+    "sha256": "66a6504c64bfd9d2a7edf3d8cc6b524636ba1f7f0885cf63600d9aa9b512b566",
+    "blendSha256": "3a8b5ad1d9f34881cd600ccddc44b06982ea954fd10f1f00c368bf7eaf1f6c5b",
+    "bytes": 2385284,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "mb_asus_b650a",
+    "sha256": "4b475e5adbf19b63fb77d4216f2ed36dccd4b38a5534efa2bcfc6fddd17e35bc",
+    "blendSha256": "fc619096bca65110670a820e940acc3787ec6af9a492b4cb1b7119fb1630fd70",
+    "bytes": 7889268,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "mb_gigabyte_b550m",
+    "sha256": "79ff48d743db4413bdfc36dfe261f71f36efef41e111c65112098ede47555413",
+    "blendSha256": "af37889fa5fa3e2952843e30c4e61da7e9d7154a8e200e6816c6700aacd54b99",
+    "bytes": 4754900,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "mb_msi_z790p",
+    "sha256": "a114cff9e222d004c14a3afe3b5af2603968be18a99771aa1a70e88c175f2399",
+    "blendSha256": "f7f50c9f9adb186e49e7f27e84ff0ef36b3159a9e6e90c5ff1c42988e80ec610",
+    "bytes": 6230448,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "psu_focus1000",
+    "sha256": "3575a313b22d2d111a43a146117c3b96b6bca27786f0b3d65d1af2b7ca493d0e",
+    "blendSha256": "0b55387db3c69f35c212a7ff9e27e100fc0c831b5ae40aa1f5cf3a049b8a1ba4",
+    "bytes": 5432160,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "psu_rm650e",
+    "sha256": "e6ce02c50cc1666546cba87fd17900ae3a8b2856fbfcf3852c06cbf9410158be",
+    "blendSha256": "c9ebcc7ae0e654d8bee1bac627317db63fb9abaa3dbc18d5e345b18fdb67d1a1",
+    "bytes": 4864336,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "psu_rm850x",
+    "sha256": "92906847e1ba495fbd4e078b8edf3ff2147f1b5ff6a6a130d488a1b96ffdc993",
+    "blendSha256": "b15e7f0b3c537dc80a73f95736ff85329f47148b6ef7280704f5fe1cd9c10be3",
+    "bytes": 5080084,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "ram_corsair_ddr5",
+    "sha256": "999986aa1c8fedb3c53231eecffeeb793a98d2de1ff2174c1ae5bc0c0e84ea55",
+    "blendSha256": "978571129cf5c17aeef137fed4ac99bf66a2337eb6c5969f05f2d1d5aceb13e2",
+    "bytes": 2862996,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "ram_kingston_ddr4",
+    "sha256": "5764e1c7f9207b8a0284beb7b100895c960ca305ca6a38bf7a5338b544471bc6",
+    "blendSha256": "75a65712a99c5a4edb2e8b4c4d5fc9d0695f7858eec0e69fc97f1c85671ed825",
+    "bytes": 2841368,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "ssd_990pro",
+    "sha256": "fc0482adf91f6d8ddc05ab483b4bf408bd9056633dbc0f7ee24db06a74e20151",
+    "blendSha256": "52a189d93e81d8338eb1502351c689fc392f0183163e764b1ffbbd6664e7f03c",
+    "bytes": 721264,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "ssd_sn770",
+    "sha256": "df57342673f4c7971f7c4a5d6e031869f92e70dd9429bef65daa2b600e3eae2a",
+    "blendSha256": "e312757b6f0d10dc1326c9b53a2cf03a214774863012e553f551b6918d054ed1",
+    "bytes": 619636,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cooler_le520_radiator",
+    "sha256": "5c5540226197f107c7b51115e4aa99544f21a0a6fc965606525df036740d0393",
+    "blendSha256": "d752912e00d8ce9e24d57293f794cccd6f47c90a7afba4636e4d2f4c09e224ea",
+    "bytes": 385736,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "case_lancool_216_aio",
+    "sha256": "12456dc98ac7844d33e4c87c5fd2b0aabf72ac3e7396b8989017ed88b8444db3",
+    "blendSha256": "58d3b48ad2bf24972075b2d417a0051a2d3a00ac66652dcc9273b3b13f6ccf54",
+    "bytes": 3311656,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "mb_b550i_aorus",
+    "sha256": "9e0f5b7dcc92751f7da98874fd35b2049ab711235b8927bbec39cc106ddf6285",
+    "blendSha256": "622228886d9c95c3667e88b928d5038576ff2cc0a8409d0dab7b845a2f07a0d3",
+    "bytes": 3766512,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "psu_sf750",
+    "sha256": "f2af2eb81f31b893eeecb37efc5d1fb20370f546c718b203a7deb5b63280fb59",
+    "blendSha256": "e7e16674463924ddabdab68e409c00993c1ad09809bc272a54576f0404ba15ee",
+    "bytes": 118524,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "plug_atx24",
+    "sha256": "47fe6fd32d75c7b5871f5dc89ec34ab6b1afd934180b2d710acf52d69a2ae5bd",
+    "blendSha256": "108cca2995503175274fcb63110cbcad9db27a25ffddac9aa71e31e81d0fec90",
+    "bytes": 31040,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "plug_eps8",
+    "sha256": "ec5fb8903aae25d176b638db4483fe0ae0e954f94f29f255925a4ea4cd8129a9",
+    "blendSha256": "554cee0b1fd6e549176885eae9b5824951fd4171b040cf26e43c47c0d70909c4",
+    "bytes": 17596,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "plug_pcie8",
+    "sha256": "ec5fb8903aae25d176b638db4483fe0ae0e954f94f29f255925a4ea4cd8129a9",
+    "blendSha256": "61f42e85e24cd4d66345d24d167a2a85b1e7c251656c1d53fb1b4817e3d797de",
+    "bytes": 17596,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "plug_gpu16",
+    "sha256": "08accf395d595fa46e739cf48267013e85b555b99cd02ef63e2ad690e460c5ad",
+    "blendSha256": "eb7c5f823dc913fe17ee54704ae5960e93c28e0629101e9779e4438893508b33",
+    "bytes": 24320,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "plug_fan4",
+    "sha256": "7a439bf45a5534df2478aa356946905709765eff034b10f2dec41a63255f6383",
+    "blendSha256": "34e770d0e0e38faf773ec8e26a0efdc077d0a68e007afd29868dad8bbd8fc6f0",
+    "bytes": 14232,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "plug_front2",
+    "sha256": "714ade0643b95d98826add61b277c40913436e8256f4bc0e8c4056a6455e5fdc",
+    "blendSha256": "d255a1b28c568a8588f216307261ede257c5a96fa154422c0b6f509b5aa60f58",
+    "bytes": 12548,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "screw_m3",
+    "sha256": "9aaa5368f0365d4b804e536bd49416981fa45c1887e6ae71b64986a7743c7784",
+    "blendSha256": "1be8065a41401d35cce4eb9058fd9098f7491a1c35632a4bcc8b25420f6886ad",
+    "bytes": 10088,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "paste_tool",
+    "sha256": "86ed447cc95a1f217aee8c8d57c2c1b0ead062cc4d48d082a7e945aab4b2f2cc",
+    "blendSha256": "143f170258b37cf0d18614f28cf1e2c2961ca0ee6cad96ca838ef8266fb7f5e9",
+    "bytes": 12704,
+    "missingAnchors": [],
+    "pass": true
+  },
+  {
+    "id": "cpu_i5_14400",
+    "sha256": "d551c826a609eb850ec9e4f4f9b360cbac17ef73f4ee6aef33984da0a39e3b37",
+    "blendSha256": "7a97498295f1ee5657851b42845c55216e13f9cb173a13834c37b49d34e0a00c",
+    "bytes": 2402160,
+    "missingAnchors": [],
+    "pass": true
+  }
+]
