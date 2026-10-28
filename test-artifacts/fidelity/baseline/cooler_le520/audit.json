@@ -1,0 +1,1335 @@
+{
+  "id": "cooler_le520",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_le520_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_web_r001.blend",
+  "dimensionsGltfMm": [
+    52.200000995405446,
+    86.99999749660492,
+    97.99999743700027
+  ],
+  "meshObjects": 55,
+  "vertices": 1656,
+  "objects": [
+    {
+      "name": "web_mount_bridge_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003499999875202775,
+        -0.032499998807907104,
+        -0.04349999874830246
+      ],
+      "max": [
+        0.006500000134110451,
+        0.032499998807907104,
+        -0.03450000286102295
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "web_captive_mount_spacer",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -2.622683181741081e-10,
+        -0.0030000002589076757,
+        -0.041999999433755875
+      ],
+      "max": [
+        0.0060000005178153515,
+        0.0030000002589076757,
+        -0.036000002175569534
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "web_mount_bridge_support.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003499999875202775,
+        -0.032499998807907104,
+        0.03450000286102295
+      ],
+      "max": [
+        0.006500000134110451,
+        0.032499998807907104,
+        0.04349999874830246
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "web_captive_mount_spacer.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -2.622683181741081e-10,
+        -0.0030000002589076757,
+        0.036000002175569534
+      ],
+      "max": [
+        0.0060000005178153515,
+        0.0030000002589076757,
+        0.041999999433755875
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "copper_microchannel_coldplate",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.027000000700354576,
+        -0.027000000700354576
+      ],
+      "max": [
+        0.003000000026077032,
+        0.027000000700354576,
+        0.027000000700354576
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "LE520_rounded_pump_housing",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.045499999076128006,
+        -0.03999999910593033
+      ],
+      "max": [
+        0.05000000074505806,
+        0.03449999913573265,
+        0.03999999910593033
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "LE520_ARGB_top",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04899999871850014,
+        -0.04149999842047691,
+        -0.035999998450279236
+      ],
+      "max": [
+        0.050999999046325684,
+        0.030500000342726707,
+        0.035999998450279236
+      ],
+      "materials": [
+        "rgb_lightbar"
+      ]
+    },
+    {
+      "name": "pump_top_inset",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        -0.03400000184774399,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.052000001072883606,
+        0.023000000044703484,
+        0.02850000001490116
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DeepCool_mark",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.052000001072883606,
+        -0.0215000007301569,
+        0.008500000461935997
+      ],
+      "max": [
+        0.05220000073313713,
+        -0.008500000461935997,
+        0.0215000007301569
+      ],
+      "materials": [
+        "rgb_lightbar"
+      ]
+    },
+    {
+      "name": "swivel_hose_fitting",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03400000184774399,
+        0.03350000083446503,
+        -0.019999999552965164
+      ],
+      "max": [
+        0.04600000008940697,
+        0.045499999076128006,
+        -0.00800000037997961
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "upward_swivel_outlet",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03999999910593033,
+        0.03350000083446503,
+        -0.019999999552965164
+      ],
+      "max": [
+        0.052000001072883606,
+        0.045499999076128006,
+        -0.00800000037997961
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "swivel_hose_fitting.001",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03400000184774399,
+        0.03350000083446503,
+        0.00800000037997961
+      ],
+      "max": [
+        0.04600000008940697,
+        0.045499999076128006,
+        0.019999999552965164
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "upward_swivel_outlet.001",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03999999910593033,
+        0.03350000083446503,
+        0.00800000037997961
+      ],
+      "max": [
+        0.052000001072883606,
+        0.045499999076128006,
+        0.019999999552965164
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_mounting_bar",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.0430000014603138,
+        -0.04349999874830246
+      ],
+      "max": [
+        0.006000000052154064,
+        0.0430000014603138,
+        -0.03449999913573265
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_spacer",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.035999998450279236,
+        -0.041999999433755875
+      ],
+      "max": [
+        0.006000000052154064,
+        0.041999999433755875,
+        -0.035999998450279236
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_fastener",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.03750000149011612,
+        -0.04050000011920929
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04050000011920929,
+        -0.03750000149011612
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_fastener_driver_recess",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.03884999826550484,
+        -0.03914999961853027
+      ],
+      "max": [
+        0.008840000256896019,
+        0.03914999961853027,
+        -0.03884999826550484
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "lga1700_spacer.001",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.041999999433755875,
+        -0.041999999433755875
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.035999998450279236,
+        -0.035999998450279236
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_fastener.001",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04050000011920929,
+        -0.04050000011920929
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.03750000149011612,
+        -0.03750000149011612
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_fastener_driver_recess.001",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.03914999961853027,
+        -0.03914999961853027
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.03884999826550484,
+        -0.03884999826550484
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "lga1700_mounting_bar.001",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.0430000014603138,
+        0.03449999913573265
+      ],
+      "max": [
+        0.006000000052154064,
+        0.0430000014603138,
+        0.04349999874830246
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_spacer.002",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.035999998450279236,
+        0.035999998450279236
+      ],
+      "max": [
+        0.006000000052154064,
+        0.041999999433755875,
+        0.041999999433755875
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_fastener.002",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.03750000149011612,
+        0.03750000149011612
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04050000011920929,
+        0.04050000011920929
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_fastener_driver_recess.002",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.03884999826550484,
+        0.03884999826550484
+      ],
+      "max": [
+        0.008840000256896019,
+        0.03914999961853027,
+        0.03914999961853027
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "lga1700_spacer.003",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.041999999433755875,
+        0.035999998450279236
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.035999998450279236,
+        0.041999999433755875
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_fastener.003",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04050000011920929,
+        0.03750000149011612
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.03750000149011612,
+        0.04050000011920929
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_fastener_driver_recess.003",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.03914999961853027,
+        0.03884999826550484
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.03884999826550484,
+        0.03914999961853027
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am4_mounting_bar",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04899999871850014,
+        -0.03150000050663948
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04899999871850014,
+        -0.02250000089406967
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_spacer",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.041999999433755875,
+        -0.029999999329447746
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04800000041723251,
+        -0.024000000208616257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am4_fastener",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.04349999874830246,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04650000110268593,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_fastener_driver_recess",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.044849999248981476,
+        -0.027149999514222145
+      ],
+      "max": [
+        0.008840000256896019,
+        0.04515000060200691,
+        -0.026850000023841858
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am4_spacer.001",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04800000041723251,
+        -0.029999999329447746
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.041999999433755875,
+        -0.024000000208616257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am4_fastener.001",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04650000110268593,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.04349999874830246,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_fastener_driver_recess.001",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.04515000060200691,
+        -0.027149999514222145
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.044849999248981476,
+        -0.026850000023841858
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am4_mounting_bar.001",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04899999871850014,
+        0.02250000089406967
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04899999871850014,
+        0.03150000050663948
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_spacer.002",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.041999999433755875,
+        0.024000000208616257
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04800000041723251,
+        0.029999999329447746
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am4_fastener.002",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.04349999874830246,
+        0.025499999523162842
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04650000110268593,
+        0.02850000001490116
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_fastener_driver_recess.002",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.044849999248981476,
+        0.026850000023841858
+      ],
+      "max": [
+        0.008840000256896019,
+        0.04515000060200691,
+        0.027149999514222145
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am4_spacer.003",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04800000041723251,
+        0.024000000208616257
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.041999999433755875,
+        0.029999999329447746
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am4_fastener.003",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04650000110268593,
+        0.025499999523162842
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.04349999874830246,
+        0.02850000001490116
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_fastener_driver_recess.003",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.04515000060200691,
+        0.026850000023841858
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.044849999248981476,
+        0.027149999514222145
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am5_mounting_bar",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04899999871850014,
+        -0.03150000050663948
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04899999871850014,
+        -0.02250000089406967
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_spacer",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.041999999433755875,
+        -0.029999999329447746
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04800000041723251,
+        -0.024000000208616257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am5_fastener",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.04349999874830246,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04650000110268593,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_fastener_driver_recess",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.044849999248981476,
+        -0.027149999514222145
+      ],
+      "max": [
+        0.008840000256896019,
+        0.04515000060200691,
+        -0.026850000023841858
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am5_spacer.001",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04800000041723251,
+        -0.029999999329447746
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.041999999433755875,
+        -0.024000000208616257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am5_fastener.001",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04650000110268593,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.04349999874830246,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_fastener_driver_recess.001",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.04515000060200691,
+        -0.027149999514222145
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.044849999248981476,
+        -0.026850000023841858
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am5_mounting_bar.001",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04899999871850014,
+        0.02250000089406967
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04899999871850014,
+        0.03150000050663948
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_spacer.002",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.041999999433755875,
+        0.024000000208616257
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04800000041723251,
+        0.029999999329447746
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am5_fastener.002",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.04349999874830246,
+        0.025499999523162842
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04650000110268593,
+        0.02850000001490116
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_fastener_driver_recess.002",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.044849999248981476,
+        0.026850000023841858
+      ],
+      "max": [
+        0.008840000256896019,
+        0.04515000060200691,
+        0.027149999514222145
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am5_spacer.003",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04800000041723251,
+        0.024000000208616257
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.041999999433755875,
+        0.029999999329447746
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am5_fastener.003",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04650000110268593,
+        0.025499999523162842
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.04349999874830246,
+        0.02850000001490116
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_fastener_driver_recess.003",
+      "parent": "cooler_le520",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.04515000060200691,
+        0.026850000023841858
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.044849999248981476,
+        0.027149999514222145
+      ],
+      "materials": [
+        "polymer"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

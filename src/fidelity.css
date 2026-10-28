@@ -1,0 +1,12 @@
+.revision-picker{display:flex;flex-wrap:wrap;gap:8px 24px;border:1px solid var(--line);border-radius:6px;margin:20px 0 0;padding:8px 16px 12px}
+.revision-picker legend{color:var(--muted);font-size:12px;padding:0 5px}
+.revision-picker label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.revision-picker label:has(:checked){color:var(--mint)}
+.revision-picker label:has(:disabled){color:var(--muted);cursor:default}
+.revision-picker span{font:12px monospace;color:var(--gold)}
+.revision-status{font-size:13px;color:var(--muted);margin:10px 0 0}
+.asset-inspector .library nav button[aria-pressed=true]{border-color:var(--mint);background:var(--elevated)}
+.view-presets{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:16px}
+.view-presets>span{font-size:12px;color:var(--muted);margin-right:6px}
+.view-presets button{min-width:44px;padding:8px 12px;font-size:12px}
+.view-presets button[aria-pressed=true]{color:var(--mint);border-color:var(--mint);background:var(--elevated)}

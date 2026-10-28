@@ -1,0 +1,760 @@
+{
+  "id": "cpu_r7_7800x3d",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_r7_7800x3d_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r7_7800x3d_web_r001.blend",
+  "dimensionsGltfMm": [
+    4.2800001792784315,
+    39.99999910593033,
+    39.99999910593033
+  ],
+  "meshObjects": 31,
+  "vertices": 22818,
+  "objects": [
+    {
+      "name": "cpu_substrate",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 196,
+      "faces": 176,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003499999875202775,
+        -0.019999999552965164,
+        -0.019999999552965164
+      ],
+      "max": [
+        0.001449999981559813,
+        0.019999999552965164,
+        0.019999999552965164
+      ],
+      "materials": [
+        "pcb_green",
+        "gold"
+      ]
+    },
+    {
+      "name": "AM5_lobed_IHS",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 280,
+      "faces": 262,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001449999981559813,
+        -0.017000000923871994,
+        -0.017000000923871994
+      ],
+      "max": [
+        0.00430000014603138,
+        0.017000000923871994,
+        0.017000000923871994
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "exposed_SMD",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        0.01549999974668026,
+        -0.0024999999441206455
+      ],
+      "max": [
+        0.002099999925121665,
+        0.016499999910593033,
+        -0.001500000013038516
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.001",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        0.01549999974668026,
+        -0.0005000000237487257
+      ],
+      "max": [
+        0.002099999925121665,
+        0.016499999910593033,
+        0.0005000000237487257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.002",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        0.01549999974668026,
+        0.001500000013038516
+      ],
+      "max": [
+        0.002099999925121665,
+        0.016499999910593033,
+        0.0024999999441206455
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.003",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.016499999910593033,
+        -0.0024999999441206455
+      ],
+      "max": [
+        0.002099999925121665,
+        -0.01549999974668026,
+        -0.001500000013038516
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.004",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.016499999910593033,
+        -0.0005000000237487257
+      ],
+      "max": [
+        0.002099999925121665,
+        -0.01549999974668026,
+        0.0005000000237487257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.005",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.016499999910593033,
+        0.001500000013038516
+      ],
+      "max": [
+        0.002099999925121665,
+        -0.01549999974668026,
+        0.0024999999441206455
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.006",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.0024999999441206455,
+        0.01549999974668026
+      ],
+      "max": [
+        0.002099999925121665,
+        -0.001500000013038516,
+        0.016499999910593033
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.007",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.0005000000237487257,
+        0.01549999974668026
+      ],
+      "max": [
+        0.002099999925121665,
+        0.0005000000237487257,
+        0.016499999910593033
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.008",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        0.001500000013038516,
+        0.01549999974668026
+      ],
+      "max": [
+        0.002099999925121665,
+        0.0024999999441206455,
+        0.016499999910593033
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.009",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.0024999999441206455,
+        -0.016499999910593033
+      ],
+      "max": [
+        0.002099999925121665,
+        -0.001500000013038516,
+        -0.01549999974668026
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.010",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.0005000000237487257,
+        -0.016499999910593033
+      ],
+      "max": [
+        0.002099999925121665,
+        0.0005000000237487257,
+        -0.01549999974668026
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "exposed_SMD.011",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        0.001500000013038516,
+        -0.016499999910593033
+      ],
+      "max": [
+        0.002099999925121665,
+        0.0024999999441206455,
+        -0.01549999974668026
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "AM5_contact_land_array_illustrative",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 19716,
+      "faces": 13144,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00023999999393709004,
+        -0.01704382710158825,
+        -0.017079999670386314
+      ],
+      "max": [
+        0.00031999999191612005,
+        0.01704382710158825,
+        0.017079999670386314
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "pin_one_triangle",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 6,
+      "faces": 5,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0014600000577047467,
+        -0.01899999938905239,
+        -0.01899999938905239
+      ],
+      "max": [
+        0.001509999972768128,
+        -0.01600000075995922,
+        -0.01600000075995922
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "cpu_brand",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 426,
+      "faces": 619,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999485611916,
+        -0.008416500873863697,
+        0.004100000020116568
+      ],
+      "max": [
+        0.004335000179708004,
+        0.008191500790417194,
+        0.006157999858260155
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "cpu_model",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 1218,
+      "faces": 1815,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999485611916,
+        -0.005101799964904785,
+        -0.0021798000670969486
+      ],
+      "max": [
+        0.004335000179708004,
+        0.0051083993166685104,
+        -0.0006397999241016805
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "identification",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 208,
+      "faces": 304,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999951273203,
+        -0.00146100006531924,
+        -0.007463500369340181
+      ],
+      "max": [
+        0.004334999714046717,
+        0.0013680000556632876,
+        -0.0064210002310574055
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.0031999999191612005,
+        -0.004399999976158142
+      ],
+      "max": [
+        0.00030499999411404133,
+        -0.0017999999690800905,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.001",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.000699999975040555,
+        -0.004399999976158142
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.000699999975040555,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.002",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        0.0017999999690800905,
+        -0.004399999976158142
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.0031999999191612005,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.003",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.0031999999191612005,
+        -0.0019000000320374966
+      ],
+      "max": [
+        0.00030499999411404133,
+        -0.0017999999690800905,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.004",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.000699999975040555,
+        -0.0019000000320374966
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.000699999975040555,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.005",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        0.0017999999690800905,
+        -0.0019000000320374966
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.0031999999191612005,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.006",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.0031999999191612005,
+        0.0006000000284984708
+      ],
+      "max": [
+        0.00030499999411404133,
+        -0.0017999999690800905,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.007",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.000699999975040555,
+        0.0006000000284984708
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.000699999975040555,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.008",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        0.0017999999690800905,
+        0.0006000000284984708
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.0031999999191612005,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.009",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.0031999999191612005,
+        0.003100000089034438
+      ],
+      "max": [
+        0.00030499999411404133,
+        -0.0017999999690800905,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.010",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.000699999975040555,
+        0.003100000089034438
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.000699999975040555,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.011",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        0.0017999999690800905,
+        0.003100000089034438
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.0031999999191612005,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

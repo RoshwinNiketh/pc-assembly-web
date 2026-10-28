@@ -1,0 +1,255 @@
+{
+  "id": "plug_pcie8",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_pcie8_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_pcie8_web_r001.blend",
+  "dimensionsGltfMm": [
+    17.000000923871994,
+    12.500000186264515,
+    20.999999716877937
+  ],
+  "meshObjects": 10,
+  "vertices": 128,
+  "objects": [
+    {
+      "name": "keyed_plug",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00800000037997961,
+        -0.010499999858438969,
+        -0.004999999888241291
+      ],
+      "max": [
+        0.00800000037997961,
+        0.010499999858438969,
+        0.004999999888241291
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    },
+    {
+      "name": "locking_tab",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0029999997932463884,
+        -0.0035000001080334187,
+        0.0044999998062849045
+      ],
+      "max": [
+        0.007000000216066837,
+        0.0035000001080334187,
+        0.007500000298023224
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    },
+    {
+      "name": "contact_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        0.0064999996684491634,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        0.008499999530613422,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_1",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        0.0064999996684491634,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        0.008499999530613422,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_2",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        0.0024999999441206455,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        0.004500000271946192,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_3",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        0.0024999999441206455,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        0.004500000271946192,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_4",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.001500000013038516,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        0.0005000000237487257,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_5",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.001500000013038516,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        0.0005000000237487257,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_6",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.005499999970197678,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.0034999996423721313,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_7",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.005499999970197678,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.0034999996423721313,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

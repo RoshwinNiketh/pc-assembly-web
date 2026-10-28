@@ -1,0 +1,6114 @@
+{
+  "id": "gpu_rx7800xt",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\gpu_rx7800xt_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rx7800xt_web_r001.blend",
+  "dimensionsGltfMm": [
+    137.5499963760376,
+    51.80000141263008,
+    274.5000049471855
+  ],
+  "meshObjects": 254,
+  "vertices": 18205,
+  "objects": [
+    {
+      "name": "web_GPU_power_socket",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10500000417232513,
+        0.06385999917984009,
+        -0.011500000953674316
+      ],
+      "max": [
+        0.11699999868869781,
+        0.09586000442504883,
+        0.0004999996162950993
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    },
+    {
+      "name": "web_power_contact",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.08795999735593796,
+        -0.007900000549852848
+      ],
+      "max": [
+        0.11800000071525574,
+        0.08975999802350998,
+        -0.006100000813603401
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.08795999735593796,
+        -0.004900000523775816
+      ],
+      "max": [
+        0.11800000071525574,
+        0.08975999802350998,
+        -0.003100000787526369
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.08495999872684479,
+        -0.007900000549852848
+      ],
+      "max": [
+        0.11800000071525574,
+        0.08675999939441681,
+        -0.006100000813603401
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.08495999872684479,
+        -0.004900000523775816
+      ],
+      "max": [
+        0.11800000071525574,
+        0.08675999939441681,
+        -0.003100000787526369
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.004",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.08196000009775162,
+        -0.007900000549852848
+      ],
+      "max": [
+        0.11800000071525574,
+        0.08376000076532364,
+        -0.006100000813603401
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.005",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.08196000009775162,
+        -0.004900000523775816
+      ],
+      "max": [
+        0.11800000071525574,
+        0.08376000076532364,
+        -0.003100000787526369
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.006",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.07896000146865845,
+        -0.007900000549852848
+      ],
+      "max": [
+        0.11800000071525574,
+        0.08076000213623047,
+        -0.006100000813603401
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.007",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.07896000146865845,
+        -0.004900000523775816
+      ],
+      "max": [
+        0.11800000071525574,
+        0.08076000213623047,
+        -0.003100000787526369
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.008",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.07596000283956528,
+        -0.007900000549852848
+      ],
+      "max": [
+        0.11800000071525574,
+        0.0777600035071373,
+        -0.006100000813603401
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.009",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.07596000283956528,
+        -0.004900000523775816
+      ],
+      "max": [
+        0.11800000071525574,
+        0.0777600035071373,
+        -0.003100000787526369
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.010",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.07295999675989151,
+        -0.007900000549852848
+      ],
+      "max": [
+        0.11800000071525574,
+        0.07475999742746353,
+        -0.006100000813603401
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.011",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.07295999675989151,
+        -0.004900000523775816
+      ],
+      "max": [
+        0.11800000071525574,
+        0.07475999742746353,
+        -0.003100000787526369
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.012",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.06995999813079834,
+        -0.007900000549852848
+      ],
+      "max": [
+        0.11800000071525574,
+        0.07175999879837036,
+        -0.006100000813603401
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.013",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.06995999813079834,
+        -0.004900000523775816
+      ],
+      "max": [
+        0.11800000071525574,
+        0.07175999879837036,
+        -0.003100000787526369
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.014",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.06695999950170517,
+        -0.007900000549852848
+      ],
+      "max": [
+        0.11800000071525574,
+        0.06876000016927719,
+        -0.006100000813603401
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "web_power_contact.015",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11699999868869781,
+        0.06695999950170517,
+        -0.004900000523775816
+      ],
+      "max": [
+        0.11800000071525574,
+        0.06876000016927719,
+        -0.003100000787526369
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "GPU_PCB",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007499999832361937,
+        -0.07500000298023224,
+        -0.0007999999797903001
+      ],
+      "max": [
+        0.10249999910593033,
+        0.11190000176429749,
+        0.0007999999797903001
+      ],
+      "materials": [
+        "pcb_black"
+      ]
+    },
+    {
+      "name": "PCIe_edge_PCB",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 112,
+      "faces": 106,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04450000077486038,
+        -0.0007999999797903001
+      ],
+      "max": [
+        0.009999999776482582,
+        0.04450000077486038,
+        0.0007999999797903001
+      ],
+      "materials": [
+        "pcb_black",
+        "polymer"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.04236000031232834,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.04163999855518341,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.001",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0413299985229969,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.04061000049114227,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.002",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.040300000458955765,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03957999870181084,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.003",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03926999866962433,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0385500006377697,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.004",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03824000060558319,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03751999884843826,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.005",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.037209998816251755,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.036490000784397125,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.006",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03618000075221062,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03545999899506569,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.007",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03514999896287918,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03443000093102455,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.008",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03412000089883804,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.033399999141693115,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.009",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03308999910950661,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03237000107765198,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.010",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.02896999940276146,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.02824999950826168,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.011",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.027939999476075172,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.027219999581575394,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.012",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.026909999549388885,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.026189999654889107,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.013",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0258799996227026,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.02515999972820282,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.014",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.02484999969601631,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.024129999801516533,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.015",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.023819999769330025,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.023099999874830246,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.016",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.022789999842643738,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.02206999994814396,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.017",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.02175999991595745,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.021040000021457672,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.018",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.020729999989271164,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.020010000094771385,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.019",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.019700000062584877,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0189800001680851,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.020",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.01867000013589859,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.01795000024139881,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.021",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.017640000209212303,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.016920000314712524,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.022",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.016610000282526016,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.015890000388026237,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.023",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.01558000035583973,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.01486000046133995,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.024",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.014550000429153442,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.013829999603331089,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.025",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.01351999957114458,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.012799999676644802,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.026",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.012489999644458294,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.011769999749958515,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.027",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.011459999717772007,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.010739999823272228,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.028",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.01042999979108572,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.009709999896585941,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.029",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.009399999864399433,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.008679999969899654,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.030",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.008369999937713146,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0076500000432133675,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.031",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.007340000011026859,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0066200001165270805,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.032",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.006310000084340572,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.005590000189840794,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.033",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.005280000157654285,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.004559999797493219,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.034",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0042500002309679985,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.003530000103637576,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.035",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.003220000071451068,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0024999999441206455,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.036",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0021899999119341373,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0014700000174343586,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.037",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0011599999852478504,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0004400000034365803,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.038",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.00013000000035390258,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.000590000010561198,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.039",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0008999999845400453,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.0016199999954551458,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.040",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.001930000027641654,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.0026499999221414328,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.041",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.002959999954327941,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.0036800000816583633,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.042",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0039900001138448715,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.00471000000834465,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.043",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0050200000405311584,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.005739999935030937,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.044",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.006049999967217445,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.006769999861717224,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.045",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.007079999893903732,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.007799999788403511,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.046",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.00810999982059002,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.008829999715089798,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.047",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.009139999747276306,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.009859999641776085,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.048",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.010169999673962593,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.010889999568462372,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.049",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.01119999960064888,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.011920000426471233,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.050",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.012230000458657742,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.01295000035315752,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.051",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.013260000385344028,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.013980000279843807,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.052",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.014290000312030315,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.015010000206530094,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.053",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.015320000238716602,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.016039999201893806,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.054",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.016349999234080315,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.017069999128580093,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.055",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0173799991607666,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.01810000091791153,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.056",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.01840999908745289,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.019130000844597816,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.057",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.019440000876784325,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.020160000771284103,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.058",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.02047000080347061,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.02119000069797039,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.059",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0215000007301569,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.022220000624656677,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.060",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.022530000656843185,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.023250000551342964,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.061",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.023560000583529472,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.02428000047802925,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.062",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.02459000051021576,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.025310000404715538,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.063",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.025620000436902046,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.026340000331401825,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.064",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.026650000363588333,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.027370000258088112,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.065",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.02768000029027462,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.0284000001847744,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.066",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.028710000216960907,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.029430000111460686,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.067",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.029740000143647194,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.030460000038146973,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.068",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03077000007033348,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03149000182747841,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.069",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03180000185966492,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.032519999891519547,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.070",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.032829999923706055,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03355000168085098,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.071",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03386000171303749,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03457999974489212,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.072",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03488999977707863,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.035610001534223557,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.073",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.035920001566410065,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.036639999598264694,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.074",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0369499996304512,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03767000138759613,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.075",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03798000141978264,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03869999945163727,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.076",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.039009999483823776,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.039730001240968704,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.077",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.04004000127315521,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.04075999930500984,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.078",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.04106999933719635,
+        -0.0008650000090710819
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.04179000109434128,
+        -0.0007949999999254942
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.079",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.04236000031232834,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.04163999855518341,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.080",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0413299985229969,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.04061000049114227,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.081",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.040300000458955765,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03957999870181084,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.082",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03926999866962433,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0385500006377697,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.083",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03824000060558319,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03751999884843826,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.084",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.037209998816251755,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.036490000784397125,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.085",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03618000075221062,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03545999899506569,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.086",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03514999896287918,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03443000093102455,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.087",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03412000089883804,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.033399999141693115,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.088",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.03308999910950661,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.03237000107765198,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.089",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.02896999940276146,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.02824999950826168,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.090",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.027939999476075172,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.027219999581575394,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.091",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.026909999549388885,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.026189999654889107,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.092",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0258799996227026,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.02515999972820282,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.093",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.02484999969601631,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.024129999801516533,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.094",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.023819999769330025,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.023099999874830246,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.095",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.022789999842643738,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.02206999994814396,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.096",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.02175999991595745,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.021040000021457672,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.097",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.020729999989271164,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.020010000094771385,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.098",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.019700000062584877,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0189800001680851,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.099",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.01867000013589859,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.01795000024139881,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.100",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.017640000209212303,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.016920000314712524,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.101",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.016610000282526016,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.015890000388026237,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.102",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.01558000035583973,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.01486000046133995,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.103",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.014550000429153442,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.013829999603331089,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.104",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.01351999957114458,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.012799999676644802,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.105",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.012489999644458294,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.011769999749958515,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.106",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.011459999717772007,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.010739999823272228,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.107",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.01042999979108572,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.009709999896585941,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.108",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.009399999864399433,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.008679999969899654,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.109",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.008369999937713146,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0076500000432133675,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.110",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.007340000011026859,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0066200001165270805,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.111",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.006310000084340572,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.005590000189840794,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.112",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.005280000157654285,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.004559999797493219,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.113",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0042500002309679985,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.003530000103637576,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.114",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.003220000071451068,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0024999999441206455,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.115",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0021899999119341373,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0014700000174343586,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.116",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.0011599999852478504,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        -0.0004400000034365803,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.117",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        -0.00013000000035390258,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.000590000010561198,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.118",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0008999999845400453,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.0016199999954551458,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.119",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.001930000027641654,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.0026499999221414328,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.120",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.002959999954327941,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.0036800000816583633,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.121",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0039900001138448715,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.00471000000834465,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.122",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0050200000405311584,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.005739999935030937,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.123",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.006049999967217445,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.006769999861717224,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.124",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.007079999893903732,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.007799999788403511,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.125",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.00810999982059002,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.008829999715089798,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.126",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.009139999747276306,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.009859999641776085,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.127",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.010169999673962593,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.010889999568462372,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.128",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.01119999960064888,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.011920000426471233,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.129",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.012230000458657742,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.01295000035315752,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.130",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.013260000385344028,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.013980000279843807,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.131",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.014290000312030315,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.015010000206530094,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.132",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.015320000238716602,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.016039999201893806,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.133",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.016349999234080315,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.017069999128580093,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.134",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0173799991607666,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.01810000091791153,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.135",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.01840999908745289,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.019130000844597816,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.136",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.019440000876784325,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.020160000771284103,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.137",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.02047000080347061,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.02119000069797039,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.138",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0215000007301569,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.022220000624656677,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.139",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.022530000656843185,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.023250000551342964,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.140",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.023560000583529472,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.02428000047802925,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.141",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.02459000051021576,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.025310000404715538,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.142",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.025620000436902046,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.026340000331401825,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.143",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.026650000363588333,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.027370000258088112,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.144",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.02768000029027462,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.0284000001847744,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.145",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.028710000216960907,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.029430000111460686,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.146",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.029740000143647194,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.030460000038146973,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.147",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03077000007033348,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03149000182747841,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.148",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03180000185966492,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.032519999891519547,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.149",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.032829999923706055,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03355000168085098,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.150",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03386000171303749,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03457999974489212,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.151",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03488999977707863,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.035610001534223557,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.152",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.035920001566410065,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.036639999598264694,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.153",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.0369499996304512,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03767000138759613,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.154",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.03798000141978264,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.03869999945163727,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.155",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.039009999483823776,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.039730001240968704,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.156",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.04004000127315521,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.04075999930500984,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "PCIe_gold_finger.157",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003000000142492354,
+        0.04106999933719635,
+        0.0007949999999254942
+      ],
+      "max": [
+        0.0066999997943639755,
+        0.04179000109434128,
+        0.0008650000090710819
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "AMD_angular_frame",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 224,
+      "faces": 224,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.012000000104308128,
+        -0.07199999690055847,
+        -0.030500000342726707
+      ],
+      "max": [
+        0.10999999940395355,
+        0.19200000166893005,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "gpu_front_-10_housing",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.008999999612569809,
+        -0.0560000017285347,
+        -0.03150000050663948
+      ],
+      "max": [
+        0.10100000351667404,
+        0.035999998450279236,
+        -0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "gpu_front_-10_motor_hub",
+      "parent": "gpu_front_-10_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04625999927520752,
+        -0.01874000020325184,
+        -0.030500000342726707
+      ],
+      "max": [
+        0.06374000012874603,
+        -0.0012600000482052565,
+        -0.020500000566244125
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "gpu_front_-10_swept_blades",
+      "parent": "gpu_front_-10_fan_blades_0",
+      "hidden": false,
+      "vertices": 108,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.011816076003015041,
+        -0.05291013792157173,
+        -0.02669999934732914
+      ],
+      "max": [
+        0.09638995677232742,
+        0.03214558586478233,
+        -0.024299999698996544
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "gpu_front_127_housing",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.008999999612569809,
+        0.08100000023841858,
+        -0.03150000050663948
+      ],
+      "max": [
+        0.10100000351667404,
+        0.17299999296665192,
+        -0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "gpu_front_127_motor_hub",
+      "parent": "gpu_front_127_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04625999927520752,
+        0.11826000362634659,
+        -0.030500000342726707
+      ],
+      "max": [
+        0.06374000012874603,
+        0.1357399970293045,
+        -0.020500000566244125
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "gpu_front_127_swept_blades",
+      "parent": "gpu_front_127_fan_blades_0",
+      "hidden": false,
+      "vertices": 108,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.011816076003015041,
+        0.08408986032009125,
+        -0.02669999934732914
+      ],
+      "max": [
+        0.09638995677232742,
+        0.1691455841064453,
+        -0.024299999698996544
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "AMD_dual_fan_shroud",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 628,
+      "faces": 536,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.012000000104308128,
+        -0.07000000029802322,
+        -0.029500000178813934
+      ],
+      "max": [
+        0.10999999940395355,
+        0.18700000643730164,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "AMD_backplate",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.012000000104308128,
+        -0.0689999982714653,
+        0.016499999910593033
+      ],
+      "max": [
+        0.10999999940395355,
+        0.1860000044107437,
+        0.01850000023841858
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "red_edge_accent",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10499999672174454,
+        -0.06400000303983688,
+        -0.031199999153614044
+      ],
+      "max": [
+        0.10700000077486038,
+        -0.026000000536441803,
+        -0.029999999329447746
+      ],
+      "materials": [
+        "red"
+      ]
+    },
+    {
+      "name": "red_edge_accent.001",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10499999672174454,
+        0.14300000667572021,
+        -0.031199999153614044
+      ],
+      "max": [
+        0.10700000077486038,
+        0.1809999942779541,
+        -0.029999999329447746
+      ],
+      "materials": [
+        "red"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.06722500175237656,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.06677500158548355,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.001",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.062143366783857346,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.06169336661696434,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.002",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.05706173554062843,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.05661173537373543,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.003",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.05198010057210922,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.05153010040521622,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.004",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.04689846932888031,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.046448469161987305,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.005",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.0418168380856514,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.04136683791875839,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.006",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.03673520311713219,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.03628520295023918,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.007",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.031653571873903275,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.03120357170701027,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.008",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.026571938768029213,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.026121938601136208,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.009",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.02149030566215515,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.021040305495262146,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.010",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.01640867255628109,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.015958674252033234,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.011",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.011327040381729603,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.010877041146159172,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.012",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.006245408207178116,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.0057954080402851105,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.013",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        -0.0011637755669653416,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.000713775516487658,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.014",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.003917857073247433,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.004367857240140438,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.015",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.008999490179121494,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.009449489414691925,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.016",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.014081122353672981,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.014531122520565987,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.017",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.019162755459547043,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.019612755626440048,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.018",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.024244388565421104,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.02469438686966896,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.019",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.029326019808650017,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.029776019975543022,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.020",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.03440765291452408,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.034857653081417084,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.021",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.03948928415775299,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.039939284324645996,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.022",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.0445709191262722,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.04502091929316521,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.023",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.049652550369501114,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.05010255053639412,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.024",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.054734185338020325,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.05518418550491333,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.025",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.05981581658124924,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.06026581674814224,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.026",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.06489744782447815,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.06534744799137115,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.027",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.06997907906770706,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.07042907923460007,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.028",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.07506071776151657,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.07551071792840958,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.029",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.08014234900474548,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.08059234917163849,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.030",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.0852239802479744,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.0856739804148674,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.031",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.09030561149120331,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.09075561165809631,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.032",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.09538724273443222,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.09583724290132523,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.033",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.10046887397766113,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.10091887414455414,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.034",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.10555051267147064,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.10600051283836365,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.035",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.11063214391469955,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.11108214408159256,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.036",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.11571377515792847,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.11616377532482147,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.037",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.12079540640115738,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.12124540656805038,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.038",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.1258770376443863,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.1263270378112793,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.039",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.1309586763381958,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.1314086765050888,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.040",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.13604030013084412,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.13649030029773712,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.041",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.14112193882465363,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.14157193899154663,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.042",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.14620357751846313,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.14665357768535614,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.043",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.15128520131111145,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.15173520147800446,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.044",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.15636684000492096,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.15681684017181396,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.045",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.16144846379756927,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.16189846396446228,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.046",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.16653010249137878,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.1669801026582718,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.047",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.1716117411851883,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.1720617413520813,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.048",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.1766933649778366,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.17714336514472961,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "GPU_heatsink_fin.049",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.025499999523162842,
+        0.18177500367164612,
+        -0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.18222500383853912,
+        0.007499999832361937
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "gpu_power_socket",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 112,
+      "faces": 112,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10249999910593033,
+        0.07321000099182129,
+        -0.009150000289082527
+      ],
+      "max": [
+        0.10949999839067459,
+        0.08651000261306763,
+        -0.001850000349804759
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "gpu_power_socket_contact_sleeves",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 128,
+      "faces": 80,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10249999910593033,
+        0.07470999658107758,
+        -0.007650000508874655
+      ],
+      "max": [
+        0.10599999874830246,
+        0.08500999957323074,
+        -0.003350000362843275
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gpu_power_aux",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 112,
+      "faces": 112,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10249999910593033,
+        0.09320999681949615,
+        -0.009150000289082527
+      ],
+      "max": [
+        0.10949999839067459,
+        0.10650999844074249,
+        -0.001850000349804759
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "gpu_power_aux_contact_sleeves",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 128,
+      "faces": 80,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10249999910593033,
+        0.09470999985933304,
+        -0.007650000508874655
+      ],
+      "max": [
+        0.10599999874830246,
+        0.1050100028514862,
+        -0.003350000362843275
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "GPU_edge_brand",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 552,
+      "faces": 823,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 1,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11008500307798386,
+        0.043232500553131104,
+        -0.007045000325888395
+      ],
+      "max": [
+        0.11011499911546707,
+        0.0630974993109703,
+        -0.0035450002178549767
+      ],
+      "materials": [
+        "red"
+      ]
+    },
+    {
+      "name": "gpu_bracket",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 2449,
+      "faces": 2187,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.013000000268220901,
+        -0.07660000026226044,
+        -0.030500000342726707
+      ],
+      "max": [
+        0.13300000131130219,
+        -0.07540000230073929,
+        0.019500000402331352
+      ],
+      "materials": [
+        "silver",
+        "polymer"
+      ]
+    },
+    {
+      "name": "display_output_tongue",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.030500000342726707,
+        -0.07599999755620956,
+        -0.022750001400709152
+      ],
+      "max": [
+        0.039500001817941666,
+        -0.07199999690055847,
+        -0.021250000223517418
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "display_output_tongue.001",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05050000175833702,
+        -0.07599999755620956,
+        -0.022750001400709152
+      ],
+      "max": [
+        0.05950000137090683,
+        -0.07199999690055847,
+        -0.021250000223517418
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "display_output_tongue.002",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.07050000131130219,
+        -0.07599999755620956,
+        -0.022750001400709152
+      ],
+      "max": [
+        0.0794999971985817,
+        -0.07199999690055847,
+        -0.021250000223517418
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "display_output_tongue.003",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09049999713897705,
+        -0.07599999755620956,
+        -0.022750001400709152
+      ],
+      "max": [
+        0.09950000047683716,
+        -0.07199999690055847,
+        -0.021250000223517418
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "gpu_bracket_mount_tab",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 152,
+      "faces": 136,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1295499950647354,
+        -0.08250000327825546,
+        0.0061599998734891415
+      ],
+      "max": [
+        0.1375499963760376,
+        -0.06949999928474426,
+        0.014159999787807465
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "shroud_fastener",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01860000006854534,
+        -0.06639999896287918,
+        0.019999999552965164
+      ],
+      "max": [
+        0.021400000900030136,
+        -0.06360000371932983,
+        0.0203000009059906
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "shroud_fastener.001",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10159999877214432,
+        -0.06639999896287918,
+        0.019999999552965164
+      ],
+      "max": [
+        0.10440000146627426,
+        -0.06360000371932983,
+        0.0203000009059906
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "shroud_fastener.002",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01860000006854534,
+        0.18060000240802765,
+        0.019999999552965164
+      ],
+      "max": [
+        0.021400000900030136,
+        0.1834000051021576,
+        0.0203000009059906
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "shroud_fastener.003",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10159999877214432,
+        0.18060000240802765,
+        0.019999999552965164
+      ],
+      "max": [
+        0.10440000146627426,
+        0.1834000051021576,
+        0.0203000009059906
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "reference_radeon_mark",
+      "parent": "gpu_rx7800xt",
+      "hidden": false,
+      "vertices": 552,
+      "faces": 823,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 1,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11018500477075577,
+        0.04857249930500984,
+        -0.007045000325888395
+      ],
+      "max": [
+        0.11021500080823898,
+        0.06843750178813934,
+        -0.0035450002178549767
+      ],
+      "materials": [
+        "red"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

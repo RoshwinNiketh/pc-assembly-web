@@ -1,0 +1,187 @@
+{
+  "format": "pc-labz",
+  "version": 2,
+  "cart": {
+    "case_nr200p": 1,
+    "mb_b550i_aorus": 1,
+    "cpu_r5_5600x": 1,
+    "cooler_ax120": 1,
+    "ram_kingston_ddr4": 2,
+    "gpu_rtx4070s": 1,
+    "ssd_sn770": 1,
+    "psu_sf750": 1
+  },
+  "session": {
+    "items": [
+      {
+        "id": "case_nr200p:0",
+        "productId": "case_nr200p",
+        "position": [
+          0.65,
+          0.045,
+          0.05
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": []
+      },
+      {
+        "id": "mb_b550i_aorus:0",
+        "productId": "mb_b550i_aorus",
+        "position": [
+          -0.82,
+          0.065,
+          -0.44
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "target": "motherboard"
+      },
+      {
+        "id": "cpu_r5_5600x:0",
+        "productId": "cpu_r5_5600x",
+        "position": [
+          -0.53,
+          0.065,
+          -0.44
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [],
+        "target": "cpu"
+      },
+      {
+        "id": "cooler_ax120:0",
+        "productId": "cooler_ax120",
+        "position": [
+          -0.24,
+          0.065,
+          -0.44
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3,
+          3
+        ],
+        "target": "cooler"
+      },
+      {
+        "id": "ram_kingston_ddr4:0",
+        "productId": "ram_kingston_ddr4",
+        "position": [
+          0.04999999999999993,
+          0.065,
+          -0.44
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [],
+        "target": "ram_A1"
+      },
+      {
+        "id": "ram_kingston_ddr4:1",
+        "productId": "ram_kingston_ddr4",
+        "position": [
+          -0.82,
+          0.065,
+          -0.010000000000000009
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [],
+        "target": "ram_B1"
+      },
+      {
+        "id": "gpu_rtx4070s:0",
+        "productId": "gpu_rtx4070s",
+        "position": [
+          -0.53,
+          0.065,
+          -0.010000000000000009
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3
+        ],
+        "target": "gpu"
+      },
+      {
+        "id": "ssd_sn770:0",
+        "productId": "ssd_sn770",
+        "position": [
+          -0.24,
+          0.065,
+          -0.010000000000000009
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3
+        ],
+        "target": "ssd0"
+      },
+      {
+        "id": "psu_sf750:0",
+        "productId": "psu_sf750",
+        "position": [
+          0.04999999999999993,
+          0.065,
+          -0.010000000000000009
+        ],
+        "turns": 0,
+        "installed": true,
+        "screws": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "target": "psu"
+      }
+    ],
+    "detail": "detailed",
+    "guidance": "guided",
+    "caseOpen": true,
+    "socketOpen": false,
+    "cpuLocked": true,
+    "latches": [],
+    "paste": 1,
+    "connections": [
+      "atx24",
+      "eps8",
+      "gpu0",
+      "cpu_fan",
+      "front_power"
+    ],
+    "errors": [
+      {
+        "id": 1,
+        "message": "Open the CPU retention mechanism before seating the processor.",
+        "at": "2026-10-28T09:26:59.035Z"
+      }
+    ],
+    "retention": "locked",
+    "mechanisms": {
+      "socket.lever": 0,
+      "socket.plate": 0,
+      "socket.release": 0,
+      "socket.cover": 0,
+      "case": 1,
+      "slotCovers": 1,
+      "latch.ram_B1": 0,
+      "latch.ram_A1": 0,
+      "m2.ssd0": 0,
+      "gpuLatch": 0
+    }
+  },
+  "coolingAcknowledged": false,
+  "notes": {}
+}

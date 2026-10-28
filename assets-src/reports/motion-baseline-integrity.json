@@ -1,0 +1,362 @@
+[
+  {
+    "id": "case_lancool_216",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "case_lancool_216",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "case_nr200p",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "case_nr200p",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cooler_ax120",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cooler_ax120",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cooler_laminar",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cooler_laminar",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cooler_le520",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cooler_le520",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cooler_u12s_redux",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cooler_u12s_redux",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cpu_i5_14600k",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cpu_i5_14600k",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cpu_i9_14900k",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cpu_i9_14900k",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cpu_r5_5600x",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cpu_r5_5600x",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cpu_r7_7800x3d",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cpu_r7_7800x3d",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4070s",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4070s",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4090",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "gpu_rtx4090",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "gpu_rx7800xt",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "gpu_rx7800xt",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "mb_asus_b650a",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "mb_asus_b650a",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "mb_gigabyte_b550m",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "mb_gigabyte_b550m",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "mb_msi_z790p",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "mb_msi_z790p",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "psu_focus1000",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "psu_focus1000",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "psu_rm650e",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "psu_rm650e",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "psu_rm850x",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "psu_rm850x",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "ram_corsair_ddr5",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "ram_corsair_ddr5",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "ram_kingston_ddr4",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "ram_kingston_ddr4",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "ssd_990pro",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "ssd_990pro",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "ssd_sn770",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "ssd_sn770",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cooler_le520_radiator",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cooler_le520_radiator",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "case_lancool_216_aio",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "case_lancool_216_aio",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "mb_b550i_aorus",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "mb_b550i_aorus",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "psu_sf750",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "psu_sf750",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "plug_atx24",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "plug_atx24",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "plug_eps8",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "plug_eps8",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "plug_pcie8",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "plug_pcie8",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "plug_gpu16",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "plug_gpu16",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "plug_fan4",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "plug_fan4",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "plug_front2",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "plug_front2",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "screw_m3",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "screw_m3",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "paste_tool",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "paste_tool",
+    "kind": "blend",
+    "pass": true
+  },
+  {
+    "id": "cpu_i5_14400",
+    "kind": "source",
+    "pass": true
+  },
+  {
+    "id": "cpu_i5_14400",
+    "kind": "blend",
+    "pass": true
+  }
+]

@@ -1,0 +1,7021 @@
+{
+  "id": "mb_b550i_aorus",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_b550i_aorus_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_b550i_aorus_web_r002.blend",
+  "dimensionsGltfMm": [
+    49.449998419731855,
+    170.00000178813934,
+    178.8548156619072
+  ],
+  "meshObjects": 283,
+  "vertices": 22319,
+  "objects": [
+    {
+      "name": "PCB_mb_b550i_aorus",
+      "parent": null,
+      "hidden": false,
+      "vertices": 145,
+      "faces": 82,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0007999999797903001,
+        -0.08500000089406967,
+        -0.08500000089406967
+      ],
+      "max": [
+        0.0007999999797903001,
+        0.08500000089406967,
+        0.08500000089406967
+      ],
+      "materials": [
+        "photo_calibrated_PCB_silkscreen",
+        "FR4_matte_laminate_and_underside",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "plated_mount_land_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008200000156648457,
+        -0.05556381493806839,
+        0.07560243457555771
+      ],
+      "max": [
+        0.000910000002477318,
+        -0.04876381531357765,
+        0.08240243047475815
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "plated_mount_land_1",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008200000156648457,
+        0.0761965736746788,
+        0.07560243457555771
+      ],
+      "max": [
+        0.000910000002477318,
+        0.08299657702445984,
+        0.08240243047475815
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "plated_mount_land_2",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008200000156648457,
+        -0.08008704334497452,
+        -0.08219561725854874
+      ],
+      "max": [
+        0.000910000002477318,
+        -0.07328703999519348,
+        -0.0753956213593483
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "plated_mount_land_3",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008200000156648457,
+        0.0761965736746788,
+        -0.08219561725854874
+      ],
+      "max": [
+        0.000910000002477318,
+        0.08299657702445984,
+        -0.0753956213593483
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "AORUS_VRM_IO_extended_heatsink",
+      "parent": null,
+      "hidden": false,
+      "vertices": 76,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02366572991013527,
+        -0.08832418918609619,
+        -0.07445255666971207
+      ],
+      "max": [
+        0.038986749947071075,
+        -0.05320293456315994,
+        0.07279256731271744
+      ],
+      "materials": [
+        "photo_calibrated_brushed_heatsink_faces",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "VRM_extrusion_core_below_IO_cover",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.06120293214917183,
+        -0.05236496403813362
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.05320293456315994,
+        0.05071046203374863
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "IO_cover_connected_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.06182518228888512,
+        0.06246301531791687
+      ],
+      "max": [
+        0.023000000044703484,
+        -0.058825183659791946,
+        0.06546301394701004
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "IO_cover_connected_support.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.06182518228888512,
+        -0.06711751967668533
+      ],
+      "max": [
+        0.023000000044703484,
+        -0.058825183659791946,
+        -0.06411752104759216
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "VRM_separate_cooling_fin",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.05532500147819519,
+        -0.06561751663684845
+      ],
+      "max": [
+        0.03200000151991844,
+        -0.05467500165104866,
+        0.06396301835775375
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "VRM_separate_cooling_fin.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.053325001150369644,
+        -0.06561751663684845
+      ],
+      "max": [
+        0.03200000151991844,
+        -0.052675001323223114,
+        0.06396301835775375
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "VRM_separate_cooling_fin.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.0513250008225441,
+        -0.06561751663684845
+      ],
+      "max": [
+        0.03200000151991844,
+        -0.05067500099539757,
+        0.06396301835775375
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "VRM_separate_cooling_fin.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04932500049471855,
+        -0.06561751663684845
+      ],
+      "max": [
+        0.03200000151991844,
+        -0.04867500066757202,
+        0.06396301835775375
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "m2_cover_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 84,
+      "faces": 80,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04094132035970688,
+        -0.07362530380487442
+      ],
+      "max": [
+        0.012000000104308128,
+        0.046968214213848114,
+        -0.03701946511864662
+      ],
+      "materials": [
+        "photo_calibrated_brushed_heatsink_faces",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "m2_cover_0_thermal_pad",
+      "parent": "m2_cover_0",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010999999940395355,
+        -0.02863398566842079,
+        -0.0653889924287796
+      ],
+      "max": [
+        0.0017999999690800905,
+        0.03466087952256203,
+        -0.04525578022003174
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "captive_Phillips_screw",
+      "parent": "m2_cover_0",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01600000075995922,
+        -0.037591319531202316,
+        -0.056972384452819824
+      ],
+      "max": [
+        0.016699999570846558,
+        -0.03429131954908371,
+        -0.05367238447070122
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "captive_Phillips_screw.001",
+      "parent": "m2_cover_0",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01600000075995922,
+        0.040318213403224945,
+        -0.056972384452819824
+      ],
+      "max": [
+        0.016699999570846558,
+        0.04361821338534355,
+        -0.05367238447070122
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "AORUS_M2_brushed_aluminium_raised_facet",
+      "parent": "m2_cover_0",
+      "hidden": false,
+      "vertices": 70,
+      "faces": 67,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.012000000104308128,
+        -0.04088517278432846,
+        -0.06509507447481155
+      ],
+      "max": [
+        0.01600000075995922,
+        0.04686441272497177,
+        -0.03701946511864662
+      ],
+      "materials": [
+        "photo_calibrated_brushed_heatsink_faces",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "AORUS_VRM_to_chipset_heatpipe",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 48,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002999999327585101,
+        -0.054983679205179214,
+        -0.040455881506204605
+      ],
+      "max": [
+        0.007000000216066837,
+        -0.033039793372154236,
+        0.06046881899237633
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "captive_Phillips_screw.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01600000075995922,
+        -0.040155258029699326,
+        -0.06871411204338074
+      ],
+      "max": [
+        0.016699999570846558,
+        -0.03715525567531586,
+        -0.06571411341428757
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "captive_Phillips_screw.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01600000075995922,
+        0.033206600695848465,
+        -0.06871411204338074
+      ],
+      "max": [
+        0.016699999570846558,
+        0.036206603050231934,
+        -0.06571411341428757
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "AM4_socket_PBT_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.022860635071992874,
+        0.0010340632870793343
+      ],
+      "max": [
+        0.002400000113993883,
+        0.027848411351442337,
+        0.04756690934300423
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "AM4_socket_PBT_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002400000113993883,
+        -0.025354523211717606,
+        0.0005170316435396671
+      ],
+      "max": [
+        0.004600000102072954,
+        0.025354523211717606,
+        0.047049880027770996
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "AM4_recessed_PGA_perforation_field",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003100000089034438,
+        -0.020749999210238457,
+        0.0030334549956023693
+      ],
+      "max": [
+        0.004350000061094761,
+        0.020749999210238457,
+        0.04453345388174057
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "AM4_cam_locking_lever",
+      "parent": "cpu_retention_lever_pivot",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 24,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004050000105053186,
+        -0.028360635042190552,
+        0.0010340632870793343
+      ],
+      "max": [
+        0.006046339403837919,
+        -0.02371063642203808,
+        0.04921324923634529
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "AM4_cooler_retention_bracket_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.03221271559596062,
+        0.059768855571746826
+      ],
+      "max": [
+        0.006200000178068876,
+        0.031173594295978546,
+        0.07341849058866501
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "AM4_cooler_hook_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006099999882280827,
+        -0.004769559949636459,
+        0.06263528019189835
+      ],
+      "max": [
+        0.009999999776482582,
+        0.0037304400466382504,
+        0.07055206596851349
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "captive_Phillips_screw.004",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006200000178068876,
+        -0.030512714758515358,
+        0.06379367411136627
+      ],
+      "max": [
+        0.006899999920278788,
+        -0.02491271309554577,
+        0.06939367204904556
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "captive_Phillips_screw.005",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006200000178068876,
+        0.023873593658208847,
+        0.06379367411136627
+      ],
+      "max": [
+        0.006899999920278788,
+        0.029473593458533287,
+        0.06939367204904556
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "AM4_cooler_retention_bracket_1",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.03221271559596062,
+        -0.024197081103920937
+      ],
+      "max": [
+        0.006200000178068876,
+        0.031173594295978546,
+        -0.010133819654583931
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "AM4_cooler_hook_1",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006099999882280827,
+        -0.004769559949636459,
+        -0.02124379575252533
+      ],
+      "max": [
+        0.009999999776482582,
+        0.0037304400466382504,
+        -0.013087105005979538
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "captive_Phillips_screw.006",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006200000178068876,
+        -0.030512714758515358,
+        -0.01996544934809208
+      ],
+      "max": [
+        0.006899999920278788,
+        -0.02491271309554577,
+        -0.014365450479090214
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "captive_Phillips_screw.007",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006200000178068876,
+        0.023873593658208847,
+        -0.01996544934809208
+      ],
+      "max": [
+        0.006899999920278788,
+        0.029473593458533287,
+        -0.014365450479090214
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "socket_underside_support_backplate",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.003000000026077032,
+        -0.03185452148318291,
+        -0.005982968490570784
+      ],
+      "max": [
+        -0.0010999999940395355,
+        0.03185452148318291,
+        0.0535498782992363
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "backplate_screw_boss",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0034000000450760126,
+        -0.027354523539543152,
+        0.04504987969994545
+      ],
+      "max": [
+        -0.0007999999797903001,
+        -0.02335452288389206,
+        0.049049876630306244
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "backplate_screw_boss.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0034000000450760126,
+        -0.027354523539543152,
+        -0.0014829683350399137
+      ],
+      "max": [
+        -0.0007999999797903001,
+        -0.02335452288389206,
+        0.0025170317385345697
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "backplate_screw_boss.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0034000000450760126,
+        0.02335452288389206,
+        0.04504987969994545
+      ],
+      "max": [
+        -0.0007999999797903001,
+        0.027354523539543152,
+        0.049049876630306244
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "backplate_screw_boss.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0034000000450760126,
+        0.02335452288389206,
+        -0.0014829683350399137
+      ],
+      "max": [
+        -0.0007999999797903001,
+        0.027354523539543152,
+        0.0025170317385345697
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "DDR_socket_A1_floor",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.051392052322626114,
+        -0.06328467279672623
+      ],
+      "max": [
+        0.002099999925121665,
+        0.057092051953077316,
+        0.07465936988592148
+      ],
+      "materials": [
+        "recesses_and_contact_shadows",
+        "recesses_and_contact_shadows"
+      ]
+    },
+    {
+      "name": "DDR_socket_A1_long_rail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.05144205316901207,
+        -0.06328467279672623
+      ],
+      "max": [
+        0.007400000002235174,
+        0.05264205485582352,
+        0.07465936988592148
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "DDR_socket_A1_long_rail.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.05584205314517021,
+        -0.06328467279672623
+      ],
+      "max": [
+        0.007400000002235174,
+        0.05704205483198166,
+        0.07465936988592148
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "DDR_A1_off_centre_key",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.05274205282330513,
+        0.005008941516280174
+      ],
+      "max": [
+        0.007600000128149986,
+        0.0557420551776886,
+        0.006158941425383091
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "dimm_A1_latch_upper_moulded_grip",
+      "parent": "dimm_A1_latch_upper",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.050742052495479584,
+        0.07215936481952667
+      ],
+      "max": [
+        0.010400000028312206,
+        0.057742055505514145,
+        0.07715936750173569
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "dimm_A1_latch_upper_hook",
+      "parent": "dimm_A1_latch_upper",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        0.05274205282330513,
+        0.07175936549901962
+      ],
+      "max": [
+        0.01080000028014183,
+        0.0557420551776886,
+        0.07375936955213547
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "dimm_A1_latch_lower_moulded_grip",
+      "parent": "dimm_A1_latch_lower",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.050742052495479584,
+        -0.06578467041254044
+      ],
+      "max": [
+        0.010400000028312206,
+        0.057742055505514145,
+        -0.06078467145562172
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "dimm_A1_latch_lower_hook",
+      "parent": "dimm_A1_latch_lower",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        0.05274205282330513,
+        -0.062384672462940216
+      ],
+      "max": [
+        0.01080000028014183,
+        0.0557420551776886,
+        -0.06038467213511467
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "DDR_socket_B1_floor",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.06074413284659386,
+        -0.06328467279672623
+      ],
+      "max": [
+        0.002099999925121665,
+        0.06644412875175476,
+        0.07465936988592148
+      ],
+      "materials": [
+        "recesses_and_contact_shadows",
+        "recesses_and_contact_shadows"
+      ]
+    },
+    {
+      "name": "DDR_socket_B1_long_rail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.06079413369297981,
+        -0.06328467279672623
+      ],
+      "max": [
+        0.007400000002235174,
+        0.06199413165450096,
+        0.07465936988592148
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "DDR_socket_B1_long_rail.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.06519412994384766,
+        -0.06328467279672623
+      ],
+      "max": [
+        0.007400000002235174,
+        0.0663941353559494,
+        0.07465936988592148
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "DDR_B1_off_centre_key",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.06209413334727287,
+        0.005008941516280174
+      ],
+      "max": [
+        0.007600000128149986,
+        0.06509413570165634,
+        0.006158941425383091
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "dimm_B1_latch_upper_moulded_grip",
+      "parent": "dimm_B1_latch_upper",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.06009413301944733,
+        0.07215936481952667
+      ],
+      "max": [
+        0.010400000028312206,
+        0.06709413230419159,
+        0.07715936750173569
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "dimm_B1_latch_upper_hook",
+      "parent": "dimm_B1_latch_upper",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        0.06209413334727287,
+        0.07175936549901962
+      ],
+      "max": [
+        0.01080000028014183,
+        0.06509413570165634,
+        0.07375936955213547
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "dimm_B1_latch_lower_moulded_grip",
+      "parent": "dimm_B1_latch_lower",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.06009413301944733,
+        -0.06578467041254044
+      ],
+      "max": [
+        0.010400000028312206,
+        0.06709413230419159,
+        -0.06078467145562172
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "dimm_B1_latch_lower_hook",
+      "parent": "dimm_B1_latch_lower",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        0.06209413334727287,
+        -0.062384672462940216
+      ],
+      "max": [
+        0.01080000028014183,
+        0.06509413570165634,
+        -0.06038467213511467
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "PCIe_0_open_cavity",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04156479239463806,
+        -0.08166836947202682
+      ],
+      "max": [
+        0.002199999988079071,
+        0.04717604070901871,
+        -0.07426837086677551
+      ],
+      "materials": [
+        "recesses_and_contact_shadows",
+        "recesses_and_contact_shadows"
+      ]
+    },
+    {
+      "name": "PCIe_0_housing_wall",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04156479239463806,
+        -0.07581836730241776
+      ],
+      "max": [
+        0.00930000003427267,
+        0.04717604070901871,
+        -0.0745183676481247
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "PCIe_0_stainless_armour",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04156479239463806,
+        -0.07449337095022202
+      ],
+      "max": [
+        0.009700000286102295,
+        0.04717604070901871,
+        -0.07404337078332901
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "PCIe_0_housing_wall.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04156479239463806,
+        -0.08141837269067764
+      ],
+      "max": [
+        0.00930000003427267,
+        0.04717604070901871,
+        -0.08011837303638458
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "PCIe_0_stainless_armour.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04156479239463806,
+        -0.08189336955547333
+      ],
+      "max": [
+        0.009700000286102295,
+        0.04717604070901871,
+        -0.08144336938858032
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "PCIe_0_key_bridge",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.029164792969822884,
+        -0.08046837151050568
+      ],
+      "max": [
+        0.009499999694526196,
+        -0.027964791283011436,
+        -0.07546836882829666
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "PCIe_0_end_wall",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04211479052901268,
+        -0.08096837252378464
+      ],
+      "max": [
+        0.009600000455975533,
+        -0.041014790534973145,
+        -0.0749683678150177
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "PCIe_0_end_wall.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.04662603884935379,
+        -0.08096837252378464
+      ],
+      "max": [
+        0.009600000455975533,
+        0.047726038843393326,
+        -0.0749683678150177
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "PCIe_0_release_paddle",
+      "parent": "pcie_0_retention_latch",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.04767603799700737,
+        -0.08296836912631989
+      ],
+      "max": [
+        0.009600000455975533,
+        0.05667603760957718,
+        -0.07296837121248245
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.07402310520410538,
+        0.01934197172522545
+      ],
+      "max": [
+        0.0020000000949949026,
+        0.0839231014251709,
+        0.07124196738004684
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.06629197299480438
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.0704919695854187
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.06629197299480438
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.0704919695854187
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.06209196895360947
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.06629197299480438
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.06209196895360947
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.06629197299480438
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.004",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.05789197236299515
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.06209196895360947
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.005",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.05789197236299515
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.06209196895360947
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.006",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.05369197204709053
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.05789197236299515
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.007",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.05369197204709053
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.05789197236299515
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.008",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.04949197173118591
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.05369197204709053
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.009",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.04949197173118591
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.05369197204709053
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.010",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.045291971415281296
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.04949197173118591
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.011",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.045291971415281296
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.04949197173118591
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.012",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.04109197109937668
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.045291971415281296
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.013",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.04109197109937668
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.045291971415281296
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.014",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.03689197078347206
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.04109197109937668
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.015",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.03689197078347206
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.04109197109937668
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.016",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.032691970467567444
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.03689197078347206
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.017",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.032691970467567444
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.03689197078347206
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.018",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.028491970151662827
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.032691970467567444
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.019",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.028491970151662827
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.032691970467567444
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.020",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.02429197169840336
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.028491970151662827
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.021",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.02429197169840336
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.028491970151662827
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.022",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07477310299873352,
+        0.02009197138249874
+      ],
+      "max": [
+        0.010999999940395355,
+        0.07897310703992844,
+        0.02429197169840336
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_keyed_cavity.023",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.07897310703992844,
+        0.02009197138249874
+      ],
+      "max": [
+        0.010999999940395355,
+        0.08317310363054276,
+        0.02429197169840336
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "ATX_24_pin_locking_tab",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006000000052154064,
+        0.07242310792207718,
+        0.04079196974635124
+      ],
+      "max": [
+        0.012000000104308128,
+        0.07402310520410538,
+        0.04979196935892105
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.08230403065681458,
+        0.07446605712175369
+      ],
+      "max": [
+        0.0020000000949949026,
+        -0.06400403380393982,
+        0.08436606079339981
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_keyed_cavity",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.08155403286218643,
+        0.07941605895757675
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.07735403627157211,
+        0.08361605554819107
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_keyed_cavity.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.08155403286218643,
+        0.07521605491638184
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.07735403627157211,
+        0.07941605895757675
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_keyed_cavity.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.07735403627157211,
+        0.07941605895757675
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.0731540322303772,
+        0.08361605554819107
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_keyed_cavity.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.07735403627157211,
+        0.07521605491638184
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.0731540322303772,
+        0.07941605895757675
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_keyed_cavity.004",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.0731540322303772,
+        0.07941605895757675
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.06895403563976288,
+        0.08361605554819107
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_keyed_cavity.005",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.0731540322303772,
+        0.07521605491638184
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.06895403563976288,
+        0.07941605895757675
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_keyed_cavity.006",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.06895403563976288,
+        0.07941605895757675
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.06475403159856796,
+        0.08361605554819107
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_keyed_cavity.007",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.06895403563976288,
+        0.07521605491638184
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.06475403159856796,
+        0.07941605895757675
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "EPS_8_pin_0_locking_tab",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006000000052154064,
+        -0.08390403538942337,
+        0.07743605971336365
+      ],
+      "max": [
+        0.012000000104308128,
+        -0.08230403065681458,
+        0.08139605820178986
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "header_0_moulded_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.0018391687190160155,
+        0.07909374684095383
+      ],
+      "max": [
+        0.002300000051036477,
+        0.009320830926299095,
+        0.08263374865055084
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "header_1_moulded_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.021021466702222824,
+        0.07909374684095383
+      ],
+      "max": [
+        0.002300000051036477,
+        0.03218146786093712,
+        0.08263374865055084
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "header_2_moulded_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.04922303184866905,
+        0.07723243534564972
+      ],
+      "max": [
+        0.002300000051036477,
+        -0.03806303068995476,
+        0.08077242970466614
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "header_3_moulded_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.07233092933893204,
+        0.007714258041232824
+      ],
+      "max": [
+        0.002300000051036477,
+        0.08603093028068542,
+        0.01379425823688507
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "header_4_moulded_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.07212310284376144,
+        -0.07170180231332779
+      ],
+      "max": [
+        0.002300000051036477,
+        0.08582310378551483,
+        -0.06562180072069168
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "header_5_moulded_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.056104280054569244,
+        -0.06756554543972015
+      ],
+      "max": [
+        0.002300000051036477,
+        -0.04240427911281586,
+        -0.061485547572374344
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_0_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.06990097463130951,
+        -0.012377128936350346
+      ],
+      "max": [
+        0.003000000026077032,
+        0.07890097796916962,
+        0.0016228710301220417
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_0_receptacle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.06990097463130951,
+        -0.012377128936350346
+      ],
+      "max": [
+        0.009999999776482582,
+        0.07890097796916962,
+        0.0016228710301220417
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_0_L_key",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.07090097665786743,
+        -0.009177128784358501
+      ],
+      "max": [
+        0.008500000461935997,
+        0.0739009752869606,
+        -0.007577129174023867
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_1_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.07717482000589371,
+        -0.012377128936350346
+      ],
+      "max": [
+        0.003000000026077032,
+        0.08617481589317322,
+        0.0016228710301220417
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_1_receptacle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.07717482000589371,
+        -0.012377128936350346
+      ],
+      "max": [
+        0.009999999776482582,
+        0.08617481589317322,
+        0.0016228710301220417
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_1_L_key",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.07817481458187103,
+        -0.009177128784358501
+      ],
+      "max": [
+        0.008500000461935997,
+        0.0811748132109642,
+        -0.007577129174023867
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_2_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.06990097463130951,
+        -0.028715329244732857
+      ],
+      "max": [
+        0.003000000026077032,
+        0.07890097796916962,
+        -0.014715328812599182
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_2_receptacle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.06990097463130951,
+        -0.028715329244732857
+      ],
+      "max": [
+        0.009999999776482582,
+        0.07890097796916962,
+        -0.014715328812599182
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_2_L_key",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.07090097665786743,
+        -0.025515329092741013
+      ],
+      "max": [
+        0.008500000461935997,
+        0.0739009752869606,
+        -0.023915328085422516
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_3_base",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.07717482000589371,
+        -0.028715329244732857
+      ],
+      "max": [
+        0.003000000026077032,
+        0.08617481589317322,
+        -0.014715328812599182
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_3_receptacle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.07717482000589371,
+        -0.028715329244732857
+      ],
+      "max": [
+        0.009999999776482582,
+        0.08617481589317322,
+        -0.014715328812599182
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "SATA6G_3_L_key",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.07817481458187103,
+        -0.025515329092741013
+      ],
+      "max": [
+        0.008500000461935997,
+        0.0811748132109642,
+        -0.023915328085422516
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "M2_0_Key_M_socket",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.042224328964948654,
+        -0.057739660143852234
+      ],
+      "max": [
+        0.004000000189989805,
+        0.04672432690858841,
+        -0.03573966026306152
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "M2_0_2280_standoff",
+      "parent": null,
+      "hidden": false,
+      "vertices": 80,
+      "faces": 80,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.03753789886832237,
+        -0.048739660531282425
+      ],
+      "max": [
+        0.004000000189989805,
+        -0.03353789821267128,
+        -0.04473965987563133
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "M2_additional_length_standoff",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.0025682151317596436,
+        -0.04863965883851051
+      ],
+      "max": [
+        0.0020000000949949026,
+        0.006368215195834637,
+        -0.044839657843112946
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "M2_additional_length_standoff.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.01743484102189541,
+        -0.04863965883851051
+      ],
+      "max": [
+        0.0020000000949949026,
+        -0.013634840957820415,
+        -0.044839657843112946
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "M2_1_Key_M_socket",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004000000189989805,
+        0.04139303043484688,
+        -0.001486617955379188
+      ],
+      "max": [
+        -0.0010000000474974513,
+        0.04589303210377693,
+        0.0205133818089962
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "M2_1_2280_standoff",
+      "parent": null,
+      "hidden": false,
+      "vertices": 80,
+      "faces": 80,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004000000189989805,
+        -0.038161370903253555,
+        0.007513382006436586
+      ],
+      "max": [
+        -0.0010000000474974513,
+        -0.03416137024760246,
+        0.011513382196426392
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "VRM_inductor_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.046968214213848114,
+        0.05035888031125069
+      ],
+      "max": [
+        0.005499999970197678,
+        -0.03948655351996422,
+        0.05842457339167595
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "VRM_inductor_1",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.046968214213848114,
+        0.040225062519311905
+      ],
+      "max": [
+        0.005499999970197678,
+        -0.03948655351996422,
+        0.04829075559973717
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "VRM_inductor_2",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.046968214213848114,
+        0.030091241002082825
+      ],
+      "max": [
+        0.005499999970197678,
+        -0.03948655351996422,
+        0.03815693408250809
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "VRM_inductor_3",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.046968214213848114,
+        0.019957421347498894
+      ],
+      "max": [
+        0.005499999970197678,
+        -0.03948655351996422,
+        0.028023114427924156
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "VRM_inductor_4",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.046968214213848114,
+        0.009823600761592388
+      ],
+      "max": [
+        0.005499999970197678,
+        -0.03948655351996422,
+        0.017889294773340225
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "VRM_inductor_5",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.046968214213848114,
+        -0.0003102189803030342
+      ],
+      "max": [
+        0.005499999970197678,
+        -0.03948655351996422,
+        0.007755474653095007
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "VRM_inductor_6",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.046968214213848114,
+        -0.010444038547575474
+      ],
+      "max": [
+        0.005499999970197678,
+        -0.03948655351996422,
+        -0.0023783454671502113
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "audio_electrolytic_gold_can",
+      "parent": null,
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.0696210265159607,
+        -0.07653383165597916
+      ],
+      "max": [
+        0.009999999776482582,
+        -0.06421760469675064,
+        -0.07113040238618851
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "audio_electrolytic_gold_can.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.061931539326906204,
+        -0.07653383165597916
+      ],
+      "max": [
+        0.009999999776482582,
+        -0.05652811750769615,
+        -0.07113040238618851
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "audio_electrolytic_gold_can.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        -0.06754278391599655,
+        -0.06950017809867859
+      ],
+      "max": [
+        0.009999999776482582,
+        -0.06297066062688828,
+        -0.06492804735898972
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "controller_IC_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008999999845400453,
+        -0.030134474858641624,
+        -0.035881996154785156
+      ],
+      "max": [
+        0.0020000000949949026,
+        -0.01932762749493122,
+        -0.031125303357839584
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "controller_IC_1",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008999999845400453,
+        0.017041563987731934,
+        -0.03422749415040016
+      ],
+      "max": [
+        0.0020000000949949026,
+        0.022029340267181396,
+        -0.029057176783680916
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "controller_IC_2",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008999999845400453,
+        0.033355746418237686,
+        0.07383211702108383
+      ],
+      "max": [
+        0.0020000000949949026,
+        0.044370416551828384,
+        0.08334549516439438
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "controller_IC_3",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008999999845400453,
+        0.03533007204532623,
+        -0.03453771397471428
+      ],
+      "max": [
+        0.0020000000949949026,
+        0.04239608719944954,
+        -0.029574209824204445
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "controller_IC_4",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008999999845400453,
+        -0.010495110414922237,
+        -0.035881996154785156
+      ],
+      "max": [
+        0.0020000000949949026,
+        -0.005299510899931192,
+        -0.031125303357839584
+      ],
+      "materials": [
+        "photo_calibrated_component_markings",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "integrated_IO_shield_with_real_apertures",
+      "parent": null,
+      "hidden": false,
+      "vertices": 3504,
+      "faces": 2628,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08950000256299973,
+        -0.07374999672174454
+      ],
+      "max": [
+        0.045249998569488525,
+        -0.08905000239610672,
+        0.08500000089406967
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_0_DP_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.017092833295464516,
+        -0.07450000196695328,
+        0.0378274992108345
+      ],
+      "max": [
+        0.022882333025336266,
+        -0.07349999994039536,
+        0.05454374849796295
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_0_DP_keyed_stamped_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 20,
+      "faces": 15,
+      "boundaryEdges": 10,
+      "nonManifoldEdges": 10,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01754283346235752,
+        -0.08969999849796295,
+        0.038327500224113464
+      ],
+      "max": [
+        0.02243233285844326,
+        -0.07400000095367432,
+        0.05404375120997429
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_0_DP_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        0.0378274992108345
+      ],
+      "max": [
+        0.01754283346235752,
+        -0.07100000232458115,
+        0.05454374849796295
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_0_DP_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02243233285844326,
+        -0.08969999849796295,
+        0.037851251661777496
+      ],
+      "max": [
+        0.022876832634210587,
+        -0.08969999849796295,
+        0.05451999977231026
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_0_DP_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.017098333686590195,
+        -0.08969999849796295,
+        0.037851251661777496
+      ],
+      "max": [
+        0.01754283346235752,
+        -0.08969999849796295,
+        0.05451999977231026
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_0_DP_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01754283346235752,
+        -0.08969999849796295,
+        0.05404375120997429
+      ],
+      "max": [
+        0.02243233285844326,
+        -0.08969999849796295,
+        0.05451999977231026
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_0_DP_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01754283346235752,
+        -0.08969999849796295,
+        0.037851251661777496
+      ],
+      "max": [
+        0.02243233285844326,
+        -0.08969999849796295,
+        0.038327500224113464
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_0_DP_insulating_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01933758333325386,
+        -0.08649999648332596,
+        0.03966338187456131
+      ],
+      "max": [
+        0.02063758298754692,
+        -0.07750000059604645,
+        0.052707869559526443
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_1_HDMI_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006572999991476536,
+        -0.07450000196695328,
+        0.03862125054001808
+      ],
+      "max": [
+        0.01191799994558096,
+        -0.07349999994039536,
+        0.05422624945640564
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_1_HDMI_keyed_stamped_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 18,
+      "boundaryEdges": 12,
+      "nonManifoldEdges": 12,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        0.03912125155329704
+      ],
+      "max": [
+        0.011467999778687954,
+        -0.07400000095367432,
+        0.05372624844312668
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_1_HDMI_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        0.03862125054001808
+      ],
+      "max": [
+        0.007023000158369541,
+        -0.07100000232458115,
+        0.05422624945640564
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_1_HDMI_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.011467999778687954,
+        -0.08969999849796295,
+        0.038644999265670776
+      ],
+      "max": [
+        0.01191249955445528,
+        -0.08969999849796295,
+        0.054202500730752945
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_1_HDMI_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0065784999169409275,
+        -0.08969999849796295,
+        0.038644999265670776
+      ],
+      "max": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        0.054202500730752945
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_1_HDMI_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        0.05372624844312668
+      ],
+      "max": [
+        0.011467999778687954,
+        -0.08969999849796295,
+        0.054202500730752945
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_1_HDMI_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        0.038644999265670776
+      ],
+      "max": [
+        0.011467999778687954,
+        -0.08969999849796295,
+        0.03912125155329704
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_1_HDMI_insulating_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.008595500141382217,
+        -0.08649999648332596,
+        0.04036267474293709
+      ],
+      "max": [
+        0.009895499795675278,
+        -0.07750000059604645,
+        0.05248482525348663
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.026871833950281143,
+        -0.07450000196695328,
+        0.018459999933838844
+      ],
+      "max": [
+        0.03221683204174042,
+        -0.07349999994039536,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_horizontal_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.026821833103895187,
+        -0.08950000256299973,
+        0.018459999933838844
+      ],
+      "max": [
+        0.02732183411717415,
+        -0.07400000095367432,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_horizontal_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03176683187484741,
+        -0.08950000256299973,
+        0.018459999933838844
+      ],
+      "max": [
+        0.03226683288812637,
+        -0.07400000095367432,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_vertical_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02732183411717415,
+        -0.08950000256299973,
+        0.031183749437332153
+      ],
+      "max": [
+        0.03176683187484741,
+        -0.07400000095367432,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_vertical_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02732183411717415,
+        -0.08950000256299973,
+        0.018459999933838844
+      ],
+      "max": [
+        0.03176683187484741,
+        -0.07400000095367432,
+        0.018959999084472656
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        0.018459999933838844
+      ],
+      "max": [
+        0.02732183411717415,
+        -0.07100000232458115,
+        0.031683750450611115
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03176683187484741,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.03221133351325989,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.026877332478761673,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.02732183411717415,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02732183411717415,
+        -0.08969999849796295,
+        0.031183749437332153
+      ],
+      "max": [
+        0.03176683187484741,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02732183411717415,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.03176683187484741,
+        -0.08969999849796295,
+        0.018959999084472656
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_2_USB_BLUE_USB_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.028744233772158623,
+        -0.08900000154972076,
+        0.020182374864816666
+      ],
+      "max": [
+        0.029410982504487038,
+        -0.07999999821186066,
+        0.029961375519633293
+      ],
+      "materials": [
+        "USB_3_blue_insert",
+        "USB_3_blue_insert"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019019000232219696,
+        -0.07450000196695328,
+        0.018459999933838844
+      ],
+      "max": [
+        0.02436400018632412,
+        -0.07349999994039536,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_horizontal_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.01896899938583374,
+        -0.08950000256299973,
+        0.018459999933838844
+      ],
+      "max": [
+        0.0194690003991127,
+        -0.07400000095367432,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_horizontal_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.023914000019431114,
+        -0.08950000256299973,
+        0.018459999933838844
+      ],
+      "max": [
+        0.024413999170064926,
+        -0.07400000095367432,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_vertical_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0194690003991127,
+        -0.08950000256299973,
+        0.031183749437332153
+      ],
+      "max": [
+        0.023914000019431114,
+        -0.07400000095367432,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_vertical_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0194690003991127,
+        -0.08950000256299973,
+        0.018459999933838844
+      ],
+      "max": [
+        0.023914000019431114,
+        -0.07400000095367432,
+        0.018959999084472656
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        0.018459999933838844
+      ],
+      "max": [
+        0.0194690003991127,
+        -0.07100000232458115,
+        0.031683750450611115
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.023914000019431114,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.02435849979519844,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019024500623345375,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.0194690003991127,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0194690003991127,
+        -0.08969999849796295,
+        0.031183749437332153
+      ],
+      "max": [
+        0.023914000019431114,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0194690003991127,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.023914000019431114,
+        -0.08969999849796295,
+        0.018959999084472656
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_3_USB_BLUE_USB_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.020891400054097176,
+        -0.08900000154972076,
+        0.020182374864816666
+      ],
+      "max": [
+        0.02155815064907074,
+        -0.07999999821186066,
+        0.029961375519633293
+      ],
+      "materials": [
+        "USB_3_blue_insert",
+        "USB_3_blue_insert"
+      ]
+    },
+    {
+      "name": "rear_IO_4_HDMI_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006572999991476536,
+        -0.07450000196695328,
+        0.018459999933838844
+      ],
+      "max": [
+        0.01206616684794426,
+        -0.07349999994039536,
+        0.031683750450611115
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_4_HDMI_keyed_stamped_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 18,
+      "boundaryEdges": 12,
+      "nonManifoldEdges": 12,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        0.018959999084472656
+      ],
+      "max": [
+        0.011616166681051254,
+        -0.07400000095367432,
+        0.031183749437332153
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_4_HDMI_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        0.018459999933838844
+      ],
+      "max": [
+        0.007023000158369541,
+        -0.07100000232458115,
+        0.031683750450611115
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_4_HDMI_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.011616166681051254,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.01206066645681858,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_4_HDMI_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0065784999169409275,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_4_HDMI_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        0.031183749437332153
+      ],
+      "max": [
+        0.011616166681051254,
+        -0.08969999849796295,
+        0.03166000172495842
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_4_HDMI_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        0.018483750522136688
+      ],
+      "max": [
+        0.011616166681051254,
+        -0.08969999849796295,
+        0.018959999084472656
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_4_HDMI_insulating_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00866958312690258,
+        -0.08649999648332596,
+        0.01999901793897152
+      ],
+      "max": [
+        0.009969583712518215,
+        -0.07750000059604645,
+        0.03014473058283329
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.014129499904811382,
+        -0.07450000196695328,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.01947450079023838,
+        -0.07349999994039536,
+        0.008506249636411667
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_horizontal_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.014079499989748001,
+        -0.08950000256299973,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.014579500071704388,
+        -0.07400000095367432,
+        0.008506249636411667
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_horizontal_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019024500623345375,
+        -0.08950000256299973,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.019524499773979187,
+        -0.07400000095367432,
+        0.008506249636411667
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_vertical_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.014579500071704388,
+        -0.08950000256299973,
+        0.00800624955445528
+      ],
+      "max": [
+        0.019024500623345375,
+        -0.07400000095367432,
+        0.008506249636411667
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_vertical_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.014579500071704388,
+        -0.08950000256299973,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.019024500623345375,
+        -0.07400000095367432,
+        -0.003582499921321869
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.014579500071704388,
+        -0.07100000232458115,
+        0.008506249636411667
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019024500623345375,
+        -0.08969999849796295,
+        -0.004058749880641699
+      ],
+      "max": [
+        0.0194690003991127,
+        -0.08969999849796295,
+        0.008482499979436398
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.014135000295937061,
+        -0.08969999849796295,
+        -0.004058749880641699
+      ],
+      "max": [
+        0.014579500071704388,
+        -0.08969999849796295,
+        0.008482499979436398
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.014579500071704388,
+        -0.08969999849796295,
+        0.00800624955445528
+      ],
+      "max": [
+        0.019024500623345375,
+        -0.08969999849796295,
+        0.008482499979436398
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.014579500071704388,
+        -0.08969999849796295,
+        -0.004058749880641699
+      ],
+      "max": [
+        0.019024500623345375,
+        -0.08969999849796295,
+        -0.003582499921321869
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_5_USB_BLUE_USB_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.016001900658011436,
+        -0.08900000154972076,
+        -0.002423624973744154
+      ],
+      "max": [
+        0.01666864939033985,
+        -0.07999999821186066,
+        0.006847375072538853
+      ],
+      "materials": [
+        "USB_3_blue_insert",
+        "USB_3_blue_insert"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006721166893839836,
+        -0.07450000196695328,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.01221433375030756,
+        -0.07349999994039536,
+        0.008506249636411667
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_horizontal_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006671166513115168,
+        -0.08950000256299973,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.007171166595071554,
+        -0.07400000095367432,
+        0.008506249636411667
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_horizontal_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.011764333583414555,
+        -0.08950000256299973,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.012264333665370941,
+        -0.07400000095367432,
+        0.008506249636411667
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_vertical_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007171166595071554,
+        -0.08950000256299973,
+        0.00800624955445528
+      ],
+      "max": [
+        0.011764333583414555,
+        -0.07400000095367432,
+        0.008506249636411667
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_vertical_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007171166595071554,
+        -0.08950000256299973,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.011764333583414555,
+        -0.07400000095367432,
+        -0.003582499921321869
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        -0.0040825000032782555
+      ],
+      "max": [
+        0.007171166595071554,
+        -0.07100000232458115,
+        0.008506249636411667
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.011764333583414555,
+        -0.08969999849796295,
+        -0.004058749880641699
+      ],
+      "max": [
+        0.012208833359181881,
+        -0.08969999849796295,
+        0.008482499979436398
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006726666819304228,
+        -0.08969999849796295,
+        -0.004058749880641699
+      ],
+      "max": [
+        0.007171166595071554,
+        -0.08969999849796295,
+        0.008482499979436398
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007171166595071554,
+        -0.08969999849796295,
+        0.00800624955445528
+      ],
+      "max": [
+        0.011764333583414555,
+        -0.08969999849796295,
+        0.008482499979436398
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007171166595071554,
+        -0.08969999849796295,
+        -0.004058749880641699
+      ],
+      "max": [
+        0.011764333583414555,
+        -0.08969999849796295,
+        -0.003582499921321869
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_6_USB_BLUE_USB_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00864098034799099,
+        -0.08900000154972076,
+        -0.002423624973744154
+      ],
+      "max": [
+        0.009329955093562603,
+        -0.07999999821186066,
+        0.006847375072538853
+      ],
+      "materials": [
+        "USB_3_blue_insert",
+        "USB_3_blue_insert"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.015314833261072636,
+        -0.07450000196695328,
+        -0.03821374848484993
+      ],
+      "max": [
+        0.02110433392226696,
+        -0.07349999994039536,
+        -0.0261012502014637
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_horizontal_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.015264833346009254,
+        -0.08950000256299973,
+        -0.03821374848484993
+      ],
+      "max": [
+        0.015764832496643066,
+        -0.07400000095367432,
+        -0.0261012502014637
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_horizontal_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.020654333755373955,
+        -0.08950000256299973,
+        -0.03821374848484993
+      ],
+      "max": [
+        0.021154332906007767,
+        -0.07400000095367432,
+        -0.0261012502014637
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_vertical_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.015764832496643066,
+        -0.08950000256299973,
+        -0.02660124935209751
+      ],
+      "max": [
+        0.020654333755373955,
+        -0.07400000095367432,
+        -0.0261012502014637
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_vertical_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.015764832496643066,
+        -0.08950000256299973,
+        -0.03821374848484993
+      ],
+      "max": [
+        0.020654333755373955,
+        -0.07400000095367432,
+        -0.03771375119686127
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        -0.03821374848484993
+      ],
+      "max": [
+        0.015764832496643066,
+        -0.07100000232458115,
+        -0.0261012502014637
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.020654333755373955,
+        -0.08969999849796295,
+        -0.038189999759197235
+      ],
+      "max": [
+        0.02109883353114128,
+        -0.08969999849796295,
+        -0.026125000789761543
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.015320333652198315,
+        -0.08969999849796295,
+        -0.038189999759197235
+      ],
+      "max": [
+        0.015764832496643066,
+        -0.08969999849796295,
+        -0.026125000789761543
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.015764832496643066,
+        -0.08969999849796295,
+        -0.02660124935209751
+      ],
+      "max": [
+        0.020654333755373955,
+        -0.08969999849796295,
+        -0.026125000789761543
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.015764832496643066,
+        -0.08969999849796295,
+        -0.038189999759197235
+      ],
+      "max": [
+        0.020654333755373955,
+        -0.08969999849796295,
+        -0.03771375119686127
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_7_USB_RED_USB_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.017329473048448563,
+        -0.08900000154972076,
+        -0.03660250082612038
+      ],
+      "max": [
+        0.018062898889183998,
+        -0.07999999821186066,
+        -0.027712499722838402
+      ],
+      "materials": [
+        "USB_10G_red_insert",
+        "USB_10G_red_insert"
+      ]
+    },
+    {
+      "name": "rear_IO_8_USB_C_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007017499767243862,
+        -0.07450000196695328,
+        -0.036467500030994415
+      ],
+      "max": [
+        0.011029000394046307,
+        -0.07349999994039536,
+        -0.027371250092983246
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_8_USB_C_keyed_stamped_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 72,
+      "faces": 54,
+      "boundaryEdges": 36,
+      "nonManifoldEdges": 36,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0074674999341368675,
+        -0.08969999849796295,
+        -0.035967499017715454
+      ],
+      "max": [
+        0.010579000227153301,
+        -0.07400000095367432,
+        -0.027871249243617058
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_8_USB_C_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        -0.036467500030994415
+      ],
+      "max": [
+        0.0074674999341368675,
+        -0.07100000232458115,
+        -0.027371250092983246
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_8_USB_C_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.010579000227153301,
+        -0.08969999849796295,
+        -0.03644375130534172
+      ],
+      "max": [
+        0.011023500002920628,
+        -0.08969999849796295,
+        -0.02739500068128109
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_8_USB_C_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007023000158369541,
+        -0.08969999849796295,
+        -0.03644375130534172
+      ],
+      "max": [
+        0.0074674999341368675,
+        -0.08969999849796295,
+        -0.02739500068128109
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_8_USB_C_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0074674999341368675,
+        -0.08969999849796295,
+        -0.027871249243617058
+      ],
+      "max": [
+        0.010579000227153301,
+        -0.08969999849796295,
+        -0.02739500068128109
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_8_USB_C_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0074674999341368675,
+        -0.08969999849796295,
+        -0.03644375130534172
+      ],
+      "max": [
+        0.010579000227153301,
+        -0.08969999849796295,
+        -0.035967499017715454
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_8_USB_C_USB_tongue",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.008463179692626,
+        -0.08900000154972076,
+        -0.03515787422657013
+      ],
+      "max": [
+        0.00892990455031395,
+        -0.07999999821186066,
+        -0.028680875897407532
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_back",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.023167666047811508,
+        -0.07450000196695328,
+        -0.03773749992251396
+      ],
+      "max": [
+        0.033846665173769,
+        -0.07349999994039536,
+        -0.025466250255703926
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_horizontal_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0231176670640707,
+        -0.08950000256299973,
+        -0.03773749992251396
+      ],
+      "max": [
+        0.023617666214704514,
+        -0.07400000095367432,
+        -0.025466250255703926
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_horizontal_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03339666500687599,
+        -0.08950000256299973,
+        -0.03773749992251396
+      ],
+      "max": [
+        0.03389666602015495,
+        -0.07400000095367432,
+        -0.025466250255703926
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_vertical_shell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.023617666214704514,
+        -0.08950000256299973,
+        -0.025966249406337738
+      ],
+      "max": [
+        0.03339666500687599,
+        -0.07400000095367432,
+        -0.025466250255703926
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_vertical_shell.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.023617666214704514,
+        -0.08950000256299973,
+        -0.03773749992251396
+      ],
+      "max": [
+        0.03339666500687599,
+        -0.07400000095367432,
+        -0.037237498909235
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_PCB_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.08100000023841858,
+        -0.03773749992251396
+      ],
+      "max": [
+        0.023617666214704514,
+        -0.07100000232458115,
+        -0.025466250255703926
+      ],
+      "materials": [
+        "black_PBT_moulded_plastic",
+        "black_PBT_moulded_plastic"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_front_rim",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03339666500687599,
+        -0.08969999849796295,
+        -0.03771375119686127
+      ],
+      "max": [
+        0.03384116664528847,
+        -0.08969999849796295,
+        -0.02549000084400177
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_front_rim.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.023173166438937187,
+        -0.08969999849796295,
+        -0.03771375119686127
+      ],
+      "max": [
+        0.023617666214704514,
+        -0.08969999849796295,
+        -0.02549000084400177
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_front_rim.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.023617666214704514,
+        -0.08969999849796295,
+        -0.025966249406337738
+      ],
+      "max": [
+        0.03339666500687599,
+        -0.08969999849796295,
+        -0.02549000084400177
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_9_LAN_front_rim.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4,
+      "faces": 1,
+      "boundaryEdges": 4,
+      "nonManifoldEdges": 4,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.023617666214704514,
+        -0.08969999849796295,
+        -0.03771375119686127
+      ],
+      "max": [
+        0.03339666500687599,
+        -0.08969999849796295,
+        -0.037237498909235
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_10_WIFI_hollow_barrel",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 72,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02921133302152157,
+        -0.08990000188350677,
+        -0.05150875076651573
+      ],
+      "max": [
+        0.03521133214235306,
+        -0.07500000298023224,
+        -0.04550874978303909
+      ],
+      "materials": [
+        "plated_contact_and_brass",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_10_WIFI_shield_round_aperture_surround",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02921133302152157,
+        -0.08955000340938568,
+        -0.05150875076651573
+      ],
+      "max": [
+        0.03521133214235306,
+        -0.08955000340938568,
+        -0.04550874978303909
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_10_WIFI_PCB_solder_leg",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.04485874995589256
+      ],
+      "max": [
+        0.031211333349347115,
+        -0.07500000298023224,
+        -0.04415874928236008
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_10_WIFI_PCB_solder_leg.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.05285875126719475
+      ],
+      "max": [
+        0.031211333349347115,
+        -0.07500000298023224,
+        -0.05215875059366226
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_10_WIFI_SMA_thread",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.029111333191394806,
+        -0.09072999656200409,
+        -0.051608748733997345
+      ],
+      "max": [
+        0.03531133383512497,
+        -0.09049999713897705,
+        -0.04540875181555748
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_IO_10_WIFI_SMA_thread.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.029111333191394806,
+        -0.09138000011444092,
+        -0.051608748733997345
+      ],
+      "max": [
+        0.03531133383512497,
+        -0.09115000069141388,
+        -0.04540875181555748
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_IO_10_WIFI_SMA_thread.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.029111333191394806,
+        -0.09203000366687775,
+        -0.051608748733997345
+      ],
+      "max": [
+        0.03531133383512497,
+        -0.09179999679327011,
+        -0.04540875181555748
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_IO_10_WIFI_SMA_thread.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.029111333191394806,
+        -0.09267999976873398,
+        -0.051608748733997345
+      ],
+      "max": [
+        0.03531133383512497,
+        -0.09245000034570694,
+        -0.04540875181555748
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_IO_11_WIFI_hollow_barrel",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 72,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019284166395664215,
+        -0.08990000188350677,
+        -0.05150875076651573
+      ],
+      "max": [
+        0.025284167379140854,
+        -0.07500000298023224,
+        -0.04550874978303909
+      ],
+      "materials": [
+        "plated_contact_and_brass",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_11_WIFI_shield_round_aperture_surround",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019284166395664215,
+        -0.08955000340938568,
+        -0.05150875076651573
+      ],
+      "max": [
+        0.025284167379140854,
+        -0.08955000340938568,
+        -0.04550874978303909
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_11_WIFI_PCB_solder_leg",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.04485874995589256
+      ],
+      "max": [
+        0.02128416672348976,
+        -0.07500000298023224,
+        -0.04415874928236008
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_11_WIFI_PCB_solder_leg.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.05285875126719475
+      ],
+      "max": [
+        0.02128416672348976,
+        -0.07500000298023224,
+        -0.05215875059366226
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_11_WIFI_SMA_thread",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019184166565537453,
+        -0.09072999656200409,
+        -0.051608748733997345
+      ],
+      "max": [
+        0.025384167209267616,
+        -0.09049999713897705,
+        -0.04540875181555748
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_IO_11_WIFI_SMA_thread.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019184166565537453,
+        -0.09138000011444092,
+        -0.051608748733997345
+      ],
+      "max": [
+        0.025384167209267616,
+        -0.09115000069141388,
+        -0.04540875181555748
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_IO_11_WIFI_SMA_thread.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019184166565537453,
+        -0.09203000366687775,
+        -0.051608748733997345
+      ],
+      "max": [
+        0.025384167209267616,
+        -0.09179999679327011,
+        -0.04540875181555748
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_IO_11_WIFI_SMA_thread.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019184166565537453,
+        -0.09267999976873398,
+        -0.051608748733997345
+      ],
+      "max": [
+        0.025384167209267616,
+        -0.09245000034570694,
+        -0.04540875181555748
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_IO_12_AUDIO_hollow_barrel",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 72,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.030600333586335182,
+        -0.08990000188350677,
+        -0.0656137466430664
+      ],
+      "max": [
+        0.03560033440589905,
+        -0.07500000298023224,
+        -0.06061375141143799
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_12_AUDIO_shield_round_aperture_surround",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.030581500381231308,
+        -0.08955000340938568,
+        -0.06581249833106995
+      ],
+      "max": [
+        0.03561916574835777,
+        -0.08955000340938568,
+        -0.06041499972343445
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_12_AUDIO_PCB_solder_leg",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.05996375158429146
+      ],
+      "max": [
+        0.032100334763526917,
+        -0.07500000298023224,
+        -0.05926375091075897
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_12_AUDIO_PCB_solder_leg.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.06696374714374542
+      ],
+      "max": [
+        0.032100334763526917,
+        -0.07500000298023224,
+        -0.06626375019550323
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_13_AUDIO_hollow_barrel",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 72,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02037683315575123,
+        -0.08990000188350677,
+        -0.0656137466430664
+      ],
+      "max": [
+        0.025376833975315094,
+        -0.07500000298023224,
+        -0.06061375141143799
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_13_AUDIO_shield_round_aperture_surround",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.020357999950647354,
+        -0.08955000340938568,
+        -0.06581249833106995
+      ],
+      "max": [
+        0.025395667180418968,
+        -0.08955000340938568,
+        -0.06041499972343445
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_13_AUDIO_PCB_solder_leg",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.05996375158429146
+      ],
+      "max": [
+        0.021876832470297813,
+        -0.07500000298023224,
+        -0.05926375091075897
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_13_AUDIO_PCB_solder_leg.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.06696374714374542
+      ],
+      "max": [
+        0.021876832470297813,
+        -0.07500000298023224,
+        -0.06626375019550323
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_14_AUDIO_hollow_barrel",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 72,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009708832949399948,
+        -0.08990000188350677,
+        -0.0656137466430664
+      ],
+      "max": [
+        0.014708833768963814,
+        -0.07500000298023224,
+        -0.06061375141143799
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_14_AUDIO_shield_round_aperture_surround",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 24,
+      "boundaryEdges": 48,
+      "nonManifoldEdges": 48,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009689999744296074,
+        -0.08955000340938568,
+        -0.06581249833106995
+      ],
+      "max": [
+        0.014727666974067688,
+        -0.08955000340938568,
+        -0.06041499972343445
+      ],
+      "materials": [
+        "manufacturer_rear_IO_markings"
+      ]
+    },
+    {
+      "name": "rear_IO_14_AUDIO_PCB_solder_leg",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.05996375158429146
+      ],
+      "max": [
+        0.011208833195269108,
+        -0.07500000298023224,
+        -0.05926375091075897
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "rear_IO_14_AUDIO_PCB_solder_leg.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        -0.07699999958276749,
+        -0.06696374714374542
+      ],
+      "max": [
+        0.011208833195269108,
+        -0.07500000298023224,
+        -0.06626375019550323
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "AORUS_aluminium_thermal_baseplate_estimated",
+      "parent": null,
+      "hidden": false,
+      "vertices": 84,
+      "faces": 80,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00419999985024333,
+        -0.07900000363588333,
+        -0.07100000232458115
+      ],
+      "max": [
+        -0.0024999999441206455,
+        0.04399999976158142,
+        0.07400000095367432
+      ],
+      "materials": [
+        "dark_graphite_heatsink_sides",
+        "dark_graphite_heatsink_sides"
+      ]
+    },
+    {
+      "name": "underside_ground_land",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0009200000204145908,
+        -0.05566381290555,
+        0.0755024328827858
+      ],
+      "max": [
+        -0.0008099999977275729,
+        -0.04866381362080574,
+        0.08250243216753006
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "underside_ground_land.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0009200000204145908,
+        0.07609657943248749,
+        0.0755024328827858
+      ],
+      "max": [
+        -0.0008099999977275729,
+        0.08309657871723175,
+        0.08250243216753006
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "underside_ground_land.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0009200000204145908,
+        -0.08018704503774643,
+        -0.08229561895132065
+      ],
+      "max": [
+        -0.0008099999977275729,
+        -0.07318703830242157,
+        -0.07529561966657639
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "underside_ground_land.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0009200000204145908,
+        0.07609657943248749,
+        -0.08229561895132065
+      ],
+      "max": [
+        -0.0008099999977275729,
+        0.08309657871723175,
+        -0.07529561966657639
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel",
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "FR4_edge_copper_layers",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 24,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0003499999875202775,
+        -0.08376000076532364,
+        -0.08376000076532364
+      ],
+      "max": [
+        -0.0002300000051036477,
+        0.08376000076532364,
+        0.08376000076532364
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "screw_cross_recesses",
+      "parent": null,
+      "hidden": false,
+      "vertices": 128,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006899999920278788,
+        -0.03955525532364845,
+        -0.06811410933732986
+      ],
+      "max": [
+        0.016720000654459,
+        0.04295821487903595,
+        0.06827367097139359
+      ],
+      "materials": [
+        "recesses_and_contact_shadows"
+      ]
+    },
+    {
+      "name": "DDR_gold_spring_contacts",
+      "parent": null,
+      "hidden": false,
+      "vertices": 4544,
+      "faces": 3408,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003100000089034438,
+        0.05298205465078354,
+        -0.05942467227578163
+      ],
+      "max": [
+        0.0052999998442828655,
+        0.06485413014888763,
+        0.07079936563968658
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "DIMM_underside_solder",
+      "parent": null,
+      "hidden": false,
+      "vertices": 1536,
+      "faces": 1152,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0011500000255182385,
+        0.05246705561876297,
+        -0.06060967221856117
+      ],
+      "max": [
+        -0.0008099999977275729,
+        0.0653691291809082,
+        0.07198436558246613
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "PCIe_gold_contact_fingers",
+      "parent": null,
+      "hidden": false,
+      "vertices": 1312,
+      "faces": 984,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        -0.03987479209899902,
+        -0.07985837012529373
+      ],
+      "max": [
+        0.005499999970197678,
+        0.04548604041337967,
+        -0.0760783702135086
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "PCIe_underside_solder",
+      "parent": null,
+      "hidden": false,
+      "vertices": 320,
+      "faces": 240,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0012000000569969416,
+        -0.04080553352832794,
+        -0.07836837321519852
+      ],
+      "max": [
+        -0.0008099999977275729,
+        0.04641677811741829,
+        -0.07756836712360382
+      ],
+      "materials": [
+        "nickel_tin_stainless_steel"
+      ]
+    },
+    {
+      "name": "power_socket_contacts",
+      "parent": null,
+      "hidden": false,
+      "vertices": 256,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.07977903634309769,
+        0.021866971626877785
+      ],
+      "max": [
+        0.006000000052154064,
+        0.08139810711145401,
+        0.08184105902910233
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "header_square_gold_pins",
+      "parent": null,
+      "hidden": false,
+      "vertices": 312,
+      "faces": 234,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002300000051036477,
+        -0.054609280079603195,
+        -0.07020679861307144
+      ],
+      "max": [
+        0.007799999788403511,
+        0.08453592658042908,
+        0.0811387449502945
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "SATA_7_contacts",
+      "parent": null,
+      "hidden": false,
+      "vertices": 224,
+      "faces": 168,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003000000026077032,
+        0.07325097918510437,
+        -0.019215328618884087
+      ],
+      "max": [
+        0.004999999888241291,
+        0.08532481640577316,
+        -0.0018771289614960551
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "M2_0_contact_array",
+      "parent": null,
+      "hidden": false,
+      "vertices": 280,
+      "faces": 210,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0010000000474974513,
+        0.042474329471588135,
+        -0.055834658443927765
+      ],
+      "max": [
+        0.004000000189989805,
+        0.04447432607412338,
+        -0.03694465756416321
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "M2_1_contact_array",
+      "parent": null,
+      "hidden": false,
+      "vertices": 280,
+      "faces": 210,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004000000189989805,
+        0.04164303094148636,
+        0.00041838199831545353
+      ],
+      "max": [
+        -0.0010000000474974513,
+        0.043643031269311905,
+        0.019308382645249367
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "display_connector_contacts",
+      "parent": null,
+      "hidden": false,
+      "vertices": 240,
+      "faces": 180,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009895499795675278,
+        -0.0860000029206276,
+        0.020349999889731407
+      ],
+      "max": [
+        0.020837582647800446,
+        -0.0820000022649765,
+        0.05265374854207039
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "rear_USB_contacts",
+      "parent": null,
+      "hidden": false,
+      "vertices": 352,
+      "faces": 264,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.008961020037531853,
+        -0.08749999850988388,
+        -0.03642375022172928
+      ],
+      "max": [
+        0.029633233323693275,
+        -0.08349999785423279,
+        0.029893750324845314
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    },
+    {
+      "name": "RJ45_8_spring_contacts",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.024417666718363762,
+        -0.08250000327825546,
+        -0.036377500742673874
+      ],
+      "max": [
+        0.024767667055130005,
+        -0.07750000059604645,
+        -0.026826249435544014
+      ],
+      "materials": [
+        "plated_contact_and_brass"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

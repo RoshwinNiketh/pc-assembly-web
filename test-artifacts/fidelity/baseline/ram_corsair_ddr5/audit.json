@@ -1,0 +1,7722 @@
+{
+  "id": "ram_corsair_ddr5",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ram_corsair_ddr5_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ram_corsair_ddr5_web_r001.blend",
+  "dimensionsGltfMm": [
+    43.99999976158142,
+    135.00000536441803,
+    26.24500310048461
+  ],
+  "meshObjects": 321,
+  "vertices": 24740,
+  "objects": [
+    {
+      "name": "web_capacity_label",
+      "parent": null,
+      "hidden": false,
+      "vertices": 2452,
+      "faces": 1831,
+      "boundaryEdges": 2452,
+      "nonManifoldEdges": 2452,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.022989999502897263,
+        -0.0039900001138448715,
+        -4.5000000682193786e-05
+      ],
+      "max": [
+        0.023010000586509705,
+        0.022005002945661545,
+        0.0034550002310425043
+      ],
+      "materials": [
+        "web_labels"
+      ]
+    },
+    {
+      "name": "DIMM_PCB",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 224,
+      "faces": 210,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.0006350000039674342,
+        -0.06667499989271164
+      ],
+      "max": [
+        0.03125,
+        0.0006350000039674342,
+        0.06667499989271164
+      ],
+      "materials": [
+        "pcb_black",
+        "polymer"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_000",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.06340499967336655
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.0627949982881546
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_001",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.06252250075340271
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.061912499368190765
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_002",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.06164000183343887
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.06103000044822693
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_003",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.06075749918818474
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.06014750152826309
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_004",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.0598750002682209
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.05926499888300896
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_005",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.058992501348257065
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.05838249996304512
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_006",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.05810999870300293
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.057500001043081284
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_007",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.05722749978303909
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.05661749839782715
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_008",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.056345000863075256
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.05573499947786331
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_009",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.05546249821782112
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.054852500557899475
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_010",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.054579999297857285
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.05397000163793564
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_011",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.05369750037789345
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.0530874989926815
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_012",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.05281500145792961
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.05220500007271767
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_013",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.051932498812675476
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.05132250115275383
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_014",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.05104999989271164
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.050439998507499695
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_015",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.0501675009727478
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.04955749958753586
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_016",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.04928499832749367
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.04867500066757202
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_017",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.04840249940752983
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.047792501747608185
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_018",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.047520000487565994
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.04690999910235405
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_019",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.04663750156760216
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.04602750018239021
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_020",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.04575499892234802
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.045145001262426376
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_021",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.044872500002384186
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.04426249861717224
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_022",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.04399000108242035
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.043379999697208405
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_023",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.043107498437166214
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.04249750077724457
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_024",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.04222499951720238
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.04161500185728073
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_025",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.04134250059723854
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.040732499212026596
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_026",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.040460001677274704
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.03985000029206276
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_027",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.03957749903202057
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.03896750137209892
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_028",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.03869500011205673
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.03808499872684479
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_029",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.037812501192092896
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.03720249980688095
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_030",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.03692999854683876
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.036320000886917114
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_031",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.036047499626874924
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.03543749824166298
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_032",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.03516500070691109
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.03455499932169914
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_033",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.03428250178694725
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.033672500401735306
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_034",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.033399999141693115
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.03279000148177147
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_035",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.03251750022172928
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.031907498836517334
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_036",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.03163500130176544
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.031024999916553497
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_037",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.030752500519156456
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.03014249913394451
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_038",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.02986999973654747
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.029260000213980675
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_039",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.028987500816583633
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.02837749943137169
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_040",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.028105000033974648
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.027495000511407852
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_041",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.02722249925136566
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.026612499728798866
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_042",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.026340000331401825
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.02573000080883503
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_043",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.02545749954879284
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.024847500026226044
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_044",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.024575000628829002
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.023964999243617058
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_045",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.023692499846220016
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.02308250032365322
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_046",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.02281000092625618
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.022199999541044235
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_047",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.021927500143647194
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.0213175006210804
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_048",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.021044999361038208
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.020434999838471413
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_049",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.02016250044107437
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.019552500918507576
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_050",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.019279999658465385
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.01867000013589859
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_051",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.01839750073850155
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.017787499353289604
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_052",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.017514999955892563
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.016905000433325768
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_053",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.016632499173283577
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.01602249965071678
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_054",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.01575000025331974
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.01513999979943037
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_055",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.014867500402033329
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.014257499948143959
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_056",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.013984999619424343
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.013375000096857548
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_057",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.013102499768137932
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.012492500245571136
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_058",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.01221999991685152
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.011610000394284725
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_059",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.01133750006556511
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.01072749961167574
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_060",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.010455000214278698
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.009844999760389328
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_061",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.009572500362992287
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.008962499909102917
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_062",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.0086899995803833
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.008080000057816505
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_063",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.007807500194758177
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.007197500206530094
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_064",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.006924999877810478
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.0063149998895823956
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_065",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.006042500026524067
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.005432500038295984
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_066",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.005160000175237656
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.004550000187009573
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_067",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.004277499858289957
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.003667500102892518
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_068",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.0033950000070035458
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.002785000018775463
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_069",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.002512499922886491
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.00190250005107373
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_070",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.0016299999551847577
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.001019999966956675
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_071",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        -0.0007474999874830246
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        -0.00013749999925494194
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_072",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.00013499999477062374
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.0007450000266544521
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_073",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0010174999479204416
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.0016275000525638461
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_074",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0019000000320374966
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.0025100000202655792
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_075",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0027825001161545515
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.003392500104382634
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_079",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.006312500219792128
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.00692250020802021
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_080",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.007195000071078539
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.0078050000593066216
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_081",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.008077500388026237
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.008687499910593033
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_082",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.008960000239312649
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.009569999761879444
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_083",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.00984250009059906
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.010452499613165855
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_084",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.010724999941885471
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.011335000395774841
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_085",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.011607499793171883
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.012217500247061253
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_086",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.012489999644458294
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.013100000098347664
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_087",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.01337250042706728
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.013982499949634075
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_088",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.014255000278353691
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.014864999800920486
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_089",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.015137500129640102
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.015747500583529472
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_090",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.016019999980926514
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.01662999950349331
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_091",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0169025007635355
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.017512500286102295
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_092",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.017784999683499336
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.01839499920606613
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_093",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.018667500466108322
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.019277499988675117
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_094",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.01954999938607216
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.020160000771284103
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_095",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.020432500168681145
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.02104249969124794
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_096",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.02131499908864498
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.021925000473856926
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_097",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.022197499871253967
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.022807499393820763
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_098",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.023080000653862953
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.02369000017642975
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_099",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.02396249957382679
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.024572499096393585
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_100",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.024845000356435776
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.02545499987900257
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_101",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.025727499276399612
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.026337500661611557
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_102",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0266100000590086
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.027219999581575394
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_103",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.027492500841617584
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.02810250036418438
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_104",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.02837499976158142
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.028984999284148216
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_105",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.029257500544190407
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.029867500066757202
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_106",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.030139999464154243
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.030750000849366188
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_107",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.03102250024676323
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.031632501631975174
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_108",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.031904999166727066
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.03251500055193901
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_109",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0327875018119812
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.03339749947190285
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_110",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.03367000073194504
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.034279998391866684
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_111",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.034552499651908875
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.03516250103712082
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_112",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.03543499857187271
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.036044999957084656
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_113",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.036317501217126846
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.03692749887704849
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_114",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.03720000013709068
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.03781000152230263
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_115",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.03808249905705452
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.038692500442266464
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_116",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.038965001702308655
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.0395749993622303
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_117",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.03984750062227249
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.04045749828219414
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_118",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.04072999954223633
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.04134000092744827
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_119",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.041612498462200165
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.04222249984741211
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_120",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0424950011074543
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.043104998767375946
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_121",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.04337750002741814
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.04398750141263008
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_122",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.04425999894738197
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.04487000033259392
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_123",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.04514250159263611
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.045752499252557755
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_124",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.046025000512599945
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.04663499817252159
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_125",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.04690749943256378
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.047517500817775726
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_126",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.04778999835252762
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.04839999973773956
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_127",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.048672500997781754
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.0492824986577034
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_128",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.04955499991774559
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.050165001302957535
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_129",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.05043749883770943
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.05104750022292137
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_130",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.05132000148296356
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.05192999914288521
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_131",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0522025004029274
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.05281250178813934
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_132",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.053084999322891235
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.05369500070810318
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_133",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.05396749824285507
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.05457749962806702
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_134",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.05485000088810921
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.05545999854803085
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_135",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.055732499808073044
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.05634250119328499
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_136",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.05661499872803688
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.057225000113248825
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_137",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.057497501373291016
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.05810749903321266
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_138",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.05838000029325485
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.0589900016784668
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_139",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.05926249921321869
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.059872500598430634
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_140",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.060145001858472824
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.06075499951839447
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_141",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.06102750077843666
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.06163749843835831
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_142",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.0619099996984005
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.06251999735832214
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_-1_143",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        -0.000699999975040555,
+        0.06279250234365463
+      ],
+      "max": [
+        0.005799999926239252,
+        -0.0006200000061653554,
+        0.06340249627828598
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "DRAM_package",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.002300000051036477,
+        -0.05920000001788139
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.000699999975040555,
+        -0.046799998730421066
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.001",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.002300000051036477,
+        -0.04399999976158142
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.000699999975040555,
+        -0.031599998474121094
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.002",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.002300000051036477,
+        -0.02879999950528145
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.000699999975040555,
+        -0.01640000008046627
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.003",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.002300000051036477,
+        -0.01360000018030405
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.000699999975040555,
+        -0.0012000000569969416
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.004",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.002300000051036477,
+        0.0015999999595806003
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.000699999975040555,
+        0.014000000432133675
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.005",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.002300000051036477,
+        0.01679999940097332
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.000699999975040555,
+        0.029200000688433647
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.006",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.002300000051036477,
+        0.03200000151991844
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.000699999975040555,
+        0.04439999908208847
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.007",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.002300000051036477,
+        0.047200001776218414
+      ],
+      "max": [
+        0.020999999716877937,
+        -0.000699999975040555,
+        0.05959999933838844
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "heat_spreader_rear",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 180,
+      "faces": 168,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        -0.004000000189989805,
+        -0.06750000268220901
+      ],
+      "max": [
+        0.041999999433755875,
+        -0.003000000026077032,
+        0.06750000268220901
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 10,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.004240000154823065,
+        -0.050967998802661896
+      ],
+      "max": [
+        0.03500000014901161,
+        -0.004029999952763319,
+        -0.04103200137615204
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.001",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 12,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.004240000154823065,
+        -0.031968001276254654
+      ],
+      "max": [
+        0.03500000014901161,
+        -0.004029999952763319,
+        -0.022032001987099648
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.002",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 10,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.004240000154823065,
+        -0.012967999093234539
+      ],
+      "max": [
+        0.03500000014901161,
+        -0.004029999952763319,
+        -0.003032001433894038
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.003",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 10,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.004240000154823065,
+        0.006032001692801714
+      ],
+      "max": [
+        0.03500000014901161,
+        -0.004029999952763319,
+        0.015967998653650284
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.004",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 12,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.004240000154823065,
+        0.025032002478837967
+      ],
+      "max": [
+        0.03500000014901161,
+        -0.004029999952763319,
+        0.034967999905347824
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.005",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 10,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        -0.004240000154823065,
+        0.04403200000524521
+      ],
+      "max": [
+        0.03500000014901161,
+        -0.004029999952763319,
+        0.053968001157045364
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "product_mark_-1",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 548,
+      "faces": 790,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019640399143099785,
+        -0.0041149999015033245,
+        -0.012590600177645683
+      ],
+      "max": [
+        0.022720400243997574,
+        -0.004085000138729811,
+        0.01271820068359375
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "brand_mark_-1",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 1038,
+      "faces": 1545,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.011351100169122219,
+        -0.0041149999015033245,
+        -0.004319700412452221
+      ],
+      "max": [
+        0.012821100652217865,
+        -0.004085000138729811,
+        0.004218899644911289
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "gold_contact_1_000",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.06340499967336655
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.0627949982881546
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_001",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.06252250075340271
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.061912499368190765
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_002",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.06164000183343887
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.06103000044822693
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_003",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.06075749918818474
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.06014750152826309
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_004",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.0598750002682209
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.05926499888300896
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_005",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.058992501348257065
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.05838249996304512
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_006",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.05810999870300293
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.057500001043081284
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_007",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.05722749978303909
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.05661749839782715
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_008",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.056345000863075256
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.05573499947786331
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_009",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.05546249821782112
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.054852500557899475
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_010",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.054579999297857285
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.05397000163793564
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_011",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.05369750037789345
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.0530874989926815
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_012",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.05281500145792961
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.05220500007271767
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_013",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.051932498812675476
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.05132250115275383
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_014",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.05104999989271164
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.050439998507499695
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_015",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.0501675009727478
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.04955749958753586
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_016",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.04928499832749367
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.04867500066757202
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_017",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.04840249940752983
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.047792501747608185
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_018",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.047520000487565994
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.04690999910235405
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_019",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.04663750156760216
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.04602750018239021
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_020",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.04575499892234802
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.045145001262426376
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_021",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.044872500002384186
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.04426249861717224
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_022",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.04399000108242035
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.043379999697208405
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_023",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.043107498437166214
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.04249750077724457
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_024",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.04222499951720238
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.04161500185728073
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_025",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.04134250059723854
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.040732499212026596
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_026",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.040460001677274704
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.03985000029206276
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_027",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.03957749903202057
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.03896750137209892
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_028",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.03869500011205673
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.03808499872684479
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_029",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.037812501192092896
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.03720249980688095
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_030",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.03692999854683876
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.036320000886917114
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_031",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.036047499626874924
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.03543749824166298
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_032",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.03516500070691109
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.03455499932169914
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_033",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.03428250178694725
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.033672500401735306
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_034",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.033399999141693115
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.03279000148177147
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_035",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.03251750022172928
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.031907498836517334
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_036",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.03163500130176544
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.031024999916553497
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_037",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.030752500519156456
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.03014249913394451
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_038",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.02986999973654747
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.029260000213980675
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_039",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.028987500816583633
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.02837749943137169
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_040",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.028105000033974648
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.027495000511407852
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_041",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.02722249925136566
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.026612499728798866
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_042",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.026340000331401825
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.02573000080883503
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_043",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.02545749954879284
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.024847500026226044
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_044",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.024575000628829002
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.023964999243617058
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_045",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.023692499846220016
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.02308250032365322
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_046",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.02281000092625618
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.022199999541044235
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_047",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.021927500143647194
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.0213175006210804
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_048",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.021044999361038208
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.020434999838471413
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_049",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.02016250044107437
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.019552500918507576
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_050",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.019279999658465385
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.01867000013589859
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_051",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.01839750073850155
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.017787499353289604
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_052",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.017514999955892563
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.016905000433325768
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_053",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.016632499173283577
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.01602249965071678
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_054",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.01575000025331974
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.01513999979943037
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_055",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.014867500402033329
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.014257499948143959
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_056",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.013984999619424343
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.013375000096857548
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_057",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.013102499768137932
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.012492500245571136
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_058",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.01221999991685152
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.011610000394284725
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_059",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.01133750006556511
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.01072749961167574
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_060",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.010455000214278698
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.009844999760389328
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_061",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.009572500362992287
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.008962499909102917
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_062",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.0086899995803833
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.008080000057816505
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_063",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.007807500194758177
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.007197500206530094
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_064",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.006924999877810478
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.0063149998895823956
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_065",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.006042500026524067
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.005432500038295984
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_066",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.005160000175237656
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.004550000187009573
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_067",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.004277499858289957
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.003667500102892518
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_068",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.0033950000070035458
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.002785000018775463
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_069",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.002512499922886491
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.00190250005107373
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_070",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.0016299999551847577
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.001019999966956675
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_071",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        -0.0007474999874830246
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        -0.00013749999925494194
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_072",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.00013499999477062374
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.0007450000266544521
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_073",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0010174999479204416
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.0016275000525638461
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_074",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0019000000320374966
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.0025100000202655792
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_075",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0027825001161545515
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.003392500104382634
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_079",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.006312500219792128
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.00692250020802021
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_080",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.007195000071078539
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.0078050000593066216
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_081",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.008077500388026237
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.008687499910593033
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_082",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.008960000239312649
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.009569999761879444
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_083",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.00984250009059906
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.010452499613165855
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_084",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.010724999941885471
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.011335000395774841
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_085",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.011607499793171883
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.012217500247061253
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_086",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.012489999644458294
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.013100000098347664
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_087",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.01337250042706728
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.013982499949634075
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_088",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.014255000278353691
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.014864999800920486
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_089",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.015137500129640102
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.015747500583529472
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_090",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.016019999980926514
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.01662999950349331
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_091",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0169025007635355
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.017512500286102295
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_092",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.017784999683499336
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.01839499920606613
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_093",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.018667500466108322
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.019277499988675117
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_094",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.01954999938607216
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.020160000771284103
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_095",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.020432500168681145
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.02104249969124794
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_096",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.02131499908864498
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.021925000473856926
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_097",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.022197499871253967
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.022807499393820763
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_098",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.023080000653862953
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.02369000017642975
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_099",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.02396249957382679
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.024572499096393585
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_100",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.024845000356435776
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.02545499987900257
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_101",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.025727499276399612
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.026337500661611557
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_102",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0266100000590086
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.027219999581575394
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_103",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.027492500841617584
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.02810250036418438
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_104",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.02837499976158142
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.028984999284148216
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_105",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.029257500544190407
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.029867500066757202
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_106",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.030139999464154243
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.030750000849366188
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_107",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.03102250024676323
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.031632501631975174
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_108",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.031904999166727066
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.03251500055193901
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_109",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0327875018119812
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.03339749947190285
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_110",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.03367000073194504
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.034279998391866684
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_111",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.034552499651908875
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.03516250103712082
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_112",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.03543499857187271
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.036044999957084656
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_113",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.036317501217126846
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.03692749887704849
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_114",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.03720000013709068
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.03781000152230263
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_115",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.03808249905705452
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.038692500442266464
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_116",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.038965001702308655
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.0395749993622303
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_117",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.03984750062227249
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.04045749828219414
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_118",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.04072999954223633
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.04134000092744827
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_119",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.041612498462200165
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.04222249984741211
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_120",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0424950011074543
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.043104998767375946
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_121",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.04337750002741814
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.04398750141263008
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_122",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.04425999894738197
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.04487000033259392
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_123",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.04514250159263611
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.045752499252557755
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_124",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.046025000512599945
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.04663499817252159
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_125",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.04690749943256378
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.047517500817775726
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_126",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.04778999835252762
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.04839999973773956
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_127",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.048672500997781754
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.0492824986577034
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_128",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.04955499991774559
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.050165001302957535
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_129",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.05043749883770943
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.05104750022292137
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_130",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.05132000148296356
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.05192999914288521
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_131",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0522025004029274
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.05281250178813934
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_132",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.053084999322891235
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.05369500070810318
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_133",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.05396749824285507
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.05457749962806702
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_134",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.05485000088810921
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.05545999854803085
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_135",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.055732499808073044
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.05634250119328499
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_136",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.05661499872803688
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.057225000113248825
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_137",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.057497501373291016
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.05810749903321266
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_138",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.05838000029325485
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.0589900016784668
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_139",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.05926249921321869
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.059872500598430634
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_140",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.060145001858472824
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.06075499951839447
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_141",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.06102750077843666
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.06163749843835831
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_142",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.0619099996984005
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.06251999735832214
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "gold_contact_1_143",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00019999999494757503,
+        0.0006200000061653554,
+        0.06279250234365463
+      ],
+      "max": [
+        0.005799999926239252,
+        0.000699999975040555,
+        0.06340249627828598
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "DRAM_package.008",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.000699999975040555,
+        -0.05920000001788139
+      ],
+      "max": [
+        0.020999999716877937,
+        0.002300000051036477,
+        -0.046799998730421066
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.009",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.000699999975040555,
+        -0.04399999976158142
+      ],
+      "max": [
+        0.020999999716877937,
+        0.002300000051036477,
+        -0.031599998474121094
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.010",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.000699999975040555,
+        -0.02879999950528145
+      ],
+      "max": [
+        0.020999999716877937,
+        0.002300000051036477,
+        -0.01640000008046627
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.011",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.000699999975040555,
+        -0.01360000018030405
+      ],
+      "max": [
+        0.020999999716877937,
+        0.002300000051036477,
+        -0.0012000000569969416
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.012",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.000699999975040555,
+        0.0015999999595806003
+      ],
+      "max": [
+        0.020999999716877937,
+        0.002300000051036477,
+        0.014000000432133675
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.013",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.000699999975040555,
+        0.01679999940097332
+      ],
+      "max": [
+        0.020999999716877937,
+        0.002300000051036477,
+        0.029200000688433647
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.014",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.000699999975040555,
+        0.03200000151991844
+      ],
+      "max": [
+        0.020999999716877937,
+        0.002300000051036477,
+        0.04439999908208847
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "DRAM_package.015",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.000699999975040555,
+        0.047200001776218414
+      ],
+      "max": [
+        0.020999999716877937,
+        0.002300000051036477,
+        0.05959999933838844
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "heat_spreader_front",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 180,
+      "faces": 168,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        0.003000000026077032,
+        -0.06750000268220901
+      ],
+      "max": [
+        0.041999999433755875,
+        0.004000000189989805,
+        0.06750000268220901
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.006",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 10,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.004029999952763319,
+        -0.050967998802661896
+      ],
+      "max": [
+        0.03500000014901161,
+        0.004240000154823065,
+        -0.04103200137615204
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.007",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 12,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.004029999952763319,
+        -0.031968001276254654
+      ],
+      "max": [
+        0.03500000014901161,
+        0.004240000154823065,
+        -0.022032001987099648
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.008",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 11,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.004029999952763319,
+        -0.012967999093234539
+      ],
+      "max": [
+        0.03500000014901161,
+        0.004240000154823065,
+        -0.003032001433894038
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.009",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 11,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.004029999952763319,
+        0.006032001692801714
+      ],
+      "max": [
+        0.03500000014901161,
+        0.004240000154823065,
+        0.015967998653650284
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.010",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 12,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.004029999952763319,
+        0.025032002478837967
+      ],
+      "max": [
+        0.03500000014901161,
+        0.004240000154823065,
+        0.034967999905347824
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "stamped_diagonal_rib.011",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 10,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.004029999952763319,
+        0.04403200000524521
+      ],
+      "max": [
+        0.03500000014901161,
+        0.004240000154823065,
+        0.053968001157045364
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "product_mark_1",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 548,
+      "faces": 790,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019640399143099785,
+        0.004085000138729811,
+        -0.01271820068359375
+      ],
+      "max": [
+        0.022720400243997574,
+        0.0041149999015033245,
+        0.012590600177645683
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "brand_mark_1",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 1038,
+      "faces": 1545,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.011351100169122219,
+        0.004085000138729811,
+        -0.004218899644911289
+      ],
+      "max": [
+        0.012821100652217865,
+        0.0041149999015033245,
+        0.004319700412452221
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "rgb_lightbar",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 52,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.039000000804662704,
+        -0.003000000026077032,
+        -0.06116708740592003
+      ],
+      "max": [
+        0.04399999976158142,
+        0.003000000026077032,
+        0.06116708740592003
+      ],
+      "materials": [
+        "rgb_lightbar"
+      ]
+    },
+    {
+      "name": "generation_label",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 560,
+      "faces": 836,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02835109829902649,
+        -0.0041149999015033245,
+        0.04439599812030792
+      ],
+      "max": [
+        0.029802199453115463,
+        -0.004085000138729811,
+        0.0495745986700058
+      ],
+      "materials": [
+        "silkscreen"
+      ]
+    },
+    {
+      "name": "generation_label.001",
+      "parent": "ram_corsair_ddr5",
+      "hidden": false,
+      "vertices": 560,
+      "faces": 836,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02835109829902649,
+        0.004085000138729811,
+        0.044425398111343384
+      ],
+      "max": [
+        0.029802199453115463,
+        0.0041149999015033245,
+        0.04960399866104126
+      ],
+      "materials": [
+        "silkscreen"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

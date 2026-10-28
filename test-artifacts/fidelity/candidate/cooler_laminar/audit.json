@@ -1,0 +1,2417 @@
+{
+  "id": "cooler_laminar",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_laminar_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_laminar_web_r002.blend",
+  "glbSha256": "891f206718c0911d5e6526ed248dc69ba6b801e137965c2175d50b85e9eab9a0",
+  "blendSha256": "c5e8aec985ddfc311c0af23947b1f7cd2d015279f0c8e6520748646948ed4722",
+  "dimensionsGltfMm": [
+    50.30000093393028,
+    97.99999743700027,
+    97.99999743700027
+  ],
+  "meshObjects": 100,
+  "vertices": 3312,
+  "objects": [
+    {
+      "name": "RM1_integrated_diagonal_pushpin_arm",
+      "parent": null,
+      "hidden": false,
+      "vertices": 76,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        -0.04399999976158142,
+        -0.04399999976158142
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.020218638703227043,
+        -0.020218638703227043
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "RM1_split_pushpin_leg",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002500000176951289,
+        -0.04022499918937683,
+        -0.03970000147819519
+      ],
+      "max": [
+        0.002500000176951289,
+        -0.039374999701976776,
+        -0.03830000013113022
+      ],
+      "materials": [
+        "fidelity_retention_nylon"
+      ]
+    },
+    {
+      "name": "RM1_split_pushpin_leg.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002500000176951289,
+        -0.03862500190734863,
+        -0.03970000147819519
+      ],
+      "max": [
+        0.002500000176951289,
+        -0.03777500241994858,
+        -0.03830000013113022
+      ],
+      "materials": [
+        "fidelity_retention_nylon"
+      ]
+    },
+    {
+      "name": "RM1_pushpin_retaining_collar",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006000000052154064,
+        -0.042500000447034836,
+        -0.042500000447034836
+      ],
+      "max": [
+        0.00800000037997961,
+        -0.03550000116229057,
+        -0.03550000116229057
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "RM1_integrated_diagonal_pushpin_arm.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 76,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        -0.04399999976158142,
+        0.020218638703227043
+      ],
+      "max": [
+        0.010999999940395355,
+        -0.020218638703227043,
+        0.04399999976158142
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "RM1_split_pushpin_leg.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002500000176951289,
+        -0.04022499918937683,
+        0.03830000013113022
+      ],
+      "max": [
+        0.002500000176951289,
+        -0.039374999701976776,
+        0.03970000147819519
+      ],
+      "materials": [
+        "fidelity_retention_nylon"
+      ]
+    },
+    {
+      "name": "RM1_split_pushpin_leg.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002500000176951289,
+        -0.03862500190734863,
+        0.03830000013113022
+      ],
+      "max": [
+        0.002500000176951289,
+        -0.03777500241994858,
+        0.03970000147819519
+      ],
+      "materials": [
+        "fidelity_retention_nylon"
+      ]
+    },
+    {
+      "name": "RM1_pushpin_retaining_collar.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006000000052154064,
+        -0.042500000447034836,
+        0.03550000116229057
+      ],
+      "max": [
+        0.00800000037997961,
+        -0.03550000116229057,
+        0.042500000447034836
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "RM1_integrated_diagonal_pushpin_arm.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 76,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        0.020218638703227043,
+        -0.04399999976158142
+      ],
+      "max": [
+        0.010999999940395355,
+        0.04399999976158142,
+        -0.020218638703227043
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "RM1_split_pushpin_leg.004",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002500000176951289,
+        0.03777500241994858,
+        -0.03970000147819519
+      ],
+      "max": [
+        0.002500000176951289,
+        0.03862500190734863,
+        -0.03830000013113022
+      ],
+      "materials": [
+        "fidelity_retention_nylon"
+      ]
+    },
+    {
+      "name": "RM1_split_pushpin_leg.005",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002500000176951289,
+        0.039374999701976776,
+        -0.03970000147819519
+      ],
+      "max": [
+        0.002500000176951289,
+        0.04022499918937683,
+        -0.03830000013113022
+      ],
+      "materials": [
+        "fidelity_retention_nylon"
+      ]
+    },
+    {
+      "name": "RM1_pushpin_retaining_collar.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006000000052154064,
+        0.03550000116229057,
+        -0.042500000447034836
+      ],
+      "max": [
+        0.00800000037997961,
+        0.042500000447034836,
+        -0.03550000116229057
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "RM1_integrated_diagonal_pushpin_arm.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 76,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007000000216066837,
+        0.020218638703227043,
+        0.020218638703227043
+      ],
+      "max": [
+        0.010999999940395355,
+        0.04399999976158142,
+        0.04399999976158142
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "RM1_split_pushpin_leg.006",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002500000176951289,
+        0.03777500241994858,
+        0.03830000013113022
+      ],
+      "max": [
+        0.002500000176951289,
+        0.03862500190734863,
+        0.03970000147819519
+      ],
+      "materials": [
+        "fidelity_retention_nylon"
+      ]
+    },
+    {
+      "name": "RM1_split_pushpin_leg.007",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002500000176951289,
+        0.039374999701976776,
+        0.03830000013113022
+      ],
+      "max": [
+        0.002500000176951289,
+        0.04022499918937683,
+        0.03970000147819519
+      ],
+      "materials": [
+        "fidelity_retention_nylon"
+      ]
+    },
+    {
+      "name": "RM1_pushpin_retaining_collar.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 96,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006000000052154064,
+        0.03550000116229057,
+        0.03550000116229057
+      ],
+      "max": [
+        0.00800000037997961,
+        0.042500000447034836,
+        0.042500000447034836
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "copper_slug",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 96,
+      "faces": 50,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.017999999225139618,
+        -0.017999999225139618
+      ],
+      "max": [
+        0.020500000566244125,
+        0.017999999225139618,
+        0.017999999225139618
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_00",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.00045999232679605484,
+        0.01799437589943409
+      ],
+      "max": [
+        0.028999999165534973,
+        0.00045999232679605484,
+        0.045997701585292816
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_01",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.0013159706722944975,
+        0.017863623797893524
+      ],
+      "max": [
+        0.028999999165534973,
+        0.004966340493410826,
+        0.04582129418849945
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_02",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.003069221042096615,
+        0.017560837790369987
+      ],
+      "max": [
+        0.028999999165534973,
+        0.009424859657883644,
+        0.04520360752940178
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_03",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.00479291332885623,
+        0.017088929191231728
+      ],
+      "max": [
+        0.028999999165534973,
+        0.013792612589895725,
+        0.04415058344602585
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_04",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.006470446940511465,
+        0.016452444717288017
+      ],
+      "max": [
+        0.028999999165534973,
+        0.0180275347083807,
+        0.04267236590385437
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_05",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.008085666224360466,
+        0.015657516196370125
+      ],
+      "max": [
+        0.028999999165534973,
+        0.02208884246647358,
+        0.04078318923711777
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_06",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.00962301716208458,
+        0.014711795374751091
+      ],
+      "max": [
+        0.028999999165534973,
+        0.02593742311000824,
+        0.03850124776363373
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_07",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.011067692190408707,
+        0.013624393381178379
+      ],
+      "max": [
+        0.028999999165534973,
+        0.029536210000514984,
+        0.03584852069616318
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_08",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.012405780144035816,
+        0.012405780144035816
+      ],
+      "max": [
+        0.028999999165534973,
+        0.03285054862499237,
+        0.03285054862499237
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_09",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.013624393381178379,
+        0.011067692190408707
+      ],
+      "max": [
+        0.028999999165534973,
+        0.03584852069616318,
+        0.029536210000514984
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_10",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.014711795374751091,
+        0.00962301716208458
+      ],
+      "max": [
+        0.028999999165534973,
+        0.03850124776363373,
+        0.02593742311000824
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_11",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.015657516196370125,
+        0.008085666224360466
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04078318923711777,
+        0.02208884246647358
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_12",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.016452444717288017,
+        0.006470446940511465
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04267236590385437,
+        0.0180275347083807
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_13",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.017088929191231728,
+        0.00479291332885623
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04415058344602585,
+        0.013792612589895725
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_14",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.017560837790369987,
+        0.003069221042096615
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04520360752940178,
+        0.009424859657883644
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_15",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.017863623797893524,
+        0.0013159706722944975
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04582129418849945,
+        0.004966340493410826
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_16",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.01799437589943409,
+        -0.00045999232679605484
+      ],
+      "max": [
+        0.028999999165534973,
+        0.045997701585292816,
+        0.00045999232679605484
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_17",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.017863623797893524,
+        -0.004966340493410826
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04582129418849945,
+        -0.0013159706722944975
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_18",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.017560837790369987,
+        -0.009424859657883644
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04520360752940178,
+        -0.003069221042096615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_19",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.017088929191231728,
+        -0.013792612589895725
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04415058344602585,
+        -0.00479291332885623
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_20",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.016452444717288017,
+        -0.0180275347083807
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04267236590385437,
+        -0.006470446940511465
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_21",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.015657516196370125,
+        -0.02208884246647358
+      ],
+      "max": [
+        0.028999999165534973,
+        0.04078318923711777,
+        -0.008085666224360466
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_22",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.014711795374751091,
+        -0.02593742311000824
+      ],
+      "max": [
+        0.028999999165534973,
+        0.03850124776363373,
+        -0.00962301716208458
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_23",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.013624393381178379,
+        -0.029536210000514984
+      ],
+      "max": [
+        0.028999999165534973,
+        0.03584852069616318,
+        -0.011067692190408707
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_24",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.012405780144035816,
+        -0.03285054862499237
+      ],
+      "max": [
+        0.028999999165534973,
+        0.03285054862499237,
+        -0.012405780144035816
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_25",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.011067692190408707,
+        -0.03584852069616318
+      ],
+      "max": [
+        0.028999999165534973,
+        0.029536210000514984,
+        -0.013624393381178379
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_26",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.00962301716208458,
+        -0.03850124776363373
+      ],
+      "max": [
+        0.028999999165534973,
+        0.02593742311000824,
+        -0.014711795374751091
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_27",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.008085666224360466,
+        -0.04078318923711777
+      ],
+      "max": [
+        0.028999999165534973,
+        0.02208884246647358,
+        -0.015657516196370125
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_28",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.006470446940511465,
+        -0.04267236590385437
+      ],
+      "max": [
+        0.028999999165534973,
+        0.0180275347083807,
+        -0.016452444717288017
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_29",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.00479291332885623,
+        -0.04415058344602585
+      ],
+      "max": [
+        0.028999999165534973,
+        0.013792612589895725,
+        -0.017088929191231728
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_30",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.003069221042096615,
+        -0.04520360752940178
+      ],
+      "max": [
+        0.028999999165534973,
+        0.009424859657883644,
+        -0.017560837790369987
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_31",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        0.0013159706722944975,
+        -0.04582129418849945
+      ],
+      "max": [
+        0.028999999165534973,
+        0.004966340493410826,
+        -0.017863623797893524
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_32",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.00045999232679605484,
+        -0.045997701585292816
+      ],
+      "max": [
+        0.028999999165534973,
+        0.00045999232679605484,
+        -0.01799437589943409
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_33",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.004966340493410826,
+        -0.04582129418849945
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.0013159706722944975,
+        -0.017863623797893524
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_34",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.009424859657883644,
+        -0.04520360752940178
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.003069221042096615,
+        -0.017560837790369987
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_35",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.013792612589895725,
+        -0.04415058344602585
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.00479291332885623,
+        -0.017088929191231728
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_36",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.0180275347083807,
+        -0.04267236590385437
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.006470446940511465,
+        -0.016452444717288017
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_37",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.02208884246647358,
+        -0.04078318923711777
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.008085666224360466,
+        -0.015657516196370125
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_38",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.02593742311000824,
+        -0.03850124776363373
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.00962301716208458,
+        -0.014711795374751091
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_39",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.029536210000514984,
+        -0.03584852069616318
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.011067692190408707,
+        -0.013624393381178379
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_40",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.03285054862499237,
+        -0.03285054862499237
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.012405780144035816,
+        -0.012405780144035816
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_41",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.03584852069616318,
+        -0.029536210000514984
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.013624393381178379,
+        -0.011067692190408707
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_42",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.03850124776363373,
+        -0.02593742311000824
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.014711795374751091,
+        -0.00962301716208458
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_43",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04078318923711777,
+        -0.02208884246647358
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.015657516196370125,
+        -0.008085666224360466
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_44",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04267236590385437,
+        -0.0180275347083807
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.016452444717288017,
+        -0.006470446940511465
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_45",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04415058344602585,
+        -0.013792612589895725
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.017088929191231728,
+        -0.00479291332885623
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_46",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04520360752940178,
+        -0.009424859657883644
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.017560837790369987,
+        -0.003069221042096615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_47",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04582129418849945,
+        -0.004966340493410826
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.017863623797893524,
+        -0.0013159706722944975
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_48",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.045997701585292816,
+        -0.00045999232679605484
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.01799437589943409,
+        0.00045999232679605484
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_49",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04582129418849945,
+        0.0013159706722944975
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.017863623797893524,
+        0.004966340493410826
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_50",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04520360752940178,
+        0.003069221042096615
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.017560837790369987,
+        0.009424859657883644
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_51",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04415058344602585,
+        0.00479291332885623
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.017088929191231728,
+        0.013792612589895725
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_52",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04267236590385437,
+        0.006470446940511465
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.016452444717288017,
+        0.0180275347083807
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_53",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04078318923711777,
+        0.008085666224360466
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.015657516196370125,
+        0.02208884246647358
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_54",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.03850124776363373,
+        0.00962301716208458
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.014711795374751091,
+        0.02593742311000824
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_55",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.03584852069616318,
+        0.011067692190408707
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.013624393381178379,
+        0.029536210000514984
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_56",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.03285054862499237,
+        0.012405780144035816
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.012405780144035816,
+        0.03285054862499237
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_57",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.029536210000514984,
+        0.013624393381178379
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.011067692190408707,
+        0.03584852069616318
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_58",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.02593742311000824,
+        0.014711795374751091
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.00962301716208458,
+        0.03850124776363373
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_59",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.02208884246647358,
+        0.015657516196370125
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.008085666224360466,
+        0.04078318923711777
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_60",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.0180275347083807,
+        0.016452444717288017
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.006470446940511465,
+        0.04267236590385437
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_61",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.013792612589895725,
+        0.017088929191231728
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.00479291332885623,
+        0.04415058344602585
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_62",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.009424859657883644,
+        0.017560837790369987
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.003069221042096615,
+        0.04520360752940178
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radial_aluminium_fin_63",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.004966340493410826,
+        0.017863623797893524
+      ],
+      "max": [
+        0.028999999165534973,
+        -0.0013159706722944975,
+        0.04582129418849945
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "RM1_housing",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.029999999329447746,
+        -0.04899999871850014,
+        -0.04899999871850014
+      ],
+      "max": [
+        0.041999999433755875,
+        0.04899999871850014,
+        0.04899999871850014
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "RM1_motor_hub",
+      "parent": "RM1_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03099999949336052,
+        -0.009309999644756317,
+        -0.009309999644756317
+      ],
+      "max": [
+        0.04100000113248825,
+        0.009309999644756317,
+        0.009309999644756317
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "RM1_swept_blades",
+      "parent": "RM1_fan_blades_0",
+      "hidden": false,
+      "vertices": 84,
+      "faces": 56,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03480000048875809,
+        -0.04535168036818504,
+        -0.046005167067050934
+      ],
+      "max": [
+        0.03720000013709068,
+        0.044351764023303986,
+        0.04408930242061615
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "Intel_hub_badge",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.041999999433755875,
+        -0.013000000268220901,
+        -0.013000000268220901
+      ],
+      "max": [
+        0.042399998754262924,
+        0.013000000268220901,
+        0.013000000268220901
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "hub_logo",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 540,
+      "faces": 790,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.042434997856616974,
+        -0.004908000584691763,
+        -0.0018540001474320889
+      ],
+      "max": [
+        0.042465001344680786,
+        0.004860000219196081,
+        0.0022920002229511738
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "pushpin_stem",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.04100000113248825,
+        -0.04100000113248825
+      ],
+      "max": [
+        0.03400000184774399,
+        -0.03700000047683716,
+        -0.03700000047683716
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "pushpin_head",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.039000000804662704,
+        -0.0430000014603138,
+        -0.0430000014603138
+      ],
+      "max": [
+        0.04699999839067459,
+        -0.03500000014901161,
+        -0.03500000014901161
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "pushpin_stem.001",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.03700000047683716,
+        -0.04100000113248825
+      ],
+      "max": [
+        0.03400000184774399,
+        0.04100000113248825,
+        -0.03700000047683716
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "pushpin_head.001",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.039000000804662704,
+        0.03500000014901161,
+        -0.0430000014603138
+      ],
+      "max": [
+        0.04699999839067459,
+        0.0430000014603138,
+        -0.03500000014901161
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "pushpin_stem.002",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        -0.04100000113248825,
+        0.03700000047683716
+      ],
+      "max": [
+        0.03400000184774399,
+        -0.03700000047683716,
+        0.04100000113248825
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "pushpin_head.002",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.039000000804662704,
+        -0.0430000014603138,
+        0.03500000014901161
+      ],
+      "max": [
+        0.04699999839067459,
+        -0.03500000014901161,
+        0.0430000014603138
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "pushpin_stem.003",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0020000000949949026,
+        0.03700000047683716,
+        0.03700000047683716
+      ],
+      "max": [
+        0.03400000184774399,
+        0.04100000113248825,
+        0.04100000113248825
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "pushpin_head.003",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.039000000804662704,
+        0.03500000014901161,
+        0.03500000014901161
+      ],
+      "max": [
+        0.04699999839067459,
+        0.0430000014603138,
+        0.0430000014603138
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "RM1_copper_contact",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 96,
+      "faces": 50,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.017999999225139618,
+        -0.017999999225139618
+      ],
+      "max": [
+        0.0020000000949949026,
+        0.017999999225139618,
+        0.017999999225139618
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "RM1_blue_trim",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 256,
+      "faces": 256,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04280000180006027,
+        -0.048500001430511475,
+        -0.048500001430511475
+      ],
+      "max": [
+        0.04780000075697899,
+        0.048500001430511475,
+        0.048500001430511475
+      ],
+      "materials": [
+        "intel_blue"
+      ]
+    },
+    {
+      "name": "RM1_stator_support",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04089999943971634,
+        -0.0009331323090009391,
+        0.01380825974047184
+      ],
+      "max": [
+        0.04309999942779541,
+        0.007212572265416384,
+        0.04475146159529686
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "RM1_stator_support.001",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04089999943971634,
+        0.01380825974047184,
+        -0.007212572265416384
+      ],
+      "max": [
+        0.04309999942779541,
+        0.04475146159529686,
+        0.0009331320761702955
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "RM1_stator_support.002",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04089999943971634,
+        -0.007212572265416384,
+        -0.04475146159529686
+      ],
+      "max": [
+        0.04309999942779541,
+        0.0009331323090009391,
+        -0.01380825974047184
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "RM1_stator_support.003",
+      "parent": "cooler_laminar",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04089999943971634,
+        -0.04475146159529686,
+        -0.0009331322507932782
+      ],
+      "max": [
+        0.04309999942779541,
+        -0.01380825974047184,
+        0.007212572265416384
+      ],
+      "materials": [
+        "polymer"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

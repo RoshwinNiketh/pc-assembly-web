@@ -1,0 +1,2177 @@
+{
+  "id": "ssd_990pro",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ssd_990pro_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ssd_990pro_web_r001.blend",
+  "dimensionsGltfMm": [
+    2.3700006313447375,
+    21.99999988079071,
+    79.99999821186066
+  ],
+  "meshObjects": 90,
+  "vertices": 7994,
+  "objects": [
+    {
+      "name": "M2_2280_PCB",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 256,
+      "faces": 228,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.0,
+        -0.010999999940395355
+      ],
+      "max": [
+        0.0007999999797903001,
+        0.07999999821186066,
+        0.010999999940395355
+      ],
+      "materials": [
+        "pcb_black",
+        "gold",
+        "polymer"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.010289999656379223
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.009909999556839466
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.001",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.009700000286102295
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.009320000186562538
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.002",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.009109999984502792
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.008729999884963036
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.003",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.00851999968290329
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.008139999583363533
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.004",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.007930000312626362
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.007550000213086605
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.005",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.005570000037550926
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.005189999938011169
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.006",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.004980000201612711
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.004600000102072954
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.007",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.004389999900013208
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.004009999800473452
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.008",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.003800000064074993
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.0034199999645352364
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.009",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.0032099999953061342
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.0028299998957663774
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.010",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.0026199999265372753
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.002240000059828162
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.011",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.00203000009059906
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.0016499999910593033
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.012",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.0014400000218302011
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.0010600000387057662
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.013",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.0008500000112690032
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        -0.00046999999904073775
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.014",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        -0.00026000000070780516
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.00011999999696854502
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.015",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.00033000000985339284
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.0007099999929778278
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.016",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.0009200000204145908
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.0013000000035390258
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.017",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.001509999972768128
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.0018899999558925629
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.018",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.002099999925121665
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.0024800000246614218
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.019",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.002689999993890524
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.0030700000934302807
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.020",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.003280000062659383
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.003659999929368496
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.021",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.003869999898597598
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.0042500002309679985
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.022",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.004459999967366457
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.004840000066906214
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.023",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.005049999803304672
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.005429999902844429
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.024",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.005640000104904175
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.006020000204443932
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.025",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.00622999994084239
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.006610000040382147
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.026",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.006819999776780605
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.007199999876320362
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.027",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.007410000078380108
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.007790000177919865
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.028",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.00800000037997961
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.008379999548196793
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.029",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.008589999750256538
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.008969999849796295
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.030",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.009180000051856041
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.009560000151395798
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.031",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -5.500000042957254e-05,
+        9.999999747378752e-05,
+        0.009770000353455544
+      ],
+      "max": [
+        -4.999999873689376e-06,
+        0.0038999998942017555,
+        0.0101500004529953
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.032",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.010289999656379223
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.009909999556839466
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.033",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.009700000286102295
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.009320000186562538
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.034",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.009109999984502792
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.008729999884963036
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.035",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.00851999968290329
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.008139999583363533
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.036",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.007930000312626362
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.007550000213086605
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.037",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.005570000037550926
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.005189999938011169
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.038",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.004980000201612711
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.004600000102072954
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.039",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.004389999900013208
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.004009999800473452
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.040",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.003800000064074993
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.0034199999645352364
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.041",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.0032099999953061342
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.0028299998957663774
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.042",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.0026199999265372753
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.002240000059828162
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.043",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.00203000009059906
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.0016499999910593033
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.044",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.0014400000218302011
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.0010600000387057662
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.045",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.0008500000112690032
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        -0.00046999999904073775
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.046",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        -0.00026000000070780516
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.00011999999696854502
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.047",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.00033000000985339284
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.0007099999929778278
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.048",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.0009200000204145908
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.0013000000035390258
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.049",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.001509999972768128
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.0018899999558925629
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.050",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.002099999925121665
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.0024800000246614218
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.051",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.002689999993890524
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.0030700000934302807
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.052",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.003280000062659383
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.003659999929368496
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.053",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.003869999898597598
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.0042500002309679985
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.054",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.004459999967366457
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.004840000066906214
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.055",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.005049999803304672
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.005429999902844429
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.056",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.005640000104904175
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.006020000204443932
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.057",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.00622999994084239
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.006610000040382147
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.058",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.006819999776780605
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.007199999876320362
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.059",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.007410000078380108
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.007790000177919865
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.060",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.00800000037997961
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.008379999548196793
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.061",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.008589999750256538
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.008969999849796295
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.062",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.009180000051856041
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.009560000151395798
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "M_key_gold_finger.063",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.000805000017862767,
+        9.999999747378752e-05,
+        0.009770000353455544
+      ],
+      "max": [
+        0.0008549999911338091,
+        0.0038999998942017555,
+        0.0101500004529953
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "controller",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.013000000268220901,
+        -0.006000000052154064
+      ],
+      "max": [
+        0.0017999999690800905,
+        0.027000000700354576,
+        0.006000000052154064
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "NAND_package_1",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.0364999994635582,
+        -0.009999999776482582
+      ],
+      "max": [
+        0.0017999999690800905,
+        0.05350000038743019,
+        0.006000000052154064
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "NAND_package_2",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.057999998331069946,
+        -0.00800000037997961
+      ],
+      "max": [
+        0.0017999999690800905,
+        0.07000000029802322,
+        0.00800000037997961
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "SMD_power_stage",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.009100000374019146,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.010900000110268593,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.001",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.012799999676644802,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.014600000344216824,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.002",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.016499999910593033,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.018300000578165054,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.003",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.02019999921321869,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.02199999988079071,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.004",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.023900000378489494,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.025699999183416367,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.005",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.02759999968111515,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.029400000348687172,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.006",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.031300000846385956,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.03310000151395798,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.007",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.03500000014901161,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.03680000081658363,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.008",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.03869999945163727,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.04050000011920929,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.009",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.042399998754262924,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.044199999421834946,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.010",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.04610000178217888,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.0478999987244606,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.011",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.049800001084804535,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.051600001752376556,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.012",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.05350000038743019,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.05530000105500221,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.013",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.05719999969005585,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.05900000035762787,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "SMD_power_stage.014",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007999999797903001,
+        0.0608999989926815,
+        0.007600000128149986
+      ],
+      "max": [
+        0.00139999995008111,
+        0.06270000338554382,
+        0.008999999612569809
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "printed_product_label",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0021699999924749136,
+        0.013500000350177288,
+        -0.010250000283122063
+      ],
+      "max": [
+        0.0022700000554323196,
+        0.07050000131130219,
+        0.010250000283122063
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "brand",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 2136,
+      "faces": 3180,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0022849994711577892,
+        0.028815697878599167,
+        0.0010421000188216567
+      ],
+      "max": [
+        0.002315000630915165,
+        0.05516880005598068,
+        0.0032121003605425358
+      ],
+      "materials": [
+        "white"
+      ]
+    },
+    {
+      "name": "capacity",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 1500,
+      "faces": 2222,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002284999703988433,
+        0.035182397812604904,
+        -0.004494400229305029
+      ],
+      "max": [
+        0.0023150003980845213,
+        0.0488240011036396,
+        -0.003374400082975626
+      ],
+      "materials": [
+        "red"
+      ]
+    },
+    {
+      "name": "format",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 1236,
+      "faces": 1838,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0022849999368190765,
+        0.039730001240968704,
+        -0.008386250585317612
+      ],
+      "max": [
+        0.0023150001652538776,
+        0.04432374984025955,
+        -0.0075112502090632915
+      ],
+      "materials": [
+        "silkscreen"
+      ]
+    },
+    {
+      "name": "annular_mount_plating",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 128,
+      "faces": 128,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -4.999999873689376e-05,
+        0.07374999672174454,
+        -0.002749999985098839
+      ],
+      "max": [
+        -9.999999747378752e-06,
+        0.07925000041723251,
+        0.002749999985098839
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "annular_mount_plating.001",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 128,
+      "faces": 128,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0008099999977275729,
+        0.07374999672174454,
+        -0.002749999985098839
+      ],
+      "max": [
+        0.0008500000112690032,
+        0.07925000041723251,
+        0.002749999985098839
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "SSD_small_format",
+      "parent": "ssd_990pro",
+      "hidden": false,
+      "vertices": 1034,
+      "faces": 1527,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0022849999368190765,
+        0.05798105150461197,
+        -0.0065830000676214695
+      ],
+      "max": [
+        0.0023150001652538776,
+        0.06406625360250473,
+        -0.005569899920374155
+      ],
+      "materials": [
+        "silkscreen"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

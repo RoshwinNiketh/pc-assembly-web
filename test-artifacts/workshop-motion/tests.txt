@@ -1,0 +1,41 @@
+
+> pc-assembly-web@0.1.0 test
+> node --import tsx --test scripts/*.test.mjs src/domain/*.test.ts
+
+✔ rejects archived and ambiguous selections (0.9566ms)
+✔ rejects missing products and count drift (0.2714ms)
+✔ rejects source paths outside the library and missing sources (4.191ms)
+✔ rejects corrupt GLB (0.2821ms)
+✔ web importer resolves the selected revision without overwriting an older revision (0.6467ms)
+✔ web importer rejects path traversal, foreign files, external URLs and mismatched IDs (0.1871ms)
+✔ all four researched presets pass cart checks (1.0347ms)
+✔ rejects mismatched sockets, memory, case, power and RM1 (0.1979ms)
+✔ every preset completes in Standard and Detailed modes (58.2761ms)
+✔ B550M board also completes in Standard and Detailed modes (11.5359ms)
+✔ wrong orientation refuses installation and counts once (0.4096ms)
+✔ closed retention and closed DIMM latches block detailed insertion (0.1905ms)
+✔ wrong cable type cannot become a valid connection (0.1711ms)
+✔ invalid saves cannot replace transforms or unknown assets (0.3541ms)
+✔ CPU commits only after the full visible sequence; repeated input cannot replace it (2.8493ms)
+✔ AM4 never invents a load plate; socket profiles exist for all four boards (1.9702ms)
+✔ clock completion and poses agree at 30, 60 and 144 FPS (8.7887ms)
+✔ pause, manual scrub, cancellation and export cannot install a half-seated CPU (0.4204ms)
+✔ partial retention blocks insertion and survives valid save/import (1.8895ms)
+✔ partial RAM latch does not unlock a previously secured CPU (0.6837ms)
+✔ missing mechanism and anchor bindings fail clearly (0.297ms)
+✔ v1 completed projects migrate and malformed v2 mechanism values are refused (1.3422ms)
+✔ all motherboard RAM latch variants and M.2 directions have usable bindings (1.6543ms)
+✔ every runtime GLB contains its declared anchors and moving nodes (81.2536ms)
+✔ v2 browser export is valid; missing fasteners and mismatched targets are refused (1.2705ms)
+✔ ASUS M.2 fastening is a quarter-turn Q-Latch rather than screw turns (0.658ms)
+✔ functional GLB rig copies retain declared moving nodes and file integrity (2.5411ms)
+✔ actual browser export validates and round-trips its completed assembly (2.7722ms)
+✔ rejects unknown cable, slot occupancy and mismatched saved cart (1.1684ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 595.7803

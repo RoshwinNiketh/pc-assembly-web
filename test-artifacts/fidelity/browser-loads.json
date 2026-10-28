@@ -1,0 +1,269 @@
+{
+  "browser": "Codex in-app browser (Chromium)",
+  "baseUrl": "http://127.0.0.1:5174/",
+  "models": [
+    {
+      "id": "mb_asus_b650a",
+      "measured": "45.40 \u00d7 310.59 \u00d7 248.12 mm",
+      "error": false,
+      "sha256": "0de3ef0dc0a03e5aead16504665fc740a2459719b5781a7f35ff25a9c7e15c4f",
+      "measuredMatchesExport": true,
+      "revision": "web_r004"
+    },
+    {
+      "id": "mb_msi_z790p",
+      "measured": "40.01 \u00d7 310.01 \u00d7 247.96 mm",
+      "error": false,
+      "sha256": "19ea56c29248167edd719b1acfc1b57ec7f24aa69e456833fd079560be8e0fd3",
+      "measuredMatchesExport": true,
+      "revision": "web_r004"
+    },
+    {
+      "id": "mb_gigabyte_b550m",
+      "measured": "39.64 \u00d7 246.94 \u00d7 247.63 mm",
+      "error": false,
+      "sha256": "44b56db87d344d9c1b3b99da74c0ee19ed11ef7c7c0ad7df3bcfaec1bc5d455d",
+      "measuredMatchesExport": true,
+      "revision": "web_r004"
+    },
+    {
+      "id": "mb_b550i_aorus",
+      "measured": "46.17 \u00d7 172.44 \u00d7 175.30 mm",
+      "error": false,
+      "sha256": "593feb94c100899ad48144e86ea409e8fc4a07fbd61ff84e1d52041372ce45c3",
+      "measuredMatchesExport": true,
+      "revision": "web_r004"
+    },
+    {
+      "id": "cpu_i5_14600k",
+      "measured": "4.28 \u00d7 45.00 \u00d7 37.50 mm",
+      "sha256": "ade0eb13a9e1a11f744528f031f8b9cc3e7675317b14bad4725dfd97714077f9",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cpu_i9_14900k",
+      "measured": "4.28 \u00d7 45.00 \u00d7 37.50 mm",
+      "sha256": "725ed8e2151eb4517ea24bc0310fbcaa601085884c13ae4dd8d7c362647c4fa7",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cpu_i5_14400",
+      "measured": "4.46 \u00d7 45.00 \u00d7 37.50 mm",
+      "sha256": "2fdc5987114c14515611b59765182b309a48cc61bcd1e3a2dc32e3d56b6cc200",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cpu_r5_5600x",
+      "measured": "6.34 \u00d7 40.00 \u00d7 40.00 mm",
+      "sha256": "abd97a7cd07eead7e34e1d2b1f0c4f14bed7da0752778a4e0665f0ebf548b29f",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cpu_r7_7800x3d",
+      "measured": "4.28 \u00d7 40.00 \u00d7 40.00 mm",
+      "sha256": "e8ec3c9fca187d405b8cd3a71cc60aa1878e803e30bef4f8f16a866abbb0fb89",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "ram_corsair_ddr5",
+      "measured": "44.00 \u00d7 135.00 \u00d7 8.12 mm",
+      "sha256": "b8ecdd04be96393c2cc0e46507d81ffa52fd37ef3c5a6821bc2d94edfc8fe5fa",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "ram_kingston_ddr4",
+      "measured": "34.10 \u00d7 133.35 \u00d7 7.32 mm",
+      "sha256": "7accb01974f6c40eb3fe30d7cf115e998dbd089d7a300ad15d7aec86c8ab8edb",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "ssd_990pro",
+      "measured": "2.49 \u00d7 22.00 \u00d7 80.00 mm",
+      "sha256": "b7fdf31973cbd36f8c402142f68d2d55c1321a5dcd3bbe1af71baaa7ec24ad8c",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "ssd_sn770",
+      "measured": "2.45 \u00d7 22.00 \u00d7 80.00 mm",
+      "sha256": "700a1d857fb633a8bea5a8f669b096b5a43fa531b9b563df8c75f88c5d297f05",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cooler_ax120",
+      "measured": "148.03 \u00d7 121.02 \u00d7 98.00 mm",
+      "sha256": "b143bb9adf6f5d03c145ac9c2595cf02e6bd7922d8f81c225b134228e8957000",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cooler_laminar",
+      "measured": "50.30 \u00d7 98.00 \u00d7 98.00 mm",
+      "sha256": "891f206718c0911d5e6526ed248dc69ba6b801e137965c2175d50b85e9eab9a0",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cooler_le520",
+      "measured": "52.35 \u00d7 87.00 \u00d7 98.00 mm",
+      "sha256": "26a5d5ff0f732ba33d2281244e1f2e6600ccbffd6bbf133eef7b1c25d6c684f0",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cooler_u12s_redux",
+      "measured": "158.00 \u00d7 125.00 \u00d7 92.65 mm",
+      "sha256": "0b05e20b439afc03ec9185eabeef5b23146f25241f79d0c47e0b00f2a49706fa",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "cooler_le520_radiator",
+      "measured": "121.00 \u00d7 53.64 \u00d7 292.00 mm",
+      "sha256": "81a814d7afefc4689962628a69a5303d4c486eb2a395f3d1df6de8c9b60bce27",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "gpu_rtx4070s",
+      "measured": "137.55 \u00d7 41.90 \u00d7 251.50 mm",
+      "sha256": "55892c6c34834b80c02e77813d07bb9c9a5bf62525cc7bc8371187c63e690e64",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "gpu_rtx4090",
+      "measured": "137.55 \u00d7 62.90 \u00d7 311.50 mm",
+      "sha256": "e98995769134e20a3d86b0e73291549f35081219af630efcfa57afa589c54930",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "gpu_rx7800xt",
+      "measured": "137.55 \u00d7 51.80 \u00d7 274.50 mm",
+      "sha256": "253dc3d797d596b152d5f4e276bc4d896edaaf487f24d16976710e7ecab0f296",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "psu_focus1000",
+      "measured": "150.17 \u00d7 88.34 \u00d7 140.57 mm",
+      "sha256": "a5d4b0ea78f5bf95f577db263e590a91dad99bc0cf8ac6e8caebbbcd3c95068e",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "psu_rm650e",
+      "measured": "150.83 \u00d7 87.63 \u00d7 140.57 mm",
+      "sha256": "cca5aaf5dc90c0cce7f289e4b27c1b3d3eb85f65a566b566c25801617fd06807",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "psu_rm850x",
+      "measured": "150.15 \u00d7 87.63 \u00d7 160.57 mm",
+      "sha256": "85227a8dedd8d89795117b053b4fb2eacf18ca02f1133ed1405817b13d91a72c",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "psu_sf750",
+      "measured": "125.15 \u00d7 63.50 \u00d7 101.71 mm",
+      "sha256": "8063894dff654d71035e2a77a6fdab1323e443aba272c31a1f618cacdd7e26d3",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "plug_atx24",
+      "measured": "26.23 \u00d7 10.87 \u00d7 50.15 mm",
+      "sha256": "7573a07f5cc7f2a85a0f15f8c413142516669b08e8870d91b35ac5cb15954df4",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "plug_eps8",
+      "measured": "26.07 \u00d7 10.87 \u00d7 16.55 mm",
+      "sha256": "8b102714f7fd3c8006ac59f7fb30b15314972617bd0be8b2155a949f31b77524",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "plug_pcie8",
+      "measured": "26.07 \u00d7 10.87 \u00d7 16.55 mm",
+      "sha256": "deac06b058c936af2abf238ed1d32c11c53257c1a8fad1c826a03cc41af503af",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "plug_gpu16",
+      "measured": "26.06 \u00d7 8.58 \u00d7 17.82 mm",
+      "sha256": "682814745e8e74398b0234baa3a21863ef189a9405409c9f083511528957d7fa",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "plug_fan4",
+      "measured": "26.03 \u00d7 4.34 \u00d7 10.51 mm",
+      "sha256": "9cd21ba9f059a868b1ecb8d6c1f7448920cc2747e46010b7c1737ff9f87dad8a",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "plug_front2",
+      "measured": "26.01 \u00d7 2.89 \u00d7 5.43 mm",
+      "sha256": "fd3b15de2b5d4ca9c49d13a739bd1de375621e9abee1d700c0e8809dfa605406",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "screw_m3",
+      "measured": "7.25 \u00d7 6.00 \u00d7 6.00 mm",
+      "sha256": "de80c9cd5874aba855cdf5373671b91aa59fa1cfb9cdd0311247f2ec1e1e4d82",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "paste_tool",
+      "measured": "87.00 \u00d7 16.00 \u00d7 16.00 mm",
+      "sha256": "85bf55e99b346f5ffb3472b7722155f7c6a32da82727885466aa62328929f8a1",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "case_lancool_216",
+      "measured": "235.00 \u00d7 491.70 \u00d7 481.40 mm",
+      "finalPanelRevision": true,
+      "sha256": "1674c560282bd6198915efd45c51abe0857ef4d29a6953d0289198a83f365c5c",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "case_nr200p",
+      "measured": "185.00 \u00d7 292.00 \u00d7 376.00 mm",
+      "finalPanelRevision": true,
+      "sha256": "62f6443ced41d487f33abf6407044230eb5801d531312495b8f98a04db0036d8",
+      "measuredMatchesExport": true
+    },
+    {
+      "id": "case_lancool_216_aio",
+      "measured": "235.00 \u00d7 491.70 \u00d7 481.40 mm",
+      "finalPanelRevision": true,
+      "sha256": "84d024dd52196d6fc99b81cf5555a34db759e32abdf0e27d2f41c2001f6d6b54",
+      "measuredMatchesExport": true
+    }
+  ],
+  "versionSwitchChecked": true,
+  "cameraViews": [
+    {
+      "name": "+X",
+      "selected": true
+    },
+    {
+      "name": "-X",
+      "selected": true
+    },
+    {
+      "name": "+Y",
+      "selected": true
+    },
+    {
+      "name": "-Y",
+      "selected": true
+    },
+    {
+      "name": "+Z",
+      "selected": true
+    },
+    {
+      "name": "-Z",
+      "selected": true
+    },
+    {
+      "name": "Oblique",
+      "selected": true
+    }
+  ],
+  "mouseOrbitChecked": true,
+  "mouseZoomChecked": true,
+  "consoleErrors": [],
+  "updatedAt": "2026-10-27T20:10:30.094Z",
+  "manualOrbitClearsPreset": true
+}

@@ -1,4 +1,4 @@
-import {Euler,Quaternion,Vector3} from 'three';
+import {Euler,Quaternion,Vector3,Matrix4} from 'three';
 import {getAsset,type Vec3} from '../assets/catalogue';
 import {categoryOf} from './assembly';
 import {targets,type Session,type Instance} from './types';
@@ -16,7 +16,15 @@ export function boardPose(s:Session):Pose{
 }
 export function targetPose(s:Session,id:string):Pose{
  const t=targets.find(t=>t.id===id)!;const box=s.items.find(i=>categoryOf(i)==='case')!;const board=s.items.find(i=>categoryOf(i)==='motherboard')!;
- if(t.parent==='board')return compose(boardPose(s),anchorPosition(board.productId,t.anchor),id==='ssd1'&&board.productId==='mb_b550i_aorus'?Q(0,Math.PI,0):new Quaternion());
+ if(t.parent==='board'){
+  const local=anchorPosition(board.productId,t.anchor);let rotation=new Quaternion();
+  if(t.category==='ssd'){
+   // The connector and standoff define direction; drive geometry extends along local -Z.
+   const end=anchorPosition(board.productId,'m2_screw_'+id.slice(-1));const x=new Vector3(id==='ssd1'&&board.productId==='mb_b550i_aorus'?-1:1,0,0);
+   const z=new Vector3(...local).sub(new Vector3(...end));z.x=0;z.normalize();const y=new Vector3().crossVectors(z,x).normalize();rotation.setFromRotationMatrix(new Matrix4().makeBasis(x,y,z));
+  }
+  return compose(boardPose(s),local,rotation);
+ }
  const p=id==='radiator'?([0,.438,-.005] as Vec3):anchorPosition(caseAssetId(s),t.anchor);
  return compose({position:box.position,rotation:new Quaternion()},p);
 }
@@ -27,7 +35,7 @@ export function itemPose(s:Session,i:Instance):Pose{
  if(cat==='motherboard')return boardPose(s);
  const target=targetPose(s,i.target!);let rotation=target.rotation;
  if(cat==='psu'&&caseAssetId(s)==='case_nr200p')rotation=rotation.clone().multiply(Q(0,0,Math.PI/2));
- const mate=cat==='gpu'?'pcie_mating':cat==='psu'?'mount_rear':cat==='cooler'?'cold_plate':cat==='radiator'?'mount_origin':'mating_surface';
+ const mate=cat==='gpu'?'pcie_mating':cat==='psu'?'mount_rear':cat==='cooler'?'cold_plate':cat==='radiator'?'mount_origin':cat==='ssd'?'connector_pivot':'mating_surface';
  const offset=new Vector3(...anchorPosition(i.productId,mate)).applyQuaternion(rotation);
  return{position:new Vector3(...target.position).sub(offset).toArray() as Vec3,rotation};
 }

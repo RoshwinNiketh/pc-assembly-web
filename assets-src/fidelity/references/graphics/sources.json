@@ -1,0 +1,14 @@
+{
+  "usage": "Inspection references only. Reviewer images are not baked into exported materials.",
+  "urls": {
+    "rx7800-back": "https://www.digitalcitizen.life/wp-content/uploads/2023/09/amd_radeon_rx_7800xt-8.png",
+    "rx7800-front": "https://www.digitalcitizen.life/wp-content/uploads/2023/09/amd_radeon_rx_7800xt-7.png",
+    "rx7800-ports": "https://www.digitalcitizen.life/wp-content/uploads/2023/09/amd_radeon_rx_7800xt-9.png"
+  },
+  "externalModel": {
+    "url": "https://sketchfab.com/3d-models/geforce-rtx-4090-founders-edition-d417c0b4c3bd475eb9669afcd14a2601",
+    "author": "Alexander Ershov / exela",
+    "licence": "CC BY-NC 4.0",
+    "status": "Official download opens login dialog. No account accessed, no file extracted from the viewer. Exact physical dimensions unverified."
+  }
+}

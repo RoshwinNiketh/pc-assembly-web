@@ -1,0 +1,1170 @@
+{
+  "id": "cpu_r7_7800x3d",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_r7_7800x3d_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r7_7800x3d_web_r002.blend",
+  "glbSha256": "e8ec3c9fca187d405b8cd3a71cc60aa1878e803e30bef4f8f16a866abbb0fb89",
+  "blendSha256": "5908792d3ad386050d35babf81ec3d1dd3191d025c3649101e59c7893d4ed717",
+  "dimensionsGltfMm": [
+    4.2800001792784315,
+    39.99999910593033,
+    39.99999910593033
+  ],
+  "meshObjects": 48,
+  "vertices": 24556,
+  "objects": [
+    {
+      "name": "CPU_edge_laminate_copper",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007450000266544521,
+        -0.019950000569224358,
+        -0.019700000062584877
+      ],
+      "max": [
+        0.0008149999775923789,
+        -0.01989000104367733,
+        0.019700000062584877
+      ],
+      "materials": [
+        "fidelity_exposed_copper"
+      ]
+    },
+    {
+      "name": "CPU_edge_laminate_copper.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007450000266544521,
+        0.01989000104367733,
+        -0.019700000062584877
+      ],
+      "max": [
+        0.0008149999775923789,
+        0.019950000569224358,
+        0.019700000062584877
+      ],
+      "materials": [
+        "fidelity_exposed_copper"
+      ]
+    },
+    {
+      "name": "CPU_edge_laminate_copper.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007450000266544521,
+        -0.019700000062584877,
+        -0.019950000569224358
+      ],
+      "max": [
+        0.0008149999775923789,
+        0.019700000062584877,
+        -0.01989000104367733
+      ],
+      "materials": [
+        "fidelity_exposed_copper"
+      ]
+    },
+    {
+      "name": "CPU_edge_laminate_copper.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0007450000266544521,
+        -0.019700000062584877,
+        0.01989000104367733
+      ],
+      "max": [
+        0.0008149999775923789,
+        0.019700000062584877,
+        0.019950000569224358
+      ],
+      "materials": [
+        "fidelity_exposed_copper"
+      ]
+    },
+    {
+      "name": "AM5_eight_foot_nickel_IHS",
+      "parent": null,
+      "hidden": false,
+      "vertices": 680,
+      "faces": 681,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001500000013038516,
+        -0.017999999225139618,
+        -0.017999999225139618
+      ],
+      "max": [
+        0.00430000014603138,
+        0.017999999225139618,
+        0.017999999225139618
+      ],
+      "materials": [
+        "fidelity_nickel_plated_copper"
+      ]
+    },
+    {
+      "name": "AM5_IHS_black_adhesive_skirt",
+      "parent": null,
+      "hidden": false,
+      "vertices": 58,
+      "faces": 31,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0013500000350177288,
+        -0.017729999497532845,
+        -0.017729999497532845
+      ],
+      "max": [
+        0.0015200000489130616,
+        0.017729999497532845,
+        0.017729999497532845
+      ],
+      "materials": [
+        "fidelity_black_adhesive"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.0050500002689659595,
+        0.015900002792477608
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.003950000274926424,
+        0.016500001773238182
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.0032500000670552254,
+        0.015900002792477608
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.00215000007301569,
+        0.016500001773238182
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.0014500000979751348,
+        0.015900002792477608
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.0003499999875202775,
+        0.016500001773238182
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.0003499999875202775,
+        0.015900002792477608
+      ],
+      "max": [
+        0.002075000200420618,
+        0.0014500000979751348,
+        0.016500001773238182
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.004",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.00215000007301569,
+        0.015900002792477608
+      ],
+      "max": [
+        0.002075000200420618,
+        0.0032500000670552254,
+        0.016500001773238182
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.005",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.003950000274926424,
+        0.015900002792477608
+      ],
+      "max": [
+        0.002075000200420618,
+        0.0050500002689659595,
+        0.016500001773238182
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.006",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.015650002285838127,
+        -0.004800000227987766
+      ],
+      "max": [
+        0.002075000200420618,
+        0.016750002279877663,
+        -0.004200000315904617
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.007",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.015650002285838127,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.002075000200420618,
+        0.016750002279877663,
+        -0.002400000113993883
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.008",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.015650002285838127,
+        -0.0012000000569969416
+      ],
+      "max": [
+        0.002075000200420618,
+        0.016750002279877663,
+        -0.0006000000284984708
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.009",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.015650002285838127,
+        0.0006000000284984708
+      ],
+      "max": [
+        0.002075000200420618,
+        0.016750002279877663,
+        0.0012000000569969416
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.010",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.015650002285838127,
+        0.002400000113993883
+      ],
+      "max": [
+        0.002075000200420618,
+        0.016750002279877663,
+        0.003000000026077032
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.011",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.015650002285838127,
+        0.004200000315904617
+      ],
+      "max": [
+        0.002075000200420618,
+        0.016750002279877663,
+        0.004800000227987766
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.012",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.0050500002689659595,
+        -0.016500001773238182
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.003950000274926424,
+        -0.015900002792477608
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.013",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.0032500000670552254,
+        -0.016500001773238182
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.00215000007301569,
+        -0.015900002792477608
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.014",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.0014500000979751348,
+        -0.016500001773238182
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.0003499999875202775,
+        -0.015900002792477608
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.015",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.0003499999875202775,
+        -0.016500001773238182
+      ],
+      "max": [
+        0.002075000200420618,
+        0.0014500000979751348,
+        -0.015900002792477608
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.016",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.00215000007301569,
+        -0.016500001773238182
+      ],
+      "max": [
+        0.002075000200420618,
+        0.0032500000670552254,
+        -0.015900002792477608
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.017",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        0.003950000274926424,
+        -0.016500001773238182
+      ],
+      "max": [
+        0.002075000200420618,
+        0.0050500002689659595,
+        -0.015900002792477608
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.018",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.016750002279877663,
+        -0.004800000227987766
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.015650002285838127,
+        -0.004200000315904617
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.019",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.016750002279877663,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.015650002285838127,
+        -0.002400000113993883
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.020",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.016750002279877663,
+        -0.0012000000569969416
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.015650002285838127,
+        -0.0006000000284984708
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.021",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.016750002279877663,
+        0.0006000000284984708
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.015650002285838127,
+        0.0012000000569969416
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.022",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.016750002279877663,
+        0.002400000113993883
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.015650002285838127,
+        0.003000000026077032
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "AM5_exposed_decoupling_capacitor.023",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0015250000869855285,
+        -0.016750002279877663,
+        0.004200000315904617
+      ],
+      "max": [
+        0.002075000200420618,
+        -0.015650002285838127,
+        0.004800000227987766
+      ],
+      "materials": [
+        "fidelity_ceramic_capacitor"
+      ]
+    },
+    {
+      "name": "cpu_substrate",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 196,
+      "faces": 176,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003499999875202775,
+        -0.019999999552965164,
+        -0.019999999552965164
+      ],
+      "max": [
+        0.001449999981559813,
+        0.019999999552965164,
+        0.019999999552965164
+      ],
+      "materials": [
+        "pcb_green",
+        "gold"
+      ]
+    },
+    {
+      "name": "AM5_contact_land_array_illustrative",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 19716,
+      "faces": 13144,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00023999999393709004,
+        -0.01704382710158825,
+        -0.017079999670386314
+      ],
+      "max": [
+        0.00031999999191612005,
+        0.01704382710158825,
+        0.017079999670386314
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "pin_one_triangle",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 6,
+      "faces": 5,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0014600000577047467,
+        -0.01899999938905239,
+        -0.01899999938905239
+      ],
+      "max": [
+        0.001509999972768128,
+        -0.01600000075995922,
+        -0.01600000075995922
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "cpu_brand",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 426,
+      "faces": 619,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999485611916,
+        -0.008416500873863697,
+        0.004100000020116568
+      ],
+      "max": [
+        0.004335000179708004,
+        0.008191500790417194,
+        0.006157999858260155
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "cpu_model",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 1218,
+      "faces": 1815,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999485611916,
+        -0.005101799964904785,
+        -0.0021798000670969486
+      ],
+      "max": [
+        0.004335000179708004,
+        0.0051083993166685104,
+        -0.0006397999241016805
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "identification",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 208,
+      "faces": 304,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999951273203,
+        -0.00146100006531924,
+        -0.007463500369340181
+      ],
+      "max": [
+        0.004334999714046717,
+        0.0013680000556632876,
+        -0.0064210002310574055
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.0031999999191612005,
+        -0.004399999976158142
+      ],
+      "max": [
+        0.00030499999411404133,
+        -0.0017999999690800905,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.001",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.000699999975040555,
+        -0.004399999976158142
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.000699999975040555,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.002",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        0.0017999999690800905,
+        -0.004399999976158142
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.0031999999191612005,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.003",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.0031999999191612005,
+        -0.0019000000320374966
+      ],
+      "max": [
+        0.00030499999411404133,
+        -0.0017999999690800905,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.004",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.000699999975040555,
+        -0.0019000000320374966
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.000699999975040555,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.005",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        0.0017999999690800905,
+        -0.0019000000320374966
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.0031999999191612005,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.006",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.0031999999191612005,
+        0.0006000000284984708
+      ],
+      "max": [
+        0.00030499999411404133,
+        -0.0017999999690800905,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.007",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.000699999975040555,
+        0.0006000000284984708
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.000699999975040555,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.008",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        0.0017999999690800905,
+        0.0006000000284984708
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.0031999999191612005,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.009",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.0031999999191612005,
+        0.003100000089034438
+      ],
+      "max": [
+        0.00030499999411404133,
+        -0.0017999999690800905,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.010",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        -0.000699999975040555,
+        0.003100000089034438
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.000699999975040555,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.011",
+      "parent": "cpu_r7_7800x3d",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        5.500000042957254e-05,
+        0.0017999999690800905,
+        0.003100000089034438
+      ],
+      "max": [
+        0.00030499999411404133,
+        0.0031999999191612005,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

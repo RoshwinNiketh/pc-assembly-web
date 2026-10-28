@@ -1,0 +1,792 @@
+[
+  {
+    "id": "cooler_ax120",
+    "sha256": "b143bb9adf6f5d03c145ac9c2595cf02e6bd7922d8f81c225b134228e8957000",
+    "blendSha256": "8ca8754d53fb1bc81894d03e79f18f8dd86c308c4d6a70ab8f13ddcc37e887c3",
+    "dimensionsMm": [
+      148.0325019074371,
+      121.01712822914124,
+      97.99999743700027
+    ],
+    "editableMeshDimensionsMm": [
+      148.0325019074371,
+      121.01712822914124,
+      97.99999743700027
+    ],
+    "anchors": 4,
+    "movingParts": 4,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cooler_laminar",
+    "sha256": "891f206718c0911d5e6526ed248dc69ba6b801e137965c2175d50b85e9eab9a0",
+    "blendSha256": "c5e8aec985ddfc311c0af23947b1f7cd2d015279f0c8e6520748646948ed4722",
+    "dimensionsMm": [
+      50.30000093393028,
+      97.99999743700027,
+      97.99999743700027
+    ],
+    "editableMeshDimensionsMm": [
+      50.30000093393028,
+      97.99999743700027,
+      97.99999743700027
+    ],
+    "anchors": 8,
+    "movingParts": 1,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cooler_le520",
+    "sha256": "26a5d5ff0f732ba33d2281244e1f2e6600ccbffd6bbf133eef7b1c25d6c684f0",
+    "blendSha256": "2c0055aba9dacf5826656860c2c79b90ab99798aff3d044bb5b83d25a32247bd",
+    "dimensionsMm": [
+      52.35250073019415,
+      87.00000122189522,
+      97.99999743700027
+    ],
+    "editableMeshDimensionsMm": [
+      52.35250073019415,
+      86.99999749660492,
+      97.99999743700027
+    ],
+    "anchors": 5,
+    "movingParts": 3,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cooler_u12s_redux",
+    "sha256": "0b05e20b439afc03ec9185eabeef5b23146f25241f79d0c47e0b00f2a49706fa",
+    "blendSha256": "86cea70ed848d0ad5b9597d0a4ef4e4f85369074beb85610afe3d5625b6ae816",
+    "dimensionsMm": [
+      158.00000727176666,
+      125.0,
+      92.65001490712166
+    ],
+    "editableMeshDimensionsMm": [
+      158.00000753403498,
+      125.0,
+      92.65001490712166
+    ],
+    "anchors": 4,
+    "movingParts": 4,
+    "embeddedImages": 0,
+    "assertions": [
+      "Three official CAD parts present; impeller attached to original rotor pivot"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cooler_le520_radiator",
+    "sha256": "81a814d7afefc4689962628a69a5303d4c486eb2a395f3d1df6de8c9b60bce27",
+    "blendSha256": "fcdca8970053c1424ba8052f9203c2f8df55f77c4f8f0f745e59ca8db45a3de4",
+    "dimensionsMm": [
+      121.0000030696392,
+      53.64000052213669,
+      291.9999957084656
+    ],
+    "editableMeshDimensionsMm": [
+      121.0000030696392,
+      53.64000052213669,
+      291.9999957084656
+    ],
+    "anchors": 4,
+    "movingParts": 2,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "gpu_rtx4070s",
+    "sha256": "55892c6c34834b80c02e77813d07bb9c9a5bf62525cc7bc8371187c63e690e64",
+    "blendSha256": "22cf3e871c5541768a01b3742c7fee44bc88b95d07566f5997192fab3ebcfb75",
+    "dimensionsMm": [
+      137.5499963760376,
+      41.90000146627426,
+      251.50000303983688
+    ],
+    "editableMeshDimensionsMm": [
+      137.5499963760376,
+      41.90000146627426,
+      251.50000303983688
+    ],
+    "anchors": 3,
+    "movingParts": 2,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "gpu_rtx4090",
+    "sha256": "e98995769134e20a3d86b0e73291549f35081219af630efcfa57afa589c54930",
+    "blendSha256": "59e5f73bdafcc8d094e6b5596e10cd61365b4fae54af024a097dfa97eb088bfc",
+    "dimensionsMm": [
+      137.5499963760376,
+      62.90000304579735,
+      311.5000054240227
+    ],
+    "editableMeshDimensionsMm": [
+      137.5499963760376,
+      62.90000304579735,
+      311.5000054240227
+    ],
+    "anchors": 3,
+    "movingParts": 2,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "gpu_rx7800xt",
+    "sha256": "253dc3d797d596b152d5f4e276bc4d896edaaf487f24d16976710e7ecab0f296",
+    "blendSha256": "046a328d4115a80e347cec0400d7ce452348261617c0d3c5bbe604e39f497de8",
+    "dimensionsMm": [
+      137.5499963760376,
+      51.80000141263008,
+      274.5000049471855
+    ],
+    "editableMeshDimensionsMm": [
+      137.5499963760376,
+      51.80000141263008,
+      274.5000049471855
+    ],
+    "anchors": 3,
+    "movingParts": 2,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "psu_focus1000",
+    "sha256": "a5d4b0ea78f5bf95f577db263e590a91dad99bc0cf8ac6e8caebbbcd3c95068e",
+    "blendSha256": "a70ade76bfeedae9d44c019e480a8d3fda29f7bc2512dec573611c65b9728954",
+    "dimensionsMm": [
+      150.1699984073639,
+      88.33999931812286,
+      140.56500047445297
+    ],
+    "editableMeshDimensionsMm": [
+      150.1699984073639,
+      88.33999931812286,
+      140.56500047445297
+    ],
+    "anchors": 14,
+    "movingParts": 1,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "psu_rm650e",
+    "sha256": "cca5aaf5dc90c0cce7f289e4b27c1b3d3eb85f65a566b566c25801617fd06807",
+    "blendSha256": "4bbf591548d7e163f459b760daf3b6ad015f34cf287df34315735636c1b81c23",
+    "dimensionsMm": [
+      150.83499997854233,
+      87.63282001018524,
+      140.56500047445297
+    ],
+    "editableMeshDimensionsMm": [
+      150.83499997854233,
+      87.63282001018524,
+      140.56500047445297
+    ],
+    "anchors": 15,
+    "movingParts": 1,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "psu_rm850x",
+    "sha256": "85227a8dedd8d89795117b053b4fb2eacf18ca02f1133ed1405817b13d91a72c",
+    "blendSha256": "7408553e74553baf5becda9a47d87806b087d1e77a5207b33c71c3abc70ce621",
+    "dimensionsMm": [
+      150.1450091600418,
+      87.63282001018524,
+      160.56504845619202
+    ],
+    "editableMeshDimensionsMm": [
+      150.1450017094612,
+      87.63282001018524,
+      160.56499630212784
+    ],
+    "anchors": 14,
+    "movingParts": 1,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "psu_sf750",
+    "sha256": "8063894dff654d71035e2a77a6fdab1323e443aba272c31a1f618cacdd7e26d3",
+    "blendSha256": "08dd982ae7006a42b6beb9f0e4b9272bbb1bc2a2d905d084e2998aa75e9ac328",
+    "dimensionsMm": [
+      125.15199184417725,
+      63.50000202655792,
+      101.70600190758705
+    ],
+    "editableMeshDimensionsMm": [
+      125.11999905109406,
+      63.50000202655792,
+      101.60000249743462
+    ],
+    "anchors": 7,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "plug_atx24",
+    "sha256": "7573a07f5cc7f2a85a0f15f8c413142516669b08e8870d91b35ac5cb15954df4",
+    "blendSha256": "0e267b3eec87d980be24e6c1aee5f1b0afb32ba6a6ea5f5caae18fd92073e951",
+    "dimensionsMm": [
+      26.226939633488655,
+      10.871638543903828,
+      50.147999078035355
+    ],
+    "editableMeshDimensionsMm": [
+      26.226939633488655,
+      10.871638543903828,
+      50.147999078035355
+    ],
+    "anchors": 1,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "plug_eps8",
+    "sha256": "8b102714f7fd3c8006ac59f7fb30b15314972617bd0be8b2155a949f31b77524",
+    "blendSha256": "f0c91bb90fb041d1e0fc9d19e7bf650f6d8715fc274b666a12cc95270f05e9d7",
+    "dimensionsMm": [
+      26.065411046147346,
+      10.871638543903828,
+      16.548000276088715
+    ],
+    "editableMeshDimensionsMm": [
+      26.065411046147346,
+      10.871638543903828,
+      16.548000276088715
+    ],
+    "anchors": 1,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "plug_pcie8",
+    "sha256": "deac06b058c936af2abf238ed1d32c11c53257c1a8fad1c826a03cc41af503af",
+    "blendSha256": "ef62f42ccf10e63ed8fa0658f46403157f1de0716991b38953e14c1b26e9268a",
+    "dimensionsMm": [
+      26.065411046147346,
+      10.871638543903828,
+      16.548000276088715
+    ],
+    "editableMeshDimensionsMm": [
+      26.065411046147346,
+      10.871638543903828,
+      16.548000276088715
+    ],
+    "anchors": 1,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "plug_gpu16",
+    "sha256": "682814745e8e74398b0234baa3a21863ef189a9405409c9f083511528957d7fa",
+    "blendSha256": "7052d550a304635e56209d55dac9caa3b007f3d70d86a9e1ccf90e31d354b307",
+    "dimensionsMm": [
+      26.061832904815674,
+      8.579639485105872,
+      17.820000648498535
+    ],
+    "editableMeshDimensionsMm": [
+      26.061832904815674,
+      8.579639485105872,
+      17.820000648498535
+    ],
+    "anchors": 1,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [
+      "Twelve power plus four sense cavities present"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "plug_fan4",
+    "sha256": "9cd21ba9f059a868b1ecb8d6c1f7448920cc2747e46010b7c1737ff9f87dad8a",
+    "blendSha256": "ca27f38bf37d74623a675bc1661474bfa99bc377a0ed33ce7e9368cac96d5689",
+    "dimensionsMm": [
+      26.026682928204536,
+      4.343800246715546,
+      10.507600381970406
+    ],
+    "editableMeshDimensionsMm": [
+      26.026682928204536,
+      4.343800246715546,
+      10.507600381970406
+    ],
+    "anchors": 1,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "plug_front2",
+    "sha256": "fd3b15de2b5d4ca9c49d13a739bd1de375621e9abee1d700c0e8809dfa605406",
+    "blendSha256": "c9c3cbf08fc21ab2080521047098b12e047961d541037c241746bf1cf050f447",
+    "dimensionsMm": [
+      26.008902117609978,
+      2.887600101530552,
+      5.427600350230932
+    ],
+    "editableMeshDimensionsMm": [
+      26.008902117609978,
+      2.887600101530552,
+      5.427600350230932
+    ],
+    "anchors": 1,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "screw_m3",
+    "sha256": "de80c9cd5874aba855cdf5373671b91aa59fa1cfb9cdd0311247f2ec1e1e4d82",
+    "blendSha256": "3187e56119e80f4458edfb1355fab512f27afb42e1b07b901653739e64d5471d",
+    "dimensionsMm": [
+      7.250000257045031,
+      6.000000052154064,
+      6.000000052154064
+    ],
+    "editableMeshDimensionsMm": [
+      7.250000257045031,
+      6.000000052154064,
+      6.000000052154064
+    ],
+    "anchors": 0,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "paste_tool",
+    "sha256": "85bf55e99b346f5ffb3472b7722155f7c6a32da82727885466aa62328929f8a1",
+    "blendSha256": "95f2c61f5e7c3116513d9216f10bc9c705eb64f492341a1c214182b38d61418f",
+    "dimensionsMm": [
+      87.00000494718552,
+      16.00000075995922,
+      16.00000075995922
+    ],
+    "editableMeshDimensionsMm": [
+      87.00000494718552,
+      16.00000075995922,
+      16.00000075995922
+    ],
+    "anchors": 0,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cpu_i5_14600k",
+    "sha256": "ade0eb13a9e1a11f744528f031f8b9cc3e7675317b14bad4725dfd97714077f9",
+    "blendSha256": "2a68f634c96c16120ba8f284f1a91f5e5e101d9baf8631b61dd3224baee42c2f",
+    "dimensionsMm": [
+      4.2800004594028,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "editableMeshDimensionsMm": [
+      4.2800001792784315,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cpu_i9_14900k",
+    "sha256": "725ed8e2151eb4517ea24bc0310fbcaa601085884c13ae4dd8d7c362647c4fa7",
+    "blendSha256": "2c2f4bba2b4d338cfb8ddf276e4a9935b03de86dcd439173ab3a905dfb860083",
+    "dimensionsMm": [
+      4.2800004594028,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "editableMeshDimensionsMm": [
+      4.2800001792784315,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cpu_i5_14400",
+    "sha256": "2fdc5987114c14515611b59765182b309a48cc61bcd1e3a2dc32e3d56b6cc200",
+    "blendSha256": "6063b72fc72b240963e1df8da5062cc19596ac827521cd2e653219f18cfb27f2",
+    "dimensionsMm": [
+      4.455000162124634,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "editableMeshDimensionsMm": [
+      4.454999882000266,
+      45.00000178813934,
+      37.50000149011612
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cpu_r5_5600x",
+    "sha256": "abd97a7cd07eead7e34e1d2b1f0c4f14bed7da0752778a4e0665f0ebf548b29f",
+    "blendSha256": "c86c66a4b4d6050f5c27c0925cb54ebcd76191b91c58d917d96a383125e223fe",
+    "dimensionsMm": [
+      6.335000274702907,
+      39.99999910593033,
+      39.99999910593033
+    ],
+    "editableMeshDimensionsMm": [
+      6.335000274702907,
+      39.99999910593033,
+      39.99999910593033
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "cpu_r7_7800x3d",
+    "sha256": "e8ec3c9fca187d405b8cd3a71cc60aa1878e803e30bef4f8f16a866abbb0fb89",
+    "blendSha256": "5908792d3ad386050d35babf81ec3d1dd3191d025c3649101e59c7893d4ed717",
+    "dimensionsMm": [
+      4.2800004594028,
+      39.99999910593033,
+      39.99999910593033
+    ],
+    "editableMeshDimensionsMm": [
+      4.2800001792784315,
+      39.99999910593033,
+      39.99999910593033
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "ram_corsair_ddr5",
+    "sha256": "b8ecdd04be96393c2cc0e46507d81ffa52fd37ef3c5a6821bc2d94edfc8fe5fa",
+    "blendSha256": "1f37cd8ce784a8de16fad90226bc9b1714d29966f72e62a587586ef5e24df87a",
+    "dimensionsMm": [
+      43.99999976158142,
+      135.00000536441803,
+      8.116000331938267
+    ],
+    "editableMeshDimensionsMm": [
+      43.99999976158142,
+      135.00000536441803,
+      8.10000067576766
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [
+      "RAM thickness no longer includes detached label geometry"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "ram_kingston_ddr4",
+    "sha256": "7accb01974f6c40eb3fe30d7cf115e998dbd089d7a300ad15d7aec86c8ab8edb",
+    "blendSha256": "154eeba31a5cb120cc739ee810e851cb0fd45929acfc0245f4a15b7414d060d8",
+    "dimensionsMm": [
+      34.1000035405159,
+      133.34999978542328,
+      7.316000061109662
+    ],
+    "editableMeshDimensionsMm": [
+      34.1000035405159,
+      133.34999978542328,
+      7.300000404939055
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [
+      "RAM thickness no longer includes detached label geometry"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "ssd_990pro",
+    "sha256": "b7fdf31973cbd36f8c402142f68d2d55c1321a5dcd3bbe1af71baaa7ec24ad8c",
+    "blendSha256": "a17bdf228440dc55d733656653779e5313d6fad74cdfb35e27ffd9464022ca6f",
+    "dimensionsMm": [
+      2.491000632289797,
+      21.99999988079071,
+      79.99999821186066
+    ],
+    "editableMeshDimensionsMm": [
+      2.477500631357543,
+      21.99999988079071,
+      79.99999821186066
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "ssd_sn770",
+    "sha256": "700a1d857fb633a8bea5a8f669b096b5a43fa531b9b563df8c75f88c5d297f05",
+    "blendSha256": "05467901a50f887f83a315a3817a473c65d5d6b1cc68aa233e53552c1f45d958",
+    "dimensionsMm": [
+      2.45000077484292,
+      21.99999988079071,
+      79.99999821186066
+    ],
+    "editableMeshDimensionsMm": [
+      2.450000542012276,
+      21.99999988079071,
+      79.99999821186066
+    ],
+    "anchors": 2,
+    "movingParts": 0,
+    "embeddedImages": 0,
+    "assertions": [],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "case_lancool_216",
+    "sha256": "1674c560282bd6198915efd45c51abe0857ef4d29a6953d0289198a83f365c5c",
+    "blendSha256": "c19789d0b8c21b6f0020386da5ffa258f33a8a788fea893e82da6f0d07607420",
+    "dimensionsMm": [
+      234.99999940395355,
+      491.6999936103821,
+      481.3999980688095
+    ],
+    "editableMeshDimensionsMm": [
+      234.99999940395355,
+      491.6999936103821,
+      481.3999980688095
+    ],
+    "anchors": 22,
+    "movingParts": 24,
+    "embeddedImages": 0,
+    "assertions": [
+      "Baseline case outer envelope retained within 0.2 mm",
+      "4 perforated sheets checked: zero non-manifold edges"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "case_nr200p",
+    "sha256": "62f6443ced41d487f33abf6407044230eb5801d531312495b8f98a04db0036d8",
+    "blendSha256": "294e2b2730f73c6bd5cc2b9320a433edffa98362b0f10a1b68663146de1f38d5",
+    "dimensionsMm": [
+      185.0000023841858,
+      291.9999957084656,
+      375.99998712539673
+    ],
+    "editableMeshDimensionsMm": [
+      185.0000023841858,
+      291.9999957084656,
+      375.99998712539673
+    ],
+    "anchors": 12,
+    "movingParts": 14,
+    "embeddedImages": 0,
+    "assertions": [
+      "Official 185 \u00d7 292 \u00d7 376 mm NR200P envelope verified",
+      "5 perforated sheets checked: zero non-manifold edges"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "case_lancool_216_aio",
+    "sha256": "84d024dd52196d6fc99b81cf5555a34db759e32abdf0e27d2f41c2001f6d6b54",
+    "blendSha256": "3d0d66b478c775111eaec8b424ad8ca3ca042e9887b2c56bc4e264826bbfc0c7",
+    "dimensionsMm": [
+      234.99999940395355,
+      491.6999936103821,
+      481.3999980688095
+    ],
+    "editableMeshDimensionsMm": [
+      234.99999940395355,
+      491.6999936103821,
+      481.3999980688095
+    ],
+    "anchors": 23,
+    "movingParts": 24,
+    "embeddedImages": 0,
+    "assertions": [
+      "Baseline case outer envelope retained within 0.2 mm",
+      "4 perforated sheets checked: zero non-manifold edges"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "mb_asus_b650a",
+    "sha256": "0de3ef0dc0a03e5aead16504665fc740a2459719b5781a7f35ff25a9c7e15c4f",
+    "blendSha256": "191e67188c199f397415454ebb52f1ffc26764119499337ab2b3b08fbb443808",
+    "dimensionsMm": [
+      45.400003204122186,
+      310.59443950653076,
+      248.12301248311996
+    ],
+    "editableMeshDimensionsMm": [
+      45.400003204122186,
+      310.59443950653076,
+      248.12301248311996
+    ],
+    "anchors": 34,
+    "movingParts": 12,
+    "embeddedImages": 3,
+    "assertions": [
+      "PCB envelope and rear USB aperture ray passed",
+      "Nominal Intel ATX connector/shield frame verified",
+      "USB3 headers: correct count, nineteen contacts and 2 mm pitch",
+      "ASUS raised caps no longer exceed PCB top edge"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "mb_msi_z790p",
+    "sha256": "19ea56c29248167edd719b1acfc1b57ec7f24aa69e456833fd079560be8e0fd3",
+    "blendSha256": "a004e79a75e6ef61054ebc253f0bb80df760126a0246d09ad369f0ffbcb16948",
+    "dimensionsMm": [
+      40.005998918786645,
+      310.0070506334305,
+      247.96300381422043
+    ],
+    "editableMeshDimensionsMm": [
+      40.005998918786645,
+      310.0070506334305,
+      247.96300381422043
+    ],
+    "anchors": 36,
+    "movingParts": 13,
+    "embeddedImages": 3,
+    "assertions": [
+      "PCB envelope and rear USB aperture ray passed",
+      "Nominal Intel ATX connector/shield frame verified",
+      "USB3 headers: correct count, nineteen contacts and 2 mm pitch"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "mb_b550i_aorus",
+    "sha256": "593feb94c100899ad48144e86ea409e8fc4a07fbd61ff84e1d52041372ce45c3",
+    "blendSha256": "adc8b13f46c4207a15d597dec59bc40d6d08e85562bf924cb0dc1e58b7429620",
+    "dimensionsMm": [
+      46.16999952122569,
+      172.43840545415878,
+      175.2978190779686
+    ],
+    "editableMeshDimensionsMm": [
+      46.16999952122569,
+      172.43840545415878,
+      175.2978190779686
+    ],
+    "anchors": 24,
+    "movingParts": 6,
+    "embeddedImages": 3,
+    "assertions": [
+      "PCB envelope and rear USB aperture ray passed",
+      "Nominal Intel ATX connector/shield frame verified",
+      "USB3 headers: correct count, nineteen contacts and 2 mm pitch"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  },
+  {
+    "id": "mb_gigabyte_b550m",
+    "sha256": "44b56db87d344d9c1b3b99da74c0ee19ed11ef7c7c0ad7df3bcfaec1bc5d455d",
+    "blendSha256": "2c572920529c569bc4dcf4b408b91f37de25bd7929226feedd8a7946e50b0665",
+    "dimensionsMm": [
+      39.635332534089684,
+      246.93840742111206,
+      247.6257011294365
+    ],
+    "editableMeshDimensionsMm": [
+      39.635332534089684,
+      246.93840742111206,
+      247.6257011294365
+    ],
+    "anchors": 31,
+    "movingParts": 11,
+    "embeddedImages": 3,
+    "assertions": [
+      "PCB envelope and rear USB aperture ray passed",
+      "Nominal Intel ATX connector/shield frame verified",
+      "USB3 headers: correct count, nineteen contacts and 2 mm pitch"
+    ],
+    "contractPass": true,
+    "visualFidelityApproved": false
+  }
+]

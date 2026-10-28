@@ -1,0 +1,473 @@
+{
+  "id": "plug_fan4",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_fan4_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_fan4_web_r002.blend",
+  "glbSha256": "9cd21ba9f059a868b1ecb8d6c1f7448920cc2747e46010b7c1737ff9f87dad8a",
+  "blendSha256": "ca27f38bf37d74623a675bc1661474bfa99bc377a0ed33ce7e9368cac96d5689",
+  "dimensionsGltfMm": [
+    26.026682928204536,
+    4.343800246715546,
+    10.507600381970406
+  ],
+  "meshObjects": 19,
+  "vertices": 776,
+  "objects": [
+    {
+      "name": "plug_fan4_terminal_0_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.0050038001500070095,
+        -0.0011938000097870827
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.0026161998976022005,
+        0.0011938000097870827
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_0_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.004210000392049551,
+        -0.0004000000189989805
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0034100001212209463,
+        0.0004000000189989805
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_0_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.004110000096261501,
+        -0.0003000000142492354
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0035100001841783524,
+        0.0003000000142492354
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_0_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017026683315634727,
+        -0.004394199699163437,
+        -0.0005842001410201192
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0029978095553815365,
+        0.0005842001410201192
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_1_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.002463799901306629,
+        -0.0011938000097870827
+      ],
+      "max": [
+        0.008999999612569809,
+        -7.619999814778566e-05,
+        0.0011938000097870827
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_1_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0016700000269338489,
+        -0.0004000000189989805
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0008700000471435487,
+        0.0004000000189989805
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_1_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0015699999639764428,
+        -0.0003000000142492354
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0009699999936856329,
+        0.0003000000142492354
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_1_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.01700890250504017,
+        -0.0018542001489549875,
+        -0.0005842001410201192
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0006096677388995886,
+        0.0005842001410201192
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_2_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        7.619999814778566e-05,
+        -0.0011938000097870827
+      ],
+      "max": [
+        0.008999999612569809,
+        0.002463799901306629,
+        0.0011938000097870827
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_2_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0008700000471435487,
+        -0.0004000000189989805
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0016700000269338489,
+        0.0004000000189989805
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_2_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0009699999936856329,
+        -0.0003000000142492354
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0015699999639764428,
+        0.0003000000142492354
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_2_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.01700890250504017,
+        0.0006096677388995886,
+        -0.0005842001410201192
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0018542001489549875,
+        0.0005842001410201192
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_3_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.0026161998976022005,
+        -0.0011938000097870827
+      ],
+      "max": [
+        0.008999999612569809,
+        0.0050038001500070095,
+        0.0011938000097870827
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_3_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0034100001212209463,
+        -0.0004000000189989805
+      ],
+      "max": [
+        0.00570000009611249,
+        0.004210000392049551,
+        0.0004000000189989805
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_3_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0035100001841783524,
+        -0.0003000000142492354
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.004110000096261501,
+        0.0003000000142492354
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_fan4_terminal_3_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017026683315634727,
+        0.0029978095553815365,
+        -0.0005842001410201192
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.004394200164824724,
+        0.0005842001410201192
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "PWM_polarisation_guide",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.006500000134110451,
+        -0.002940000034868717,
+        0.0015000002458691597
+      ],
+      "max": [
+        0.006500000134110451,
+        -0.002139999996870756,
+        0.0029000001959502697
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "PWM_polarisation_guide.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.006500000134110451,
+        0.002139999996870756,
+        0.0015000002458691597
+      ],
+      "max": [
+        0.006500000134110451,
+        0.002940000034868717,
+        0.0029000001959502697
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_fan4_closed_rear_shoulder",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.006599999964237213,
+        -0.005253800190985203,
+        -0.001443800050765276
+      ],
+      "max": [
+        -0.005400000140070915,
+        0.005253800190985203,
+        0.001443800050765276
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

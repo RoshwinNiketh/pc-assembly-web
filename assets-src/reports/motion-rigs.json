@@ -1,0 +1,4176 @@
+[
+  {
+    "id": "cooler_ax120",
+    "kind": "product",
+    "name": "cooler ax120",
+    "url": "/assets/models/motion/cooler_ax120_motion_r001.glb?v=0221e5c87ca2",
+    "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_ax120_motion_r001.glb",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_ax120_motion_r001.blend",
+    "sha256": "0221e5c87ca2ac4236477cfa280c734f029426a00748ee2b6e72d96d8d5babaf",
+    "bytes": 449596,
+    "dimensionsMm": [
+      148.00000190734863,
+      119.99999731779099,
+      97.99999743700027
+    ],
+    "anchors": [
+      {
+        "name": "mount_screw_-39",
+        "node": "anchor__mount_screw_-39",
+        "position_m": [
+          0.009999999776482582,
+          0,
+          -0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "mount_screw_39",
+        "node": "anchor__mount_screw_39",
+        "position_m": [
+          0.009999999776482582,
+          0,
+          0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cold_plate",
+        "node": "anchor__cold_plate",
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "fan_cable",
+        "node": "anchor__fan_cable",
+        "position_m": [
+          0.03400000184774399,
+          0.05400000140070915,
+          -0.03550000116229057
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      }
+    ],
+    "movingParts": [
+      {
+        "node": "TL_C12C_fan_blades_0",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          360
+        ],
+        "pivot_gltf_m": [
+          0.086,
+          0,
+          -0.0355
+        ]
+      },
+      {
+        "node": "mounting_lga1700",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "node": "mounting_am4",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "node": "mounting_am5",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "index": 0,
+        "name": "aluminium_fin_0",
+        "children": []
+      },
+      {
+        "index": 1,
+        "name": "anchor__cold_plate",
+        "children": []
+      },
+      {
+        "index": 2,
+        "name": "anchor__fan_cable",
+        "children": []
+      },
+      {
+        "index": 3,
+        "name": "anchor__mount_screw_39",
+        "children": []
+      },
+      {
+        "index": 4,
+        "name": "anchor__mount_screw_-39",
+        "children": []
+      },
+      {
+        "index": 5,
+        "name": "coldplate",
+        "children": []
+      },
+      {
+        "index": 6,
+        "name": "lga1700_fastener_driver_recess",
+        "children": []
+      },
+      {
+        "index": 7,
+        "name": "am4_fastener",
+        "children": []
+      },
+      {
+        "index": 8,
+        "name": "am4_fastener.001",
+        "children": []
+      },
+      {
+        "index": 9,
+        "name": "am4_fastener.002",
+        "children": []
+      },
+      {
+        "index": 10,
+        "name": "am4_fastener.003",
+        "children": []
+      },
+      {
+        "index": 11,
+        "name": "am4_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 12,
+        "name": "am4_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 13,
+        "name": "am4_spacer",
+        "children": []
+      },
+      {
+        "index": 14,
+        "name": "am4_spacer.001",
+        "children": []
+      },
+      {
+        "index": 15,
+        "name": "am4_spacer.002",
+        "children": []
+      },
+      {
+        "index": 16,
+        "name": "am4_spacer.003",
+        "children": []
+      },
+      {
+        "index": 17,
+        "name": "mounting_am4",
+        "children": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "index": 18,
+        "name": "am5_fastener",
+        "children": []
+      },
+      {
+        "index": 19,
+        "name": "am5_fastener.001",
+        "children": []
+      },
+      {
+        "index": 20,
+        "name": "am5_fastener.002",
+        "children": []
+      },
+      {
+        "index": 21,
+        "name": "am5_fastener.003",
+        "children": []
+      },
+      {
+        "index": 22,
+        "name": "am5_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 23,
+        "name": "am5_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 24,
+        "name": "am5_spacer",
+        "children": []
+      },
+      {
+        "index": 25,
+        "name": "am5_spacer.001",
+        "children": []
+      },
+      {
+        "index": 26,
+        "name": "am5_spacer.002",
+        "children": []
+      },
+      {
+        "index": 27,
+        "name": "am5_spacer.003",
+        "children": []
+      },
+      {
+        "index": 28,
+        "name": "mounting_am5",
+        "children": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "index": 29,
+        "name": "mounting_bridge",
+        "children": []
+      },
+      {
+        "index": 30,
+        "name": "lga1700_fastener",
+        "children": []
+      },
+      {
+        "index": 31,
+        "name": "lga1700_fastener.001",
+        "children": []
+      },
+      {
+        "index": 32,
+        "name": "lga1700_fastener.002",
+        "children": []
+      },
+      {
+        "index": 33,
+        "name": "lga1700_fastener.003",
+        "children": []
+      },
+      {
+        "index": 34,
+        "name": "lga1700_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 35,
+        "name": "lga1700_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 36,
+        "name": "lga1700_spacer",
+        "children": []
+      },
+      {
+        "index": 37,
+        "name": "lga1700_spacer.001",
+        "children": []
+      },
+      {
+        "index": 38,
+        "name": "lga1700_spacer.002",
+        "children": []
+      },
+      {
+        "index": 39,
+        "name": "lga1700_spacer.003",
+        "children": []
+      },
+      {
+        "index": 40,
+        "name": "mounting_lga1700",
+        "children": [
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      {
+        "index": 41,
+        "name": "cooler_ax120",
+        "children": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          17,
+          28,
+          29,
+          40
+        ]
+      },
+      {
+        "index": 42,
+        "name": "cooler_mount_screw",
+        "children": []
+      },
+      {
+        "index": 43,
+        "name": "motion_cooler_mount_screw_0",
+        "children": [
+          42
+        ]
+      },
+      {
+        "index": 44,
+        "name": "cooler_mount_screw.001",
+        "children": []
+      },
+      {
+        "index": 45,
+        "name": "motion_cooler_mount_screw_1",
+        "children": [
+          44
+        ]
+      },
+      {
+        "index": 46,
+        "name": "fan_corner_pad",
+        "children": []
+      },
+      {
+        "index": 47,
+        "name": "fan_corner_pad.001",
+        "children": []
+      },
+      {
+        "index": 48,
+        "name": "fan_corner_pad.002",
+        "children": []
+      },
+      {
+        "index": 49,
+        "name": "fan_corner_pad.003",
+        "children": []
+      },
+      {
+        "index": 50,
+        "name": "fan_square_frame",
+        "children": []
+      },
+      {
+        "index": 51,
+        "name": "TL_C12C_motor_hub",
+        "children": []
+      },
+      {
+        "index": 52,
+        "name": "TL_C12C_swept_blades",
+        "children": []
+      },
+      {
+        "index": 53,
+        "name": "TL_C12C_fan_blades_0",
+        "children": [
+          51,
+          52
+        ]
+      },
+      {
+        "index": 54,
+        "name": "TL_C12C_housing",
+        "children": []
+      },
+      {
+        "index": 55,
+        "name": "motion_service_fan",
+        "children": [
+          46,
+          47,
+          48,
+          49,
+          50,
+          53,
+          54
+        ]
+      },
+      {
+        "index": 56,
+        "name": "web_mount_bridge_support",
+        "children": []
+      }
+    ],
+    "animations": [],
+    "textures": 0,
+    "warnings": [
+      "Web geometry is educational, not tolerance-certified CAD."
+    ],
+    "frame": "glTF Y-up, metres; verify mating orientation",
+    "status": "WEB_REVIEW_CANDIDATE",
+    "revision": "motion_r001",
+    "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\cooler_ax120_v07_r002.glb",
+    "corrections": [
+      "Added supported captive-mount hardware. Platform brackets remain separate named groups; viewer selects one kit."
+    ],
+    "referenceUrl": "https://www.thermalright.com/product/assassin-x-120-refined-se/",
+    "missingNodes": [],
+    "blendSha256": "432e89f155a946622724b31c192865f014de48f3d360f14ad2eaa686fd3c9dc0",
+    "motionBindings": [
+      {
+        "node": "motion_cooler_mount_screw_0",
+        "kind": "screw",
+        "index": 0,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_cooler_mount_screw_1",
+        "kind": "screw",
+        "index": 1,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      }
+    ],
+    "m2Latches": [],
+    "serviceFanNode": "motion_service_fan",
+    "baselineSha256": "fbf57994018e7377cda564a32770c7744b7fafb659622110f97ff239ed738806"
+  },
+  {
+    "id": "cooler_laminar",
+    "kind": "product",
+    "name": "Intel Laminar RM1",
+    "url": "/assets/models/motion/cooler_laminar_motion_r001.glb?v=ef02c1695812",
+    "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_laminar_motion_r001.glb",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_laminar_motion_r001.blend",
+    "sha256": "ef02c16958122ac07676f2413c867b89aa3cc2b28cc2a19206d250ef263e1591",
+    "bytes": 254912,
+    "dimensionsMm": [
+      47.80000075697899,
+      97.99999743700027,
+      97.99999743700027
+    ],
+    "anchors": [
+      {
+        "name": "mount_screw_-39",
+        "node": "anchor__mount_screw_-39",
+        "position_m": [
+          0,
+          0,
+          0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "mount_screw_39",
+        "node": "anchor__mount_screw_39",
+        "position_m": [
+          0,
+          0,
+          -0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "pushpin_-39_-39",
+        "node": "anchor__pushpin_-39_-39",
+        "position_m": [
+          0,
+          -0.039000000804662704,
+          0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "pushpin_-39_39",
+        "node": "anchor__pushpin_-39_39",
+        "position_m": [
+          0,
+          -0.039000000804662704,
+          -0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "pushpin_39_-39",
+        "node": "anchor__pushpin_39_-39",
+        "position_m": [
+          0,
+          0.039000000804662704,
+          0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "pushpin_39_39",
+        "node": "anchor__pushpin_39_39",
+        "position_m": [
+          0,
+          0.039000000804662704,
+          -0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cold_plate",
+        "node": "anchor__cold_plate",
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "fan_cable",
+        "node": "anchor__fan_cable",
+        "position_m": [
+          0.03290000185370445,
+          0.05000000074505806,
+          -0.009999999776482582
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      }
+    ],
+    "movingParts": [
+      {
+        "node": "RM1_fan_blades_0",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          -360
+        ],
+        "pivot_gltf_m": [
+          0.036,
+          0,
+          0
+        ],
+        "translation_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "index": 0,
+        "name": "anchor__cold_plate",
+        "children": []
+      },
+      {
+        "index": 1,
+        "name": "anchor__fan_cable",
+        "children": []
+      },
+      {
+        "index": 2,
+        "name": "anchor__mount_screw_39",
+        "children": []
+      },
+      {
+        "index": 3,
+        "name": "anchor__mount_screw_-39",
+        "children": []
+      },
+      {
+        "index": 4,
+        "name": "anchor__pushpin_39_39",
+        "children": []
+      },
+      {
+        "index": 5,
+        "name": "anchor__pushpin_39_-39",
+        "children": []
+      },
+      {
+        "index": 6,
+        "name": "anchor__pushpin_-39_39",
+        "children": []
+      },
+      {
+        "index": 7,
+        "name": "anchor__pushpin_-39_-39",
+        "children": []
+      },
+      {
+        "index": 8,
+        "name": "cooler_mount_screw_driver_recess",
+        "children": []
+      },
+      {
+        "index": 9,
+        "name": "cooler_mounting_bridge",
+        "children": []
+      },
+      {
+        "index": 10,
+        "name": "copper_slug",
+        "children": []
+      },
+      {
+        "index": 11,
+        "name": "Intel_hub_badge",
+        "children": []
+      },
+      {
+        "index": 12,
+        "name": "pushpin_head",
+        "children": []
+      },
+      {
+        "index": 13,
+        "name": "motion_pushpin_head_0",
+        "children": [
+          12
+        ]
+      },
+      {
+        "index": 14,
+        "name": "pushpin_head.001",
+        "children": []
+      },
+      {
+        "index": 15,
+        "name": "motion_pushpin_head_1",
+        "children": [
+          14
+        ]
+      },
+      {
+        "index": 16,
+        "name": "pushpin_head.002",
+        "children": []
+      },
+      {
+        "index": 17,
+        "name": "motion_pushpin_head_2",
+        "children": [
+          16
+        ]
+      },
+      {
+        "index": 18,
+        "name": "pushpin_head.003",
+        "children": []
+      },
+      {
+        "index": 19,
+        "name": "motion_pushpin_head_3",
+        "children": [
+          18
+        ]
+      },
+      {
+        "index": 20,
+        "name": "RM1_blue_trim",
+        "children": []
+      },
+      {
+        "index": 21,
+        "name": "RM1_motor_hub",
+        "children": []
+      },
+      {
+        "index": 22,
+        "name": "RM1_swept_blades",
+        "children": []
+      },
+      {
+        "index": 23,
+        "name": "RM1_fan_blades_0",
+        "children": [
+          21,
+          22
+        ]
+      },
+      {
+        "index": 24,
+        "name": "cooler_laminar",
+        "children": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15,
+          17,
+          19,
+          20,
+          23
+        ]
+      },
+      {
+        "index": 25,
+        "name": "web_RM1_pushpin_arm",
+        "children": []
+      }
+    ],
+    "animations": [],
+    "textures": 0,
+    "warnings": [
+      "Heatpipe bends, fin pitch, bracket details estimated from product references.",
+      "RM1 100 x 100 x 47 mm is the manufacturer maximum envelope.",
+      "Cooler mounting offsets require platform-specific bracket variants; fit is not certified.",
+      "Web geometry is educational, not tolerance-certified CAD."
+    ],
+    "frame": "Z reflected; X outward, Y up, Z rearward; origins/dimensions preserved",
+    "status": "WEB_REVIEW_CANDIDATE",
+    "revision": "motion_r001",
+    "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\cooler_laminar_r003.glb",
+    "corrections": [
+      "Added connected push-pin support arms; RM1 is restricted to supported 65 W Intel CPUs and cannot be used with catalogue K CPUs."
+    ],
+    "referenceUrl": "https://www.intel.com/content/www/us/en/support/articles/000089190/processors/intel-core-processors.html",
+    "missingNodes": [],
+    "blendSha256": "2671f885a3dbedeb6b89da4700d2ded2166deb8601c732a899b149d94b9e7619",
+    "motionBindings": [
+      {
+        "node": "motion_pushpin_head_0",
+        "kind": "pushpin",
+        "index": 0,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_pushpin_head_1",
+        "kind": "pushpin",
+        "index": 1,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_pushpin_head_2",
+        "kind": "pushpin",
+        "index": 2,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_pushpin_head_3",
+        "kind": "pushpin",
+        "index": 3,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      }
+    ],
+    "m2Latches": [],
+    "serviceFanNode": null,
+    "baselineSha256": "efbe85bc99cadeda9204ac462cfc85e7e12da919ddea3d264ca2fb99c638ac4a"
+  },
+  {
+    "id": "cooler_le520",
+    "kind": "product",
+    "name": "cooler le520",
+    "url": "/assets/models/motion/cooler_le520_motion_r001.glb?v=a4344b480d8a",
+    "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_le520_motion_r001.glb",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_motion_r001.blend",
+    "sha256": "a4344b480d8a10652eff06009712e349b9bc6bef5f9d60547cf8b27cf539ea43",
+    "bytes": 223940,
+    "dimensionsMm": [
+      52.20000073313713,
+      87.00000122189522,
+      97.99999743700027
+    ],
+    "anchors": [
+      {
+        "name": "cold_plate",
+        "node": "anchor__cold_plate",
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "pump_cable",
+        "node": "anchor__pump_cable",
+        "position_m": [
+          0.012000000104308128,
+          0.03799999877810478,
+          -0.029999999329447746
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "fan_cable",
+        "node": "anchor__fan_cable",
+        "position_m": [
+          0.012000000104308128,
+          0.03799999877810478,
+          -0.029999999329447746
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "tube_0",
+        "node": "anchor__tube_0",
+        "position_m": [
+          0.052000001072883606,
+          -0.014000000432133675,
+          -0.039500001817941666
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "tube_1",
+        "node": "anchor__tube_1",
+        "position_m": [
+          0.052000001072883606,
+          0.014000000432133675,
+          -0.039500001817941666
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "mount_am4_fastener_0",
+        "node": "motion_am4_fastener_0",
+        "position_m": [
+          0.007999999448657036,
+          -0.027000000700354576,
+          -0.044999998062849045
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_am4_fastener_1",
+        "node": "motion_am4_fastener_1",
+        "position_m": [
+          0.007999999448657036,
+          -0.027000000700354576,
+          0.04500000178813934
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_am4_fastener_2",
+        "node": "motion_am4_fastener_2",
+        "position_m": [
+          0.007999999448657036,
+          0.027000000700354576,
+          -0.044999998062849045
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_am4_fastener_3",
+        "node": "motion_am4_fastener_3",
+        "position_m": [
+          0.007999999448657036,
+          0.027000000700354576,
+          0.04500000178813934
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_am5_fastener_0",
+        "node": "motion_am5_fastener_0",
+        "position_m": [
+          0.007999999448657036,
+          -0.027000000700354576,
+          -0.044999998062849045
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_am5_fastener_1",
+        "node": "motion_am5_fastener_1",
+        "position_m": [
+          0.007999999448657036,
+          -0.027000000700354576,
+          0.04500000178813934
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_am5_fastener_2",
+        "node": "motion_am5_fastener_2",
+        "position_m": [
+          0.007999999448657036,
+          0.027000000700354576,
+          -0.044999998062849045
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_am5_fastener_3",
+        "node": "motion_am5_fastener_3",
+        "position_m": [
+          0.007999999448657036,
+          0.027000000700354576,
+          0.04500000178813934
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_lga1700_fastener_0",
+        "node": "motion_lga1700_fastener_0",
+        "position_m": [
+          0.007999999448657036,
+          -0.038999997079372406,
+          -0.038999997079372406
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_lga1700_fastener_1",
+        "node": "motion_lga1700_fastener_1",
+        "position_m": [
+          0.007999999448657036,
+          -0.038999997079372406,
+          0.039000000804662704
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_lga1700_fastener_2",
+        "node": "motion_lga1700_fastener_2",
+        "position_m": [
+          0.007999999448657036,
+          0.039000000804662704,
+          -0.038999997079372406
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_lga1700_fastener_3",
+        "node": "motion_lga1700_fastener_3",
+        "position_m": [
+          0.007999999448657036,
+          0.039000000804662704,
+          0.039000000804662704
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      }
+    ],
+    "movingParts": [
+      {
+        "node": "mounting_lga1700",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "node": "mounting_am4",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "node": "mounting_am5",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "index": 0,
+        "name": "anchor__cold_plate",
+        "children": []
+      },
+      {
+        "index": 1,
+        "name": "anchor__fan_cable",
+        "children": []
+      },
+      {
+        "index": 2,
+        "name": "anchor__pump_cable",
+        "children": []
+      },
+      {
+        "index": 3,
+        "name": "anchor__tube_0",
+        "children": []
+      },
+      {
+        "index": 4,
+        "name": "anchor__tube_1",
+        "children": []
+      },
+      {
+        "index": 5,
+        "name": "copper_microchannel_coldplate",
+        "children": []
+      },
+      {
+        "index": 6,
+        "name": "LE520_ARGB_top",
+        "children": []
+      },
+      {
+        "index": 7,
+        "name": "LE520_rounded_pump_housing",
+        "children": []
+      },
+      {
+        "index": 8,
+        "name": "am4_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 9,
+        "name": "am4_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 10,
+        "name": "am4_spacer",
+        "children": []
+      },
+      {
+        "index": 11,
+        "name": "am4_spacer.001",
+        "children": []
+      },
+      {
+        "index": 12,
+        "name": "am4_spacer.002",
+        "children": []
+      },
+      {
+        "index": 13,
+        "name": "am4_spacer.003",
+        "children": []
+      },
+      {
+        "index": 14,
+        "name": "am4_fastener",
+        "children": []
+      },
+      {
+        "index": 15,
+        "name": "am4_fastener_driver_recess",
+        "children": []
+      },
+      {
+        "index": 16,
+        "name": "motion_am4_fastener_0",
+        "children": [
+          14,
+          15
+        ]
+      },
+      {
+        "index": 17,
+        "name": "am4_fastener.001",
+        "children": []
+      },
+      {
+        "index": 18,
+        "name": "am4_fastener_driver_recess.001",
+        "children": []
+      },
+      {
+        "index": 19,
+        "name": "motion_am4_fastener_1",
+        "children": [
+          17,
+          18
+        ]
+      },
+      {
+        "index": 20,
+        "name": "am4_fastener.002",
+        "children": []
+      },
+      {
+        "index": 21,
+        "name": "am4_fastener_driver_recess.002",
+        "children": []
+      },
+      {
+        "index": 22,
+        "name": "motion_am4_fastener_2",
+        "children": [
+          20,
+          21
+        ]
+      },
+      {
+        "index": 23,
+        "name": "am4_fastener.003",
+        "children": []
+      },
+      {
+        "index": 24,
+        "name": "am4_fastener_driver_recess.003",
+        "children": []
+      },
+      {
+        "index": 25,
+        "name": "motion_am4_fastener_3",
+        "children": [
+          23,
+          24
+        ]
+      },
+      {
+        "index": 26,
+        "name": "mounting_am4",
+        "children": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          16,
+          19,
+          22,
+          25
+        ]
+      },
+      {
+        "index": 27,
+        "name": "am5_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 28,
+        "name": "am5_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 29,
+        "name": "am5_spacer",
+        "children": []
+      },
+      {
+        "index": 30,
+        "name": "am5_spacer.001",
+        "children": []
+      },
+      {
+        "index": 31,
+        "name": "am5_spacer.002",
+        "children": []
+      },
+      {
+        "index": 32,
+        "name": "am5_spacer.003",
+        "children": []
+      },
+      {
+        "index": 33,
+        "name": "am5_fastener",
+        "children": []
+      },
+      {
+        "index": 34,
+        "name": "am5_fastener_driver_recess",
+        "children": []
+      },
+      {
+        "index": 35,
+        "name": "motion_am5_fastener_0",
+        "children": [
+          33,
+          34
+        ]
+      },
+      {
+        "index": 36,
+        "name": "am5_fastener.001",
+        "children": []
+      },
+      {
+        "index": 37,
+        "name": "am5_fastener_driver_recess.001",
+        "children": []
+      },
+      {
+        "index": 38,
+        "name": "motion_am5_fastener_1",
+        "children": [
+          36,
+          37
+        ]
+      },
+      {
+        "index": 39,
+        "name": "am5_fastener.002",
+        "children": []
+      },
+      {
+        "index": 40,
+        "name": "am5_fastener_driver_recess.002",
+        "children": []
+      },
+      {
+        "index": 41,
+        "name": "motion_am5_fastener_2",
+        "children": [
+          39,
+          40
+        ]
+      },
+      {
+        "index": 42,
+        "name": "am5_fastener.003",
+        "children": []
+      },
+      {
+        "index": 43,
+        "name": "am5_fastener_driver_recess.003",
+        "children": []
+      },
+      {
+        "index": 44,
+        "name": "motion_am5_fastener_3",
+        "children": [
+          42,
+          43
+        ]
+      },
+      {
+        "index": 45,
+        "name": "mounting_am5",
+        "children": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          35,
+          38,
+          41,
+          44
+        ]
+      },
+      {
+        "index": 46,
+        "name": "lga1700_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 47,
+        "name": "lga1700_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 48,
+        "name": "lga1700_spacer",
+        "children": []
+      },
+      {
+        "index": 49,
+        "name": "lga1700_spacer.001",
+        "children": []
+      },
+      {
+        "index": 50,
+        "name": "lga1700_spacer.002",
+        "children": []
+      },
+      {
+        "index": 51,
+        "name": "lga1700_spacer.003",
+        "children": []
+      },
+      {
+        "index": 52,
+        "name": "lga1700_fastener",
+        "children": []
+      },
+      {
+        "index": 53,
+        "name": "lga1700_fastener_driver_recess",
+        "children": []
+      },
+      {
+        "index": 54,
+        "name": "motion_lga1700_fastener_0",
+        "children": [
+          52,
+          53
+        ]
+      },
+      {
+        "index": 55,
+        "name": "lga1700_fastener.001",
+        "children": []
+      },
+      {
+        "index": 56,
+        "name": "lga1700_fastener_driver_recess.001",
+        "children": []
+      },
+      {
+        "index": 57,
+        "name": "motion_lga1700_fastener_1",
+        "children": [
+          55,
+          56
+        ]
+      },
+      {
+        "index": 58,
+        "name": "lga1700_fastener.002",
+        "children": []
+      },
+      {
+        "index": 59,
+        "name": "lga1700_fastener_driver_recess.002",
+        "children": []
+      },
+      {
+        "index": 60,
+        "name": "motion_lga1700_fastener_2",
+        "children": [
+          58,
+          59
+        ]
+      },
+      {
+        "index": 61,
+        "name": "lga1700_fastener.003",
+        "children": []
+      },
+      {
+        "index": 62,
+        "name": "lga1700_fastener_driver_recess.003",
+        "children": []
+      },
+      {
+        "index": 63,
+        "name": "motion_lga1700_fastener_3",
+        "children": [
+          61,
+          62
+        ]
+      },
+      {
+        "index": 64,
+        "name": "mounting_lga1700",
+        "children": [
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          54,
+          57,
+          60,
+          63
+        ]
+      },
+      {
+        "index": 65,
+        "name": "pump_top_inset",
+        "children": []
+      },
+      {
+        "index": 66,
+        "name": "cooler_le520",
+        "children": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          26,
+          45,
+          64,
+          65
+        ]
+      },
+      {
+        "index": 67,
+        "name": "web_mount_bridge_support",
+        "children": []
+      }
+    ],
+    "animations": [],
+    "textures": 0,
+    "warnings": [
+      "Web geometry is educational, not tolerance-certified CAD."
+    ],
+    "frame": "glTF Y-up, metres; verify mating orientation",
+    "status": "WEB_REVIEW_CANDIDATE",
+    "revision": "motion_r001",
+    "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\cooler_le520_v07_r002.glb",
+    "corrections": [
+      "Added supported captive-mount hardware. Platform brackets remain separate named groups; viewer selects one kit."
+    ],
+    "referenceUrl": "https://www.deepcool.com/products/Cooling/cpuliquidcoolers/LE520-240mm-Liquid-CPU-Cooler-1851-1700-AM5/2024/16608.shtml",
+    "missingNodes": [],
+    "blendSha256": "2339f0c853c62acaf12a4832e9abbe29e514dd45211a8fa07d3aac56fc8a95e2",
+    "motionBindings": [
+      {
+        "node": "motion_am4_fastener_0",
+        "kind": "screw",
+        "index": 0,
+        "kit": "am4",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_am4_fastener_1",
+        "kind": "screw",
+        "index": 1,
+        "kit": "am4",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_am4_fastener_2",
+        "kind": "screw",
+        "index": 2,
+        "kit": "am4",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_am4_fastener_3",
+        "kind": "screw",
+        "index": 3,
+        "kit": "am4",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_am5_fastener_0",
+        "kind": "screw",
+        "index": 0,
+        "kit": "am5",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_am5_fastener_1",
+        "kind": "screw",
+        "index": 1,
+        "kit": "am5",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_am5_fastener_2",
+        "kind": "screw",
+        "index": 2,
+        "kit": "am5",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_am5_fastener_3",
+        "kind": "screw",
+        "index": 3,
+        "kit": "am5",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_lga1700_fastener_0",
+        "kind": "screw",
+        "index": 0,
+        "kit": "lga1700",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_lga1700_fastener_1",
+        "kind": "screw",
+        "index": 1,
+        "kit": "lga1700",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_lga1700_fastener_2",
+        "kind": "screw",
+        "index": 2,
+        "kit": "lga1700",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_lga1700_fastener_3",
+        "kind": "screw",
+        "index": 3,
+        "kit": "lga1700",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      }
+    ],
+    "m2Latches": [],
+    "serviceFanNode": null,
+    "baselineSha256": "fb77ee13f0b713bed998da12cee57e5c3991f883899fd319cc7da50e7088385a"
+  },
+  {
+    "id": "cooler_u12s_redux",
+    "kind": "product",
+    "name": "cooler u12s redux",
+    "url": "/assets/models/motion/cooler_u12s_redux_motion_r001.glb?v=f8a9d9272a93",
+    "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_u12s_redux_motion_r001.glb",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_u12s_redux_motion_r001.blend",
+    "sha256": "f8a9d9272a93a7c3db72fe7f546a894e302b786dc8b6c4a757c49c5878379efb",
+    "bytes": 456768,
+    "dimensionsMm": [
+      158.00000727176666,
+      125,
+      93.55000033974648
+    ],
+    "anchors": [
+      {
+        "name": "mount_screw_-39",
+        "node": "anchor__mount_screw_-39",
+        "position_m": [
+          0.009999999776482582,
+          0,
+          -0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "mount_screw_39",
+        "node": "anchor__mount_screw_39",
+        "position_m": [
+          0.009999999776482582,
+          0,
+          0.039000000804662704
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cold_plate",
+        "node": "anchor__cold_plate",
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "fan_cable",
+        "node": "anchor__fan_cable",
+        "position_m": [
+          0.04399999976158142,
+          0.05400000140070915,
+          -0.03500000014901161
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      }
+    ],
+    "movingParts": [
+      {
+        "node": "NF_P12_redux_1700_fan_blades_0",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          360
+        ],
+        "pivot_gltf_m": [
+          0.096,
+          0,
+          -0.035
+        ]
+      },
+      {
+        "node": "mounting_lga1700",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "node": "mounting_am4",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "node": "mounting_am5",
+        "axis_gltf": "X",
+        "range_degrees": [
+          0,
+          0
+        ],
+        "pivot_gltf_m": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "index": 0,
+        "name": "aluminium_fin_0",
+        "children": []
+      },
+      {
+        "index": 1,
+        "name": "anchor__cold_plate",
+        "children": []
+      },
+      {
+        "index": 2,
+        "name": "anchor__fan_cable",
+        "children": []
+      },
+      {
+        "index": 3,
+        "name": "anchor__mount_screw_39",
+        "children": []
+      },
+      {
+        "index": 4,
+        "name": "anchor__mount_screw_-39",
+        "children": []
+      },
+      {
+        "index": 5,
+        "name": "coldplate",
+        "children": []
+      },
+      {
+        "index": 6,
+        "name": "lga1700_fastener_driver_recess",
+        "children": []
+      },
+      {
+        "index": 7,
+        "name": "am4_fastener",
+        "children": []
+      },
+      {
+        "index": 8,
+        "name": "am4_fastener.001",
+        "children": []
+      },
+      {
+        "index": 9,
+        "name": "am4_fastener.002",
+        "children": []
+      },
+      {
+        "index": 10,
+        "name": "am4_fastener.003",
+        "children": []
+      },
+      {
+        "index": 11,
+        "name": "am4_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 12,
+        "name": "am4_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 13,
+        "name": "am4_spacer",
+        "children": []
+      },
+      {
+        "index": 14,
+        "name": "am4_spacer.001",
+        "children": []
+      },
+      {
+        "index": 15,
+        "name": "am4_spacer.002",
+        "children": []
+      },
+      {
+        "index": 16,
+        "name": "am4_spacer.003",
+        "children": []
+      },
+      {
+        "index": 17,
+        "name": "mounting_am4",
+        "children": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "index": 18,
+        "name": "am5_fastener",
+        "children": []
+      },
+      {
+        "index": 19,
+        "name": "am5_fastener.001",
+        "children": []
+      },
+      {
+        "index": 20,
+        "name": "am5_fastener.002",
+        "children": []
+      },
+      {
+        "index": 21,
+        "name": "am5_fastener.003",
+        "children": []
+      },
+      {
+        "index": 22,
+        "name": "am5_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 23,
+        "name": "am5_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 24,
+        "name": "am5_spacer",
+        "children": []
+      },
+      {
+        "index": 25,
+        "name": "am5_spacer.001",
+        "children": []
+      },
+      {
+        "index": 26,
+        "name": "am5_spacer.002",
+        "children": []
+      },
+      {
+        "index": 27,
+        "name": "am5_spacer.003",
+        "children": []
+      },
+      {
+        "index": 28,
+        "name": "mounting_am5",
+        "children": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "index": 29,
+        "name": "mounting_bridge",
+        "children": []
+      },
+      {
+        "index": 30,
+        "name": "lga1700_fastener",
+        "children": []
+      },
+      {
+        "index": 31,
+        "name": "lga1700_fastener.001",
+        "children": []
+      },
+      {
+        "index": 32,
+        "name": "lga1700_fastener.002",
+        "children": []
+      },
+      {
+        "index": 33,
+        "name": "lga1700_fastener.003",
+        "children": []
+      },
+      {
+        "index": 34,
+        "name": "lga1700_mounting_bar",
+        "children": []
+      },
+      {
+        "index": 35,
+        "name": "lga1700_mounting_bar.001",
+        "children": []
+      },
+      {
+        "index": 36,
+        "name": "lga1700_spacer",
+        "children": []
+      },
+      {
+        "index": 37,
+        "name": "lga1700_spacer.001",
+        "children": []
+      },
+      {
+        "index": 38,
+        "name": "lga1700_spacer.002",
+        "children": []
+      },
+      {
+        "index": 39,
+        "name": "lga1700_spacer.003",
+        "children": []
+      },
+      {
+        "index": 40,
+        "name": "mounting_lga1700",
+        "children": [
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      {
+        "index": 41,
+        "name": "cooler_u12s_redux",
+        "children": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          17,
+          28,
+          29,
+          40
+        ]
+      },
+      {
+        "index": 42,
+        "name": "cooler_mount_screw",
+        "children": []
+      },
+      {
+        "index": 43,
+        "name": "motion_cooler_mount_screw_0",
+        "children": [
+          42
+        ]
+      },
+      {
+        "index": 44,
+        "name": "cooler_mount_screw.001",
+        "children": []
+      },
+      {
+        "index": 45,
+        "name": "motion_cooler_mount_screw_1",
+        "children": [
+          44
+        ]
+      },
+      {
+        "index": 46,
+        "name": "fan_corner_pad",
+        "children": []
+      },
+      {
+        "index": 47,
+        "name": "fan_corner_pad.001",
+        "children": []
+      },
+      {
+        "index": 48,
+        "name": "fan_corner_pad.002",
+        "children": []
+      },
+      {
+        "index": 49,
+        "name": "fan_corner_pad.003",
+        "children": []
+      },
+      {
+        "index": 50,
+        "name": "fan_square_frame",
+        "children": []
+      },
+      {
+        "index": 51,
+        "name": "NF_P12_redux_1700_motor_hub",
+        "children": []
+      },
+      {
+        "index": 52,
+        "name": "NF_P12_redux_1700_swept_blades",
+        "children": []
+      },
+      {
+        "index": 53,
+        "name": "NF_P12_redux_1700_fan_blades_0",
+        "children": [
+          51,
+          52
+        ]
+      },
+      {
+        "index": 54,
+        "name": "NF_P12_redux_1700_housing",
+        "children": []
+      },
+      {
+        "index": 55,
+        "name": "motion_service_fan",
+        "children": [
+          46,
+          47,
+          48,
+          49,
+          50,
+          53,
+          54
+        ]
+      },
+      {
+        "index": 56,
+        "name": "web_mount_bridge_support",
+        "children": []
+      }
+    ],
+    "animations": [],
+    "textures": 0,
+    "warnings": [
+      "Web geometry is educational, not tolerance-certified CAD."
+    ],
+    "frame": "glTF Y-up, metres; verify mating orientation",
+    "status": "WEB_REVIEW_CANDIDATE",
+    "revision": "motion_r001",
+    "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\cooler_u12s_redux_v07_r002.glb",
+    "corrections": [
+      "Corrected AMD bracket axis; 71 mm body/fan depth is distinct from the optional mounting-kit envelope.",
+      "Added supported captive-mount hardware. Platform brackets remain separate named groups; viewer selects one kit."
+    ],
+    "referenceUrl": "https://www.noctua.at/en/products/nh-u12s-redux/specifications",
+    "missingNodes": [],
+    "blendSha256": "d2f61287ddcd76dcbe44750305d5a3e6610f81e5659638a1a4adc3bf9624044b",
+    "motionBindings": [
+      {
+        "node": "motion_cooler_mount_screw_0",
+        "kind": "screw",
+        "index": 0,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_cooler_mount_screw_1",
+        "kind": "screw",
+        "index": 1,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      }
+    ],
+    "m2Latches": [],
+    "serviceFanNode": "motion_service_fan",
+    "baselineSha256": "c4ef9cc844cbe1c679dec2e632a1a16e117471f3e2fb61738865bc4d02cf93a0"
+  },
+  {
+    "id": "mb_asus_b650a",
+    "kind": "product",
+    "name": "ASUS ROG STRIX B650-A GAMING WIFI",
+    "url": "/assets/models/motion/mb_asus_b650a_motion_r001.glb?v=5700e706222f",
+    "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_asus_b650a_motion_r001.glb",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_asus_b650a_motion_r001.blend",
+    "sha256": "5700e706222f91e9a31c4cb7a41b6bb9d8436b912a76fe5f03906e6ba9957043",
+    "bytes": 7902996,
+    "dimensionsMm": [
+      48.64999861456454,
+      321.44440710544586,
+      270.4565227031708
+    ],
+    "anchors": [
+      {
+        "name": "board_screw_0",
+        "node": "anchor__board_screw_0",
+        "position_m": [
+          0.001,
+          0.1487033195020747,
+          0.09052966466036114
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "board_screw_1",
+        "node": "anchor__board_screw_1",
+        "position_m": [
+          0.001,
+          0.1487033195020747,
+          -0.04269475494411006
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "board_screw_2",
+        "node": "anchor__board_screw_2",
+        "position_m": [
+          0.001,
+          0.1487033195020747,
+          -0.11570593293207222
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "board_screw_3",
+        "node": "anchor__board_screw_3",
+        "position_m": [
+          0.001,
+          -0.01117911479944675,
+          0.11276870163370593
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "board_screw_4",
+        "node": "anchor__board_screw_4",
+        "position_m": [
+          0.001,
+          -0.01117911479944675,
+          -0.043114359415305246
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "board_screw_5",
+        "node": "anchor__board_screw_5",
+        "position_m": [
+          0.001,
+          -0.01117911479944675,
+          -0.11570593293207222
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "board_screw_6",
+        "node": "anchor__board_screw_6",
+        "position_m": [
+          0.001,
+          -0.1354149377593361,
+          0.11276870163370593
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "board_screw_7",
+        "node": "anchor__board_screw_7",
+        "position_m": [
+          0.001,
+          -0.1354149377593361,
+          -0.043114359415305246
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "board_screw_8",
+        "node": "anchor__board_screw_8",
+        "position_m": [
+          0.001,
+          -0.1354149377593361,
+          -0.11570593293207222
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "motherboard_mount",
+        "node": "anchor__motherboard_mount",
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "confidence": "documented_PCB_envelope_center",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cooler_mount_0",
+        "node": "anchor__cooler_mount_0",
+        "position_m": [
+          0.001,
+          0.10701244813278007,
+          0.021650042992261406
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cooler_mount_1",
+        "node": "anchor__cooler_mount_1",
+        "position_m": [
+          0.001,
+          0.10701244813278007,
+          -0.03234995700773859
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cooler_mount_2",
+        "node": "anchor__cooler_mount_2",
+        "position_m": [
+          0.001,
+          0.017012448132780095,
+          0.021650042992261406
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cooler_mount_3",
+        "node": "anchor__cooler_mount_3",
+        "position_m": [
+          0.001,
+          0.017012448132780095,
+          -0.03234995700773859
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cpu_install",
+        "node": "anchor__cpu_install",
+        "position_m": [
+          0.0047,
+          0.06201244813278008,
+          -0.005349957007738595
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "cooler_contact",
+        "node": "anchor__cooler_contact",
+        "position_m": [
+          0.008,
+          0.06201244813278008,
+          -0.005349957007738595
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "ram_A1",
+        "node": "anchor__ram_A1",
+        "position_m": [
+          0.0068,
+          0.05905947441217151,
+          -0.059688736027515066
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "ram_A2",
+        "node": "anchor__ram_A2",
+        "position_m": [
+          0.0068,
+          0.05905947441217151,
+          -0.06829062768701635
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "ram_B1",
+        "node": "anchor__ram_B1",
+        "position_m": [
+          0.0068,
+          0.05905947441217151,
+          -0.07647291487532246
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "ram_B2",
+        "node": "anchor__ram_B2",
+        "position_m": [
+          0.0068,
+          0.05905947441217151,
+          -0.08507480653482373
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "gpu_install",
+        "node": "anchor__gpu_install",
+        "position_m": [
+          0.007,
+          -0.030162517289073293,
+          0.06582975064488392
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "atx_power",
+        "node": "anchor__atx_power",
+        "position_m": [
+          0.011,
+          0.06095781466113417,
+          -0.11528632846087704
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "eps_power",
+        "node": "anchor__eps_power",
+        "position_m": [
+          0.011,
+          0.1487033195020747,
+          0.06472398968185726
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "eps_power_1",
+        "node": "anchor__eps_power_1",
+        "position_m": [
+          0.011,
+          0.1487033195020747,
+          0.07961994840928632
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "fan_header_0",
+        "node": "anchor__fan_header_0",
+        "position_m": [
+          0.0078,
+          0.1432192254495159,
+          -0.08213757523645743
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "fan_header_1",
+        "node": "anchor__fan_header_1",
+        "position_m": [
+          0.0078,
+          0.1432192254495159,
+          -0.09388650042992262
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "fan_header_2",
+        "node": "anchor__fan_header_2",
+        "position_m": [
+          0.0078,
+          0.02974066390041493,
+          -0.1022785898538263
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "front_panel",
+        "node": "anchor__front_panel",
+        "position_m": [
+          0.0078,
+          -0.14680497925311203,
+          -0.09598452278589854
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "m2_install_0",
+        "node": "anchor__m2_install_0",
+        "position_m": [
+          0.003,
+          -0.011600968188105099,
+          -0.048988822012037844
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "m2_screw_0",
+        "node": "anchor__m2_screw_0",
+        "position_m": [
+          0.003,
+          -0.011600968188105099,
+          0.030945829750644877
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "m2_install_1",
+        "node": "anchor__m2_install_1",
+        "position_m": [
+          0.003,
+          -0.07403526970954358,
+          -0.03514187446259675
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "m2_screw_1",
+        "node": "anchor__m2_screw_1",
+        "position_m": [
+          0.003,
+          -0.07403526970954358,
+          0.04500257953568358
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "m2_install_2",
+        "node": "anchor__m2_install_2",
+        "position_m": [
+          0.003,
+          -0.11200207468879671,
+          -0.10563542562338779
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "m2_screw_2",
+        "node": "anchor__m2_screw_2",
+        "position_m": [
+          0.003,
+          -0.11200207468879671,
+          -0.025490971625107477
+        ],
+        "confidence": "photo_calibrated_layout_height_estimated",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      }
+    ],
+    "movingParts": [
+      {
+        "node": "cpu_load_plate_pivot",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          100
+        ],
+        "pivot_gltf_m": [
+          0.0048,
+          0.09808091286307054,
+          -0.005349957007738595
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "cpu_retention_lever_pivot",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          -80
+        ],
+        "pivot_gltf_m": [
+          0.0048,
+          0.02488934993084371,
+          -0.03530266552020635
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "dimm_A1_latch_upper",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          -28
+        ],
+        "pivot_gltf_m": [
+          0.0038,
+          0.12761065006915628,
+          -0.059688736027515066
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "dimm_A1_latch_lower",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          28
+        ],
+        "pivot_gltf_m": [
+          0.0038,
+          -0.00949170124481327,
+          -0.059688736027515066
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "dimm_A2_latch_upper",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          -28
+        ],
+        "pivot_gltf_m": [
+          0.0038,
+          0.12761065006915628,
+          -0.06829062768701635
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "dimm_A2_latch_lower",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          28
+        ],
+        "pivot_gltf_m": [
+          0.0038,
+          -0.00949170124481327,
+          -0.06829062768701635
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "dimm_B1_latch_upper",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          -28
+        ],
+        "pivot_gltf_m": [
+          0.0038,
+          0.12761065006915628,
+          -0.07647291487532246
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "dimm_B1_latch_lower",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          28
+        ],
+        "pivot_gltf_m": [
+          0.0038,
+          -0.00949170124481327,
+          -0.07647291487532246
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "dimm_B2_latch_upper",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          -28
+        ],
+        "pivot_gltf_m": [
+          0.0038,
+          0.12761065006915628,
+          -0.08507480653482373
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "dimm_B2_latch_lower",
+        "axis_gltf": "Z",
+        "range_degrees": [
+          0,
+          28
+        ],
+        "pivot_gltf_m": [
+          0.0038,
+          -0.00949170124481327,
+          -0.08507480653482373
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "pcie_0_retention_latch",
+        "axis_gltf": "Y",
+        "range_degrees": [
+          0,
+          30
+        ],
+        "pivot_gltf_m": [
+          0.004,
+          -0.030162517289073293,
+          -0.011077386070507317
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      },
+      {
+        "node": "pcie_1_retention_latch",
+        "axis_gltf": "Y",
+        "range_degrees": [
+          0,
+          30
+        ],
+        "pivot_gltf_m": [
+          0.004,
+          -0.1316182572614108,
+          -0.00897936371453136
+        ],
+        "motion_type": "rotation",
+        "confidence": "hinge_axis_from_reference; travel_estimated"
+      }
+    ],
+    "nodes": [
+      {
+        "index": 0,
+        "name": "AM5_LGA_contact_recess",
+        "children": []
+      },
+      {
+        "index": 1,
+        "name": "AM5_socket_PBT_base",
+        "children": []
+      },
+      {
+        "index": 2,
+        "name": "anchor__atx_power",
+        "children": []
+      },
+      {
+        "index": 3,
+        "name": "anchor__board_screw_0",
+        "children": []
+      },
+      {
+        "index": 4,
+        "name": "anchor__board_screw_1",
+        "children": []
+      },
+      {
+        "index": 5,
+        "name": "anchor__board_screw_2",
+        "children": []
+      },
+      {
+        "index": 6,
+        "name": "anchor__board_screw_3",
+        "children": []
+      },
+      {
+        "index": 7,
+        "name": "anchor__board_screw_4",
+        "children": []
+      },
+      {
+        "index": 8,
+        "name": "anchor__board_screw_5",
+        "children": []
+      },
+      {
+        "index": 9,
+        "name": "anchor__board_screw_6",
+        "children": []
+      },
+      {
+        "index": 10,
+        "name": "anchor__board_screw_7",
+        "children": []
+      },
+      {
+        "index": 11,
+        "name": "anchor__board_screw_8",
+        "children": []
+      },
+      {
+        "index": 12,
+        "name": "anchor__cooler_contact",
+        "children": []
+      },
+      {
+        "index": 13,
+        "name": "anchor__cooler_mount_0",
+        "children": []
+      },
+      {
+        "index": 14,
+        "name": "anchor__cooler_mount_1",
+        "children": []
+      },
+      {
+        "index": 15,
+        "name": "anchor__cooler_mount_2",
+        "children": []
+      },
+      {
+        "index": 16,
+        "name": "anchor__cooler_mount_3",
+        "children": []
+      },
+      {
+        "index": 17,
+        "name": "anchor__cpu_install",
+        "children": []
+      },
+      {
+        "index": 18,
+        "name": "anchor__eps_power",
+        "children": []
+      },
+      {
+        "index": 19,
+        "name": "anchor__eps_power_1",
+        "children": []
+      },
+      {
+        "index": 20,
+        "name": "anchor__fan_header_0",
+        "children": []
+      },
+      {
+        "index": 21,
+        "name": "anchor__fan_header_1",
+        "children": []
+      },
+      {
+        "index": 22,
+        "name": "anchor__fan_header_2",
+        "children": []
+      },
+      {
+        "index": 23,
+        "name": "anchor__front_panel",
+        "children": []
+      },
+      {
+        "index": 24,
+        "name": "anchor__gpu_install",
+        "children": []
+      },
+      {
+        "index": 25,
+        "name": "anchor__m2_install_0",
+        "children": []
+      },
+      {
+        "index": 26,
+        "name": "anchor__m2_install_1",
+        "children": []
+      },
+      {
+        "index": 27,
+        "name": "anchor__m2_install_2",
+        "children": []
+      },
+      {
+        "index": 28,
+        "name": "anchor__m2_screw_0",
+        "children": []
+      },
+      {
+        "index": 29,
+        "name": "anchor__m2_screw_1",
+        "children": []
+      },
+      {
+        "index": 30,
+        "name": "anchor__m2_screw_2",
+        "children": []
+      },
+      {
+        "index": 31,
+        "name": "anchor__motherboard_mount",
+        "children": []
+      },
+      {
+        "index": 32,
+        "name": "anchor__ram_A1",
+        "children": []
+      },
+      {
+        "index": 33,
+        "name": "anchor__ram_A2",
+        "children": []
+      },
+      {
+        "index": 34,
+        "name": "anchor__ram_B1",
+        "children": []
+      },
+      {
+        "index": 35,
+        "name": "anchor__ram_B2",
+        "children": []
+      },
+      {
+        "index": 36,
+        "name": "audio_electrolytic_gold_can",
+        "children": []
+      },
+      {
+        "index": 37,
+        "name": "captive_Phillips_screw.006",
+        "children": []
+      },
+      {
+        "index": 38,
+        "name": "AM5_independent_open_load_plate",
+        "children": []
+      },
+      {
+        "index": 39,
+        "name": "cpu_transport_cover",
+        "children": []
+      },
+      {
+        "index": 40,
+        "name": "cpu_load_plate_pivot",
+        "children": [
+          38,
+          39
+        ]
+      },
+      {
+        "index": 41,
+        "name": "AM5_formed_steel_locking_lever",
+        "children": []
+      },
+      {
+        "index": 42,
+        "name": "cpu_retention_lever_pivot",
+        "children": [
+          41
+        ]
+      },
+      {
+        "index": 43,
+        "name": "DDR_A1_off_centre_key",
+        "children": []
+      },
+      {
+        "index": 44,
+        "name": "dimm_A1_latch_lower_hook",
+        "children": []
+      },
+      {
+        "index": 45,
+        "name": "dimm_A1_latch_lower_moulded_grip",
+        "children": []
+      },
+      {
+        "index": 46,
+        "name": "dimm_A1_latch_lower",
+        "children": [
+          44,
+          45
+        ]
+      },
+      {
+        "index": 47,
+        "name": "dimm_A1_latch_upper_hook",
+        "children": []
+      },
+      {
+        "index": 48,
+        "name": "dimm_A1_latch_upper_moulded_grip",
+        "children": []
+      },
+      {
+        "index": 49,
+        "name": "dimm_A1_latch_upper",
+        "children": [
+          47,
+          48
+        ]
+      },
+      {
+        "index": 50,
+        "name": "dimm_A2_latch_lower_hook",
+        "children": []
+      },
+      {
+        "index": 51,
+        "name": "dimm_A2_latch_lower_moulded_grip",
+        "children": []
+      },
+      {
+        "index": 52,
+        "name": "dimm_A2_latch_lower",
+        "children": [
+          50,
+          51
+        ]
+      },
+      {
+        "index": 53,
+        "name": "dimm_A2_latch_upper_hook",
+        "children": []
+      },
+      {
+        "index": 54,
+        "name": "dimm_A2_latch_upper_moulded_grip",
+        "children": []
+      },
+      {
+        "index": 55,
+        "name": "dimm_A2_latch_upper",
+        "children": [
+          53,
+          54
+        ]
+      },
+      {
+        "index": 56,
+        "name": "dimm_B1_latch_lower_hook",
+        "children": []
+      },
+      {
+        "index": 57,
+        "name": "dimm_B1_latch_lower_moulded_grip",
+        "children": []
+      },
+      {
+        "index": 58,
+        "name": "dimm_B1_latch_lower",
+        "children": [
+          56,
+          57
+        ]
+      },
+      {
+        "index": 59,
+        "name": "dimm_B1_latch_upper_hook",
+        "children": []
+      },
+      {
+        "index": 60,
+        "name": "dimm_B1_latch_upper_moulded_grip",
+        "children": []
+      },
+      {
+        "index": 61,
+        "name": "dimm_B1_latch_upper",
+        "children": [
+          59,
+          60
+        ]
+      },
+      {
+        "index": 62,
+        "name": "dimm_B2_latch_lower_hook",
+        "children": []
+      },
+      {
+        "index": 63,
+        "name": "dimm_B2_latch_lower_moulded_grip",
+        "children": []
+      },
+      {
+        "index": 64,
+        "name": "dimm_B2_latch_lower",
+        "children": [
+          62,
+          63
+        ]
+      },
+      {
+        "index": 65,
+        "name": "dimm_B2_latch_upper_hook",
+        "children": []
+      },
+      {
+        "index": 66,
+        "name": "dimm_B2_latch_upper_moulded_grip",
+        "children": []
+      },
+      {
+        "index": 67,
+        "name": "dimm_B2_latch_upper",
+        "children": [
+          65,
+          66
+        ]
+      },
+      {
+        "index": 68,
+        "name": "DIMM_underside_solder",
+        "children": []
+      },
+      {
+        "index": 69,
+        "name": "integrated_IO_shield_with_real_apertures",
+        "children": []
+      },
+      {
+        "index": 70,
+        "name": "LGA_spring_contact_tips",
+        "children": []
+      },
+      {
+        "index": 71,
+        "name": "captive_Phillips_screw",
+        "children": []
+      },
+      {
+        "index": 72,
+        "name": "captive_Phillips_screw.001",
+        "children": []
+      },
+      {
+        "index": 73,
+        "name": "m2_cover_0_thermal_pad",
+        "children": []
+      },
+      {
+        "index": 74,
+        "name": "m2_cover_0",
+        "children": [
+          71,
+          72,
+          73
+        ]
+      },
+      {
+        "index": 75,
+        "name": "captive_Phillips_screw.002",
+        "children": []
+      },
+      {
+        "index": 76,
+        "name": "captive_Phillips_screw.003",
+        "children": []
+      },
+      {
+        "index": 77,
+        "name": "m2_cover_1_thermal_pad",
+        "children": []
+      },
+      {
+        "index": 78,
+        "name": "m2_cover_1",
+        "children": [
+          75,
+          76,
+          77
+        ]
+      },
+      {
+        "index": 79,
+        "name": "captive_Phillips_screw.004",
+        "children": []
+      },
+      {
+        "index": 80,
+        "name": "captive_Phillips_screw.005",
+        "children": []
+      },
+      {
+        "index": 81,
+        "name": "m2_cover_2_thermal_pad",
+        "children": []
+      },
+      {
+        "index": 82,
+        "name": "m2_cover_2",
+        "children": [
+          79,
+          80,
+          81
+        ]
+      },
+      {
+        "index": 83,
+        "name": "m2_q_latch_arm_0",
+        "children": []
+      },
+      {
+        "index": 84,
+        "name": "m2_q_latch_0",
+        "children": [
+          83
+        ]
+      },
+      {
+        "index": 85,
+        "name": "m2_q_latch_arm_1",
+        "children": []
+      },
+      {
+        "index": 86,
+        "name": "m2_q_latch_1",
+        "children": [
+          85
+        ]
+      },
+      {
+        "index": 87,
+        "name": "m2_q_latch_arm_2",
+        "children": []
+      },
+      {
+        "index": 88,
+        "name": "m2_q_latch_2",
+        "children": [
+          87
+        ]
+      },
+      {
+        "index": 89,
+        "name": "PCB_mb_asus_b650a",
+        "children": []
+      },
+      {
+        "index": 90,
+        "name": "PCIe_0_end_wall",
+        "children": []
+      },
+      {
+        "index": 91,
+        "name": "PCIe_0_release_paddle",
+        "children": []
+      },
+      {
+        "index": 92,
+        "name": "pcie_0_retention_latch",
+        "children": [
+          91
+        ]
+      },
+      {
+        "index": 93,
+        "name": "PCIe_0_stainless_armour",
+        "children": []
+      },
+      {
+        "index": 94,
+        "name": "PCIe_1_release_paddle",
+        "children": []
+      },
+      {
+        "index": 95,
+        "name": "pcie_1_retention_latch",
+        "children": [
+          94
+        ]
+      },
+      {
+        "index": 96,
+        "name": "plated_mount_land_0",
+        "children": []
+      },
+      {
+        "index": 97,
+        "name": "rear_IO_0_DP_keyed_stamped_shell",
+        "children": []
+      },
+      {
+        "index": 98,
+        "name": "rear_IO_2_USB_RED_USB_tongue",
+        "children": []
+      },
+      {
+        "index": 99,
+        "name": "rear_IO_12_WIFI_hollow_barrel",
+        "children": []
+      },
+      {
+        "index": 100,
+        "name": "rear_IO_12_WIFI_SMA_thread",
+        "children": []
+      },
+      {
+        "index": 101,
+        "name": "screw_cross_recesses",
+        "children": []
+      },
+      {
+        "index": 102,
+        "name": "solid_polymer_capacitor",
+        "children": []
+      },
+      {
+        "index": 103,
+        "name": "VRM_extrusion_core_below_IO_cover",
+        "children": []
+      },
+      {
+        "index": 104,
+        "name": "VRM_IO_sculpted_shroud",
+        "children": []
+      }
+    ],
+    "animations": [],
+    "textures": 3,
+    "warnings": [
+      "PCB outline uses documented dimensions. Visible feature positions traced from official photographs; undocumented heights, fine connector internals and unseen underside remain estimates.",
+      "Photographic markings retain manufacturer ownership. Public redistribution rights have not been established."
+    ],
+    "frame": "glTF metres; +X component-facing normal, +Y PCB top, +Z rear I/O edge; origin at PCB centre.",
+    "status": "PHOTO_CALIBRATED_VISUAL_REPLICA_REVIEW_REQUIRED",
+    "revision": "motion_r001",
+    "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\mb_asus_b650a_r003.glb",
+    "corrections": [
+      "Rebuilt distinct PCB/component layouts from official front and oblique photographs.",
+      "Embedded calibrated PCB, component and rear I/O surface maps.",
+      "Separate sculpted heatsinks/M.2 covers, socket mechanism, keyed open DIMM/PCIe/power connectors, contacts, latches, mounting holes and supported rear ports.",
+      "Retained installation anchor names with revised local positions; hinge pivots are separate nodes."
+    ],
+    "referenceUrl": "https://rog.asus.com/us/motherboards/rog-strix/rog-strix-b650-a-gaming-wifi-model/spec/",
+    "missingNodes": [],
+    "blendSha256": "65772f35047df8393dd9104c319e0d6e973d93d64831b5bc9d16213bf8b5303f",
+    "pcbDimensionsMm": [
+      1.6,
+      305,
+      244
+    ],
+    "fidelity": {
+      "classification": "photo_calibrated_visual_reconstruction",
+      "manufacturerCAD": false,
+      "envelopeSource": "official specification/manual",
+      "layoutSource": "assets-src/references/motherboards/layouts.json",
+      "componentHeights": "estimated_from_angled_views",
+      "underside": "structural_estimate_without_orthographic_reference",
+      "referenceProvenance": "assets-src/references/motherboards/reference-provenance.json"
+    },
+    "motionBindings": [],
+    "m2Latches": [
+      {
+        "node": "m2_q_latch_0",
+        "target": "ssd0",
+        "rangeDegrees": -90
+      },
+      {
+        "node": "m2_q_latch_1",
+        "target": "ssd1",
+        "rangeDegrees": -90
+      },
+      {
+        "node": "m2_q_latch_2",
+        "target": "ssd2",
+        "rangeDegrees": -90
+      }
+    ],
+    "serviceFanNode": null,
+    "baselineSha256": "4b475e5adbf19b63fb77d4216f2ed36dccd4b38a5534efa2bcfc6fddd17e35bc"
+  },
+  {
+    "id": "cooler_le520_radiator",
+    "kind": "ancillary",
+    "name": "cooler le520 radiator",
+    "url": "/assets/models/motion/cooler_le520_radiator_motion_r001.glb?v=a5986b57883f",
+    "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_le520_radiator_motion_r001.glb",
+    "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_radiator_motion_r001.blend",
+    "sha256": "a5986b57883ff1cd8c2abb31a5f4a0c009d490148d5238968cc662d6e094469c",
+    "bytes": 397568,
+    "dimensionsMm": [
+      119.99999731779099,
+      53.64000052213669,
+      291.9999957084656
+    ],
+    "anchors": [
+      {
+        "name": "tube_0",
+        "node": "anchor__tube_0",
+        "position_m": [
+          -0.01600000075995922,
+          0.03849999979138374,
+          -0.1509999930858612
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "tube_1",
+        "node": "anchor__tube_1",
+        "position_m": [
+          0.01600000075995922,
+          0.03849999979138374,
+          -0.1509999930858612
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "fan_cable",
+        "node": "anchor__fan_cable",
+        "position_m": [
+          0.054999999701976776,
+          0.012500000186264515,
+          -0.05999999865889549
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "mount_origin",
+        "node": "anchor__mount_origin",
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "rotation_quaternion_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "confidence": "layout_estimate",
+        "coordinate_frame": "asset_local_gltf_Y_up",
+        "units": "metres"
+      },
+      {
+        "name": "mount_radiator_case_screw_0",
+        "node": "motion_radiator_case_screw_0",
+        "position_m": [
+          -0.05250000208616257,
+          0.052799999713897705,
+          -0.11250000447034836
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_radiator_case_screw_1",
+        "node": "motion_radiator_case_screw_1",
+        "position_m": [
+          -0.05250000208616257,
+          0.052799999713897705,
+          -0.007499999832361937
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_radiator_case_screw_2",
+        "node": "motion_radiator_case_screw_2",
+        "position_m": [
+          0.05249999463558197,
+          0.052799999713897705,
+          -0.11250000447034836
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_radiator_case_screw_3",
+        "node": "motion_radiator_case_screw_3",
+        "position_m": [
+          0.05249999463558197,
+          0.052799999713897705,
+          -0.007499999832361937
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_radiator_case_screw_4",
+        "node": "motion_radiator_case_screw_4",
+        "position_m": [
+          -0.05250000208616257,
+          0.052799999713897705,
+          0.007500000298023224
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_radiator_case_screw_5",
+        "node": "motion_radiator_case_screw_5",
+        "position_m": [
+          -0.05250000208616257,
+          0.052799999713897705,
+          0.11250000447034836
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_radiator_case_screw_6",
+        "node": "motion_radiator_case_screw_6",
+        "position_m": [
+          0.05249999463558197,
+          0.052799999713897705,
+          0.007500000298023224
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      },
+      {
+        "name": "mount_radiator_case_screw_7",
+        "node": "motion_radiator_case_screw_7",
+        "position_m": [
+          0.05249999463558197,
+          0.052799999713897705,
+          0.11250000447034836
+        ],
+        "confidence": "existing_mesh_fastener_center; not torque specification"
+      }
+    ],
+    "movingParts": [
+      {
+        "node": "radiator_fan_0_fan_blades_0",
+        "axis_gltf": "Y",
+        "range_degrees": [
+          0,
+          360
+        ],
+        "pivot_gltf_m": [
+          0,
+          0.0125,
+          -0.06
+        ]
+      },
+      {
+        "node": "radiator_fan_1_fan_blades_0",
+        "axis_gltf": "Y",
+        "range_degrees": [
+          0,
+          360
+        ],
+        "pivot_gltf_m": [
+          0,
+          0.0125,
+          0.06
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "index": 0,
+        "name": "anchor__fan_cable",
+        "children": []
+      },
+      {
+        "index": 1,
+        "name": "anchor__mount_origin",
+        "children": []
+      },
+      {
+        "index": 2,
+        "name": "anchor__tube_0",
+        "children": []
+      },
+      {
+        "index": 3,
+        "name": "anchor__tube_1",
+        "children": []
+      },
+      {
+        "index": 4,
+        "name": "ARGB_fan_frame_0",
+        "children": []
+      },
+      {
+        "index": 5,
+        "name": "radiator_case_screw",
+        "children": []
+      },
+      {
+        "index": 6,
+        "name": "radiator_case_screw_driver_recess",
+        "children": []
+      },
+      {
+        "index": 7,
+        "name": "motion_radiator_case_screw_0",
+        "children": [
+          5,
+          6
+        ]
+      },
+      {
+        "index": 8,
+        "name": "radiator_case_screw.001",
+        "children": []
+      },
+      {
+        "index": 9,
+        "name": "radiator_case_screw_driver_recess.001",
+        "children": []
+      },
+      {
+        "index": 10,
+        "name": "motion_radiator_case_screw_1",
+        "children": [
+          8,
+          9
+        ]
+      },
+      {
+        "index": 11,
+        "name": "radiator_case_screw.002",
+        "children": []
+      },
+      {
+        "index": 12,
+        "name": "radiator_case_screw_driver_recess.002",
+        "children": []
+      },
+      {
+        "index": 13,
+        "name": "motion_radiator_case_screw_2",
+        "children": [
+          11,
+          12
+        ]
+      },
+      {
+        "index": 14,
+        "name": "radiator_case_screw.003",
+        "children": []
+      },
+      {
+        "index": 15,
+        "name": "radiator_case_screw_driver_recess.003",
+        "children": []
+      },
+      {
+        "index": 16,
+        "name": "motion_radiator_case_screw_3",
+        "children": [
+          14,
+          15
+        ]
+      },
+      {
+        "index": 17,
+        "name": "radiator_case_screw.004",
+        "children": []
+      },
+      {
+        "index": 18,
+        "name": "radiator_case_screw_driver_recess.004",
+        "children": []
+      },
+      {
+        "index": 19,
+        "name": "motion_radiator_case_screw_4",
+        "children": [
+          17,
+          18
+        ]
+      },
+      {
+        "index": 20,
+        "name": "radiator_case_screw.005",
+        "children": []
+      },
+      {
+        "index": 21,
+        "name": "radiator_case_screw_driver_recess.005",
+        "children": []
+      },
+      {
+        "index": 22,
+        "name": "motion_radiator_case_screw_5",
+        "children": [
+          20,
+          21
+        ]
+      },
+      {
+        "index": 23,
+        "name": "radiator_case_screw.006",
+        "children": []
+      },
+      {
+        "index": 24,
+        "name": "radiator_case_screw_driver_recess.006",
+        "children": []
+      },
+      {
+        "index": 25,
+        "name": "motion_radiator_case_screw_6",
+        "children": [
+          23,
+          24
+        ]
+      },
+      {
+        "index": 26,
+        "name": "radiator_case_screw.007",
+        "children": []
+      },
+      {
+        "index": 27,
+        "name": "radiator_case_screw_driver_recess.007",
+        "children": []
+      },
+      {
+        "index": 28,
+        "name": "motion_radiator_case_screw_7",
+        "children": [
+          26,
+          27
+        ]
+      },
+      {
+        "index": 29,
+        "name": "radiator_fan_0_motor_hub",
+        "children": []
+      },
+      {
+        "index": 30,
+        "name": "radiator_fan_0_rgb_hub",
+        "children": []
+      },
+      {
+        "index": 31,
+        "name": "radiator_fan_0_swept_blades",
+        "children": []
+      },
+      {
+        "index": 32,
+        "name": "radiator_fan_0_fan_blades_0",
+        "children": [
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "index": 33,
+        "name": "radiator_fan_0_housing",
+        "children": []
+      },
+      {
+        "index": 34,
+        "name": "radiator_fan_1_motor_hub",
+        "children": []
+      },
+      {
+        "index": 35,
+        "name": "radiator_fan_1_rgb_hub",
+        "children": []
+      },
+      {
+        "index": 36,
+        "name": "radiator_fan_1_swept_blades",
+        "children": []
+      },
+      {
+        "index": 37,
+        "name": "radiator_fan_1_fan_blades_0",
+        "children": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "index": 38,
+        "name": "radiator_fan_screw",
+        "children": []
+      },
+      {
+        "index": 39,
+        "name": "radiator_rear_tank",
+        "children": []
+      },
+      {
+        "index": 40,
+        "name": "cooler_le520_radiator",
+        "children": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          22,
+          25,
+          28,
+          32,
+          33,
+          37,
+          38,
+          39
+        ]
+      }
+    ],
+    "animations": [],
+    "textures": 0,
+    "warnings": [
+      "Web geometry is educational, not tolerance-certified CAD."
+    ],
+    "frame": "glTF Y-up, metres; verify mating orientation",
+    "status": "WEB_REVIEW_CANDIDATE",
+    "revision": "motion_r001",
+    "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Cooling_v07_20261023_r001\\GLB\\cooler_le520_radiator_v07_r002.glb",
+    "corrections": [],
+    "referenceUrl": "",
+    "missingNodes": [],
+    "blendSha256": "9c5cc31877f8b95cb23e64516324dff771971355fda701784cefb37f7ef9c413",
+    "motionBindings": [
+      {
+        "node": "motion_radiator_case_screw_0",
+        "kind": "screw",
+        "index": 0,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_radiator_case_screw_1",
+        "kind": "screw",
+        "index": 1,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_radiator_case_screw_2",
+        "kind": "screw",
+        "index": 2,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_radiator_case_screw_3",
+        "kind": "screw",
+        "index": 3,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_radiator_case_screw_4",
+        "kind": "screw",
+        "index": 4,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_radiator_case_screw_5",
+        "kind": "screw",
+        "index": 5,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_radiator_case_screw_6",
+        "kind": "screw",
+        "index": 6,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      },
+      {
+        "node": "motion_radiator_case_screw_7",
+        "kind": "screw",
+        "index": 7,
+        "kit": null,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "travelM": 0.002,
+        "practiceTurns": 3
+      }
+    ],
+    "m2Latches": [],
+    "serviceFanNode": null,
+    "baselineSha256": "5c5540226197f107c7b51115e4aa99544f21a0a6fc965606525df036740d0393"
+  }
+]

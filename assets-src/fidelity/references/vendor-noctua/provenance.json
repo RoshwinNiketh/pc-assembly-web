@@ -1,0 +1,9 @@
+{
+  "product": "NF-P12 redux",
+  "source": "https://cdn.noctua.at/media/ea29112d/NF-P12_redux_Public-CAD.zip?download=true",
+  "sha256": "8bbf09ad04dbe63d97b3246930e352d5afd3b630ab85c4ae88b835f9023b606b",
+  "terms": "https://www.noctua.at/en/3d-cad-models",
+  "permittedPurpose": "reference, visualisation and integration; not manufacturing or performance simulation",
+  "vendorDisclosure": "Some impeller/internal details are intentionally modified. Not a claim of a manufacturing-exact fan.",
+  "retrieved": "2026-10-27"
+}

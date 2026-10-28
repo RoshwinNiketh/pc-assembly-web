@@ -1,0 +1,89 @@
+{
+  "id": "screw_m3",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\screw_m3_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\screw_m3_web_r002.blend",
+  "glbSha256": "de80c9cd5874aba855cdf5373671b91aa59fa1cfb9cdd0311247f2ec1e1e4d82",
+  "blendSha256": "3187e56119e80f4458edfb1355fab512f27afb42e1b07b901653739e64d5471d",
+  "dimensionsGltfMm": [
+    7.250000257045031,
+    6.000000052154064,
+    6.000000052154064
+  ],
+  "meshObjects": 3,
+  "vertices": 2062,
+  "objects": [
+    {
+      "name": "M3_minor_diameter_shaft",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.003000000026077032,
+        -0.001180000021122396,
+        -0.001180000021122396
+      ],
+      "max": [
+        0.0028000003658235073,
+        0.001180000021122396,
+        0.001180000021122396
+      ],
+      "materials": [
+        "fidelity_zinc_plated_screw"
+      ]
+    },
+    {
+      "name": "M3_0p5_continuous_helical_thread",
+      "parent": null,
+      "hidden": false,
+      "vertices": 1083,
+      "faces": 1082,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0029899999499320984,
+        -0.001500000013038516,
+        -0.0014917828375473619
+      ],
+      "max": [
+        0.003389999968931079,
+        0.001500000013038516,
+        0.0014917828375473619
+      ],
+      "materials": [
+        "fidelity_zinc_plated_screw"
+      ]
+    },
+    {
+      "name": "M3_pan_head",
+      "parent": null,
+      "hidden": false,
+      "vertices": 915,
+      "faces": 853,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0027500002179294825,
+        -0.003000000026077032,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.0042500002309679985,
+        0.003000000026077032,
+        0.003000000026077032
+      ],
+      "materials": [
+        "fidelity_zinc_plated_screw"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}
