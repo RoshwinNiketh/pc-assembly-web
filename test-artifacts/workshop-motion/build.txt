@@ -1,0 +1,33 @@
+
+> pc-assembly-web@0.1.0 build
+> tsc -b && vite build
+
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 602 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                          0.61 kB │ gzip:   0.34 kB
+dist/assets/Inspector-FiUYSarm.css       1.00 kB │ gzip:   0.42 kB
+dist/assets/AssemblyPage-TnY2eoB9.css    3.00 kB │ gzip:   1.05 kB
+dist/assets/index-9ptDFqDY.css          21.86 kB │ gzip:   5.34 kB
+dist/assets/react-BLnokf0k.js            0.33 kB │ gzip:   0.25 kB
+dist/assets/assets-pR6_iTZO.js           0.40 kB │ gzip:   0.29 kB
+dist/assets/Inspection-BgLj0dW9.js       0.82 kB │ gzip:   0.46 kB
+dist/assets/Showroom-Bz_c9cy1.js         1.55 kB │ gzip:   0.83 kB
+dist/assets/Viewer-FgCmGC10.js           3.58 kB │ gzip:   1.74 kB
+dist/assets/Bounds-Bo33lfhH.js           4.67 kB │ gzip:   1.81 kB
+dist/assets/jsx-runtime-CAOcoYVh.js      9.22 kB │ gzip:   3.54 kB
+dist/assets/AssemblyPage-CtjudodK.js    12.36 kB │ gzip:   4.24 kB
+dist/assets/Workspace-Cq8foDN4.js       25.53 kB │ gzip:   8.60 kB
+dist/assets/Inspector-CrAViphk.js      265.50 kB │ gzip:  35.94 kB
+dist/assets/catalogue-Bel-3TjA.js      295.16 kB │ gzip:  38.94 kB
+dist/assets/OrbitControls-dVwtXl0o.js  628.45 kB │ gzip: 169.80 kB
+dist/assets/index-dNwYOLtx.js          649.71 kB │ gzip: 186.83 kB
+
+✓ built in 462ms
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

@@ -1,0 +1,3113 @@
+{
+  "id": "cooler_ax120",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_ax120_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_ax120_web_r002.blend",
+  "glbSha256": "b143bb9adf6f5d03c145ac9c2595cf02e6bd7922d8f81c225b134228e8957000",
+  "blendSha256": "8ca8754d53fb1bc81894d03e79f18f8dd86c308c4d6a70ab8f13ddcc37e887c3",
+  "dimensionsGltfMm": [
+    148.0325019074371,
+    121.01712822914124,
+    97.99999743700027
+  ],
+  "meshObjects": 129,
+  "vertices": 4156,
+  "objects": [
+    {
+      "name": "web_mount_bridge_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003499999875202775,
+        -0.032499998807907104,
+        -0.04349999874830246
+      ],
+      "max": [
+        0.006500000134110451,
+        0.032499998807907104,
+        -0.03450000286102295
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "web_captive_mount_spacer",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -2.622683181741081e-10,
+        -0.0030000002589076757,
+        -0.041999999433755875
+      ],
+      "max": [
+        0.0060000005178153515,
+        0.0030000002589076757,
+        -0.036000002175569534
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "web_mount_bridge_support.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.003499999875202775,
+        -0.032499998807907104,
+        0.03450000286102295
+      ],
+      "max": [
+        0.006500000134110451,
+        0.032499998807907104,
+        0.04349999874830246
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "web_captive_mount_spacer.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -2.622683181741081e-10,
+        -0.0030000002589076757,
+        0.036000002175569534
+      ],
+      "max": [
+        0.0060000005178153515,
+        0.0030000002589076757,
+        0.041999999433755875
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "TL_C12C_stationary_stator_spoke",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09446802735328674,
+        0.023000000044703484,
+        0.008833383210003376
+      ],
+      "max": [
+        0.12043175101280212,
+        0.02500000037252903,
+        0.04205114021897316
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "TL_C12C_stationary_stator_spoke.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.043948858976364136,
+        0.023000000044703484,
+        0.008468030951917171
+      ],
+      "max": [
+        0.0771666169166565,
+        0.02500000037252903,
+        0.03443175554275513
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "TL_C12C_stationary_stator_spoke.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05156824737787247,
+        0.023000000044703484,
+        -0.04205114021897316
+      ],
+      "max": [
+        0.07753197103738785,
+        0.02500000037252903,
+        -0.008833383210003376
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "TL_C12C_stationary_stator_spoke.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0948333814740181,
+        0.023000000044703484,
+        -0.03443175181746483
+      ],
+      "max": [
+        0.12805113196372986,
+        0.02500000037252903,
+        -0.008468030951917171
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "TL_C12C_rear_bearing_motor",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.07169999927282333,
+        0.02745000272989273,
+        -0.014300000853836536
+      ],
+      "max": [
+        0.10030000656843185,
+        0.043549999594688416,
+        0.014300000853836536
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "AX120_exposed_direct_touch_heatpipe",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 8,
+      "looseVertices": 0,
+      "min": [
+        -3.2500000088475645e-05,
+        -0.018000001087784767,
+        -0.011700000613927841
+      ],
+      "max": [
+        2.499999936844688e-06,
+        0.018000001087784767,
+        -0.006300000473856926
+      ],
+      "materials": [
+        "fidelity_cooler_copper"
+      ]
+    },
+    {
+      "name": "AX120_exposed_direct_touch_heatpipe.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 8,
+      "looseVertices": 0,
+      "min": [
+        -3.2500000088475645e-05,
+        -0.018000001087784767,
+        -0.00570000009611249
+      ],
+      "max": [
+        2.499999936844688e-06,
+        0.018000001087784767,
+        -0.0002999999560415745
+      ],
+      "materials": [
+        "fidelity_cooler_copper"
+      ]
+    },
+    {
+      "name": "AX120_exposed_direct_touch_heatpipe.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 8,
+      "looseVertices": 0,
+      "min": [
+        -3.2500000088475645e-05,
+        -0.018000001087784767,
+        0.0002999999560415745
+      ],
+      "max": [
+        2.499999936844688e-06,
+        0.018000001087784767,
+        0.00570000009611249
+      ],
+      "materials": [
+        "fidelity_cooler_copper"
+      ]
+    },
+    {
+      "name": "AX120_exposed_direct_touch_heatpipe.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 8,
+      "looseVertices": 0,
+      "min": [
+        -3.2500000088475645e-05,
+        -0.018000001087784767,
+        0.006300000473856926
+      ],
+      "max": [
+        2.499999936844688e-06,
+        0.018000001087784767,
+        0.011700000613927841
+      ],
+      "materials": [
+        "fidelity_cooler_copper"
+      ]
+    },
+    {
+      "name": "AX120_fan_wire_clip_return",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03844999894499779,
+        0.01975403167307377,
+        -0.06050856411457062
+      ],
+      "max": [
+        0.051083605736494064,
+        0.025501646101474762,
+        -0.058008063584566116
+      ],
+      "materials": [
+        "fidelity_cooler_fastener"
+      ]
+    },
+    {
+      "name": "AX120_fan_wire_clip_return.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.038450002670288086,
+        0.01975403167307377,
+        0.058008063584566116
+      ],
+      "max": [
+        0.051083605736494064,
+        0.025501646101474762,
+        0.06050856411457062
+      ],
+      "materials": [
+        "fidelity_cooler_fastener"
+      ]
+    },
+    {
+      "name": "coldplate",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.01899999938905239,
+        -0.01899999938905239
+      ],
+      "max": [
+        0.004999999888241291,
+        0.01899999938905239,
+        0.01899999938905239
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "mounting_bridge",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006000000052154064,
+        -0.039000000804662704,
+        -0.008999999612569809
+      ],
+      "max": [
+        0.009999999776482582,
+        0.039000000804662704,
+        0.008999999612569809
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "four_U_heatpipe_0",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 50,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001283231656998396,
+        -0.016339998692274094,
+        -0.017598077654838562
+      ],
+      "max": [
+        0.14499999582767487,
+        0.016340000554919243,
+        -0.012401922605931759
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "heatpipe_crimped_end",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14499999582767487,
+        0.010540000163018703,
+        -0.017799999564886093
+      ],
+      "max": [
+        0.14800000190734863,
+        0.016140000894665718,
+        -0.012199999764561653
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "heatpipe_crimped_end.001",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14499999582767487,
+        -0.016140000894665718,
+        -0.017799999564886093
+      ],
+      "max": [
+        0.14800000190734863,
+        -0.010540000163018703,
+        -0.012199999764561653
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "four_U_heatpipe_1",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 50,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001283231656998396,
+        -0.016339998692274094,
+        -0.007598076947033405
+      ],
+      "max": [
+        0.14499999582767487,
+        0.016340000554919243,
+        -0.002401922829449177
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "heatpipe_crimped_end.002",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14499999582767487,
+        0.010540000163018703,
+        -0.007799999788403511
+      ],
+      "max": [
+        0.14800000190734863,
+        0.016140000894665718,
+        -0.002199999988079071
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "heatpipe_crimped_end.003",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14499999582767487,
+        -0.016140000894665718,
+        -0.007799999788403511
+      ],
+      "max": [
+        0.14800000190734863,
+        -0.010540000163018703,
+        -0.002199999988079071
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "four_U_heatpipe_2",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 50,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001283231656998396,
+        -0.016339998692274094,
+        0.002401922829449177
+      ],
+      "max": [
+        0.14499999582767487,
+        0.016340000554919243,
+        0.007598076947033405
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "heatpipe_crimped_end.004",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14499999582767487,
+        0.010540000163018703,
+        0.002199999988079071
+      ],
+      "max": [
+        0.14800000190734863,
+        0.016140000894665718,
+        0.007799999788403511
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "heatpipe_crimped_end.005",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14499999582767487,
+        -0.016140000894665718,
+        0.002199999988079071
+      ],
+      "max": [
+        0.14800000190734863,
+        -0.010540000163018703,
+        0.007799999788403511
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "four_U_heatpipe_3",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 50,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.001283231656998396,
+        -0.016339998692274094,
+        0.012401922605931759
+      ],
+      "max": [
+        0.14499999582767487,
+        0.016340000554919243,
+        0.017598077654838562
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "heatpipe_crimped_end.006",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14499999582767487,
+        0.010540000163018703,
+        0.012199999764561653
+      ],
+      "max": [
+        0.14800000190734863,
+        0.016140000894665718,
+        0.017799999564886093
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "heatpipe_crimped_end.007",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 40,
+      "faces": 22,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14499999582767487,
+        -0.016140000894665718,
+        0.012199999764561653
+      ],
+      "max": [
+        0.14800000190734863,
+        -0.010540000163018703,
+        0.017799999564886093
+      ],
+      "materials": [
+        "copper"
+      ]
+    },
+    {
+      "name": "aluminium_fin_0",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0318400003015995,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.03215999901294708,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_1",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.034222979098558426,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.034542977809906006,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_2",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03660595789551735,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.03692595660686493,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_3",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03898893669247627,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.03930893540382385,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_4",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.041371915489435196,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.041691914200782776,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_5",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04375489428639412,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.0440748929977417,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_6",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04613787308335304,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.04645787179470062,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_7",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.048520851880311966,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.048840850591659546,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_8",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05090383067727089,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.05122382938861847,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_9",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05328680947422981,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.05360680818557739,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_10",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.055669788271188736,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.055989786982536316,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_11",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05805276706814766,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.05837276577949524,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_12",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.06043574586510658,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.06075574457645416,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_13",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.06281872093677521,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.06313872337341309,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_14",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.06520169973373413,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.06552170217037201,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_15",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.06758467853069305,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.06790468096733093,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_16",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.06996765732765198,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.07028765976428986,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_17",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0723506361246109,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.07267063856124878,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_18",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.07473361492156982,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.0750536173582077,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_19",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.07711659371852875,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.07743659615516663,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_20",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.07949957251548767,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.07981957495212555,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_21",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0818825513124466,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.08220255374908447,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_22",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.08426553010940552,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.0845855325460434,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_23",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.08664850890636444,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.08696851134300232,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_24",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.08903148770332336,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.08935149013996124,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_25",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09141446650028229,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.09173446893692017,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_26",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09379744529724121,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.09411744773387909,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_27",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09618042409420013,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.09650042653083801,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_28",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09856340289115906,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.09888340532779694,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_29",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10094638168811798,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.10126638412475586,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_30",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1033293604850769,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.10364936292171478,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_31",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10571233928203583,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.1060323417186737,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_32",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10809531807899475,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.10841532051563263,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_33",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11047829687595367,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.11079829931259155,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_34",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1128612756729126,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.11318127810955048,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_35",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11524425446987152,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.1155642569065094,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_36",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11762723326683044,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.11794723570346832,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_37",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.12001021206378937,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.12033021450042725,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_38",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.12239319086074829,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.12271319329738617,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_39",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.12477616965770721,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.1250961720943451,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_40",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.12715914845466614,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.12747915089130402,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_41",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.12954212725162506,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.12986212968826294,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_42",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.13192510604858398,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.13224510848522186,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_43",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1343080848455429,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.1346280872821808,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_44",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.13669106364250183,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.1370110660791397,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_45",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.13907404243946075,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.13939404487609863,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_46",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.14145702123641968,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.14177702367305756,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "aluminium_fin_47",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 20,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1438400000333786,
+        -0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.14416000247001648,
+        0.023000000044703484,
+        0.05999999865889549
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "fan_square_frame",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 344,
+      "faces": 296,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.026000000536441803,
+        0.023000000044703484,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.1459999978542328,
+        0.04800000041723251,
+        0.05999999865889549
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "TL_C12C_housing",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.029999999329447746,
+        0.024000000208616257,
+        -0.0560000017285347
+      ],
+      "max": [
+        0.1420000046491623,
+        0.04699999839067459,
+        0.0560000017285347
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "TL_C12C_motor_hub",
+      "parent": "TL_C12C_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0753600001335144,
+        0.030500000342726707,
+        -0.010639999993145466
+      ],
+      "max": [
+        0.09663999825716019,
+        0.04050000011920929,
+        0.010639999993145466
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "TL_C12C_swept_blades",
+      "parent": "TL_C12C_fan_blades_0",
+      "hidden": false,
+      "vertices": 84,
+      "faces": 56,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03342266380786896,
+        0.034299999475479126,
+        -0.05183049291372299
+      ],
+      "max": [
+        0.13638778030872345,
+        0.03669999912381172,
+        0.05068773403763771
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "fan_corner_pad",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.026499999687075615,
+        0.04769999906420708,
+        -0.05950000137090683
+      ],
+      "max": [
+        0.039500001817941666,
+        0.048900000751018524,
+        -0.04650000110268593
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "fan_corner_pad.001",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.13249999284744263,
+        0.04769999906420708,
+        -0.05950000137090683
+      ],
+      "max": [
+        0.14550000429153442,
+        0.048900000751018524,
+        -0.04650000110268593
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "fan_corner_pad.002",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.026499999687075615,
+        0.04769999906420708,
+        0.04650000110268593
+      ],
+      "max": [
+        0.039500001817941666,
+        0.048900000751018524,
+        0.05950000137090683
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "fan_corner_pad.003",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.13249999284744263,
+        0.04769999906420708,
+        0.04650000110268593
+      ],
+      "max": [
+        0.14550000429153442,
+        0.048900000751018524,
+        0.05950000137090683
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "fan_spring_wire_clip",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04035000130534172,
+        0.018540380522608757,
+        -0.05991291627287865
+      ],
+      "max": [
+        0.1286500096321106,
+        0.04699999839067459,
+        -0.05878708139061928
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "fan_spring_wire_clip.001",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04035000130534172,
+        0.018540380522608757,
+        0.05878708139061928
+      ],
+      "max": [
+        0.1286500096321106,
+        0.04699999839067459,
+        0.05991291627287865
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_mounting_bar",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.0430000014603138,
+        -0.04349999874830246
+      ],
+      "max": [
+        0.006000000052154064,
+        0.0430000014603138,
+        -0.03449999913573265
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_spacer",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.035999998450279236,
+        -0.041999999433755875
+      ],
+      "max": [
+        0.006000000052154064,
+        0.041999999433755875,
+        -0.035999998450279236
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_fastener",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.03750000149011612,
+        -0.04050000011920929
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04050000011920929,
+        -0.03750000149011612
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_fastener_driver_recess",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.03884999826550484,
+        -0.03914999961853027
+      ],
+      "max": [
+        0.008840000256896019,
+        0.03914999961853027,
+        -0.03884999826550484
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "lga1700_spacer.001",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.041999999433755875,
+        -0.041999999433755875
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.035999998450279236,
+        -0.035999998450279236
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_fastener.001",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04050000011920929,
+        -0.04050000011920929
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.03750000149011612,
+        -0.03750000149011612
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_fastener_driver_recess.001",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.03914999961853027,
+        -0.03914999961853027
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.03884999826550484,
+        -0.03884999826550484
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "lga1700_mounting_bar.001",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.0430000014603138,
+        0.03449999913573265
+      ],
+      "max": [
+        0.006000000052154064,
+        0.0430000014603138,
+        0.04349999874830246
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_spacer.002",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.035999998450279236,
+        0.035999998450279236
+      ],
+      "max": [
+        0.006000000052154064,
+        0.041999999433755875,
+        0.041999999433755875
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_fastener.002",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.03750000149011612,
+        0.03750000149011612
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04050000011920929,
+        0.04050000011920929
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_fastener_driver_recess.002",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.03884999826550484,
+        0.03884999826550484
+      ],
+      "max": [
+        0.008840000256896019,
+        0.03914999961853027,
+        0.03914999961853027
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "lga1700_spacer.003",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.041999999433755875,
+        0.035999998450279236
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.035999998450279236,
+        0.041999999433755875
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "lga1700_fastener.003",
+      "parent": "mounting_lga1700",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04050000011920929,
+        0.03750000149011612
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.03750000149011612,
+        0.04050000011920929
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "lga1700_fastener_driver_recess.003",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.03914999961853027,
+        0.03884999826550484
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.03884999826550484,
+        0.03914999961853027
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am4_mounting_bar",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04899999871850014,
+        -0.03150000050663948
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04899999871850014,
+        -0.02250000089406967
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_spacer",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.041999999433755875,
+        -0.029999999329447746
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04800000041723251,
+        -0.024000000208616257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am4_fastener",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.04349999874830246,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04650000110268593,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_fastener_driver_recess",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.044849999248981476,
+        -0.027149999514222145
+      ],
+      "max": [
+        0.008840000256896019,
+        0.04515000060200691,
+        -0.026850000023841858
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am4_spacer.001",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04800000041723251,
+        -0.029999999329447746
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.041999999433755875,
+        -0.024000000208616257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am4_fastener.001",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04650000110268593,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.04349999874830246,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_fastener_driver_recess.001",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.04515000060200691,
+        -0.027149999514222145
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.044849999248981476,
+        -0.026850000023841858
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am4_mounting_bar.001",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04899999871850014,
+        0.02250000089406967
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04899999871850014,
+        0.03150000050663948
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_spacer.002",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.041999999433755875,
+        0.024000000208616257
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04800000041723251,
+        0.029999999329447746
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am4_fastener.002",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.04349999874830246,
+        0.025499999523162842
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04650000110268593,
+        0.02850000001490116
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_fastener_driver_recess.002",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.044849999248981476,
+        0.026850000023841858
+      ],
+      "max": [
+        0.008840000256896019,
+        0.04515000060200691,
+        0.027149999514222145
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am4_spacer.003",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04800000041723251,
+        0.024000000208616257
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.041999999433755875,
+        0.029999999329447746
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am4_fastener.003",
+      "parent": "mounting_am4",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04650000110268593,
+        0.025499999523162842
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.04349999874830246,
+        0.02850000001490116
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am4_fastener_driver_recess.003",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.04515000060200691,
+        0.026850000023841858
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.044849999248981476,
+        0.027149999514222145
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am5_mounting_bar",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04899999871850014,
+        -0.03150000050663948
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04899999871850014,
+        -0.02250000089406967
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_spacer",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.041999999433755875,
+        -0.029999999329447746
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04800000041723251,
+        -0.024000000208616257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am5_fastener",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.04349999874830246,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04650000110268593,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_fastener_driver_recess",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.044849999248981476,
+        -0.027149999514222145
+      ],
+      "max": [
+        0.008840000256896019,
+        0.04515000060200691,
+        -0.026850000023841858
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am5_spacer.001",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04800000041723251,
+        -0.029999999329447746
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.041999999433755875,
+        -0.024000000208616257
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am5_fastener.001",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04650000110268593,
+        -0.02850000001490116
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.04349999874830246,
+        -0.025499999523162842
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_fastener_driver_recess.001",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.04515000060200691,
+        -0.027149999514222145
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.044849999248981476,
+        -0.026850000023841858
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am5_mounting_bar.001",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004000000189989805,
+        -0.04899999871850014,
+        0.02250000089406967
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04899999871850014,
+        0.03150000050663948
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_spacer.002",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.041999999433755875,
+        0.024000000208616257
+      ],
+      "max": [
+        0.006000000052154064,
+        0.04800000041723251,
+        0.029999999329447746
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am5_fastener.002",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        0.04349999874830246,
+        0.025499999523162842
+      ],
+      "max": [
+        0.008750000037252903,
+        0.04650000110268593,
+        0.02850000001490116
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_fastener_driver_recess.002",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        0.044849999248981476,
+        0.026850000023841858
+      ],
+      "max": [
+        0.008840000256896019,
+        0.04515000060200691,
+        0.027149999514222145
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "am5_spacer.003",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.04800000041723251,
+        0.024000000208616257
+      ],
+      "max": [
+        0.006000000052154064,
+        -0.041999999433755875,
+        0.029999999329447746
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "am5_fastener.003",
+      "parent": "mounting_am5",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007249999791383743,
+        -0.04650000110268593,
+        0.025499999523162842
+      ],
+      "max": [
+        0.008750000037252903,
+        -0.04349999874830246,
+        0.02850000001490116
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "am5_fastener_driver_recess.003",
+      "parent": "cooler_ax120",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00875999964773655,
+        -0.04515000060200691,
+        0.026850000023841858
+      ],
+      "max": [
+        0.008840000256896019,
+        -0.044849999248981476,
+        0.027149999514222145
+      ],
+      "materials": [
+        "polymer"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

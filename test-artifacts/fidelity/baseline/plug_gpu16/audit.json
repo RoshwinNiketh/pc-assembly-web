@@ -1,0 +1,447 @@
+{
+  "id": "plug_gpu16",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_gpu16_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_gpu16_web_r001.blend",
+  "dimensionsGltfMm": [
+    17.000000923871994,
+    12.500000186264515,
+    31.999999657273293
+  ],
+  "meshObjects": 18,
+  "vertices": 192,
+  "objects": [
+    {
+      "name": "keyed_plug",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00800000037997961,
+        -0.010999999940395355,
+        -0.004999999888241291
+      ],
+      "max": [
+        0.00800000037997961,
+        0.010999999940395355,
+        0.004999999888241291
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    },
+    {
+      "name": "locking_tab",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0029999997932463884,
+        -0.0035000001080334187,
+        0.0044999998062849045
+      ],
+      "max": [
+        0.007000000216066837,
+        0.0035000001080334187,
+        0.007500000298023224
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    },
+    {
+      "name": "contact_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        0.007000000216066837,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        0.009000000543892384,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_1",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        0.007000000216066837,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        0.009000000543892384,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_2",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        0.003000000026077032,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        0.005000000353902578,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_3",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        0.003000000026077032,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        0.005000000353902578,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_4",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.0010000000474974513,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        0.0010000000474974513,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_5",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.0010000000474974513,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        0.0010000000474974513,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_6",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.005000000353902578,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.003000000026077032,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_7",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.005000000353902578,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.003000000026077032,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_8",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.009000000543892384,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.007000000216066837,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_9",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.009000000543892384,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.007000000216066837,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_10",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.013000000268220901,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.010999999940395355,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_11",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.013000000268220901,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.010999999940395355,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_12",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.017000000923871994,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.015000000596046448,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_13",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.017000000923871994,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.015000000596046448,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_14",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.020999999716877937,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.01899999938905239,
+        -0.0010000000474974513
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    },
+    {
+      "name": "contact_15",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00800000037997961,
+        -0.020999999716877937,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.009000000543892384,
+        -0.01899999938905239,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_gold_contacts"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

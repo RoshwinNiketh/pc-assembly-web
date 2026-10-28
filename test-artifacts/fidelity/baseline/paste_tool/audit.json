@@ -1,0 +1,87 @@
+{
+  "id": "paste_tool",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\paste_tool_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\paste_tool_web_r001.blend",
+  "dimensionsGltfMm": [
+    87.00000122189522,
+    16.00000075995922,
+    16.00000075995922
+  ],
+  "meshObjects": 3,
+  "vertices": 96,
+  "objects": [
+    {
+      "name": "paste_syringe",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.029999999329447746,
+        -0.006000001449137926,
+        -0.006000001449137926
+      ],
+      "max": [
+        0.029999999329447746,
+        0.006000001449137926,
+        0.006000001449137926
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "plunger",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.04600000008940697,
+        -0.00800000037997961,
+        -0.00800000037997961
+      ],
+      "max": [
+        -0.03399999812245369,
+        0.00800000037997961,
+        0.00800000037997961
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    },
+    {
+      "name": "nozzle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.028999999165534973,
+        -0.0020000003278255463,
+        -0.0020000003278255463
+      ],
+      "max": [
+        0.04100000113248825,
+        0.0020000003278255463,
+        0.0020000003278255463
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

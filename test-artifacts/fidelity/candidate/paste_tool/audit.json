@@ -1,0 +1,425 @@
+{
+  "id": "paste_tool",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\paste_tool_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\paste_tool_web_r002.blend",
+  "glbSha256": "85bf55e99b346f5ffb3472b7722155f7c6a32da82727885466aa62328929f8a1",
+  "blendSha256": "95f2c61f5e7c3116513d9216f10bc9c705eb64f492341a1c214182b38d61418f",
+  "dimensionsGltfMm": [
+    87.00000494718552,
+    16.00000075995922,
+    16.00000075995922
+  ],
+  "meshObjects": 17,
+  "vertices": 1040,
+  "objects": [
+    {
+      "name": "thermal_compound_syringe_barrel",
+      "parent": null,
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.030000001192092896,
+        -0.006000000052154064,
+        -0.006000000052154064
+      ],
+      "max": [
+        0.030000001192092896,
+        0.006000000052154064,
+        0.006000000052154064
+      ],
+      "materials": [
+        "fidelity_syringe_polypropylene"
+      ]
+    },
+    {
+      "name": "thermal_compound_visible_fill",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 50,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.027000000700354576,
+        -0.004750000312924385,
+        -0.004750000312924385
+      ],
+      "max": [
+        0.027000000700354576,
+        0.004750000312924385,
+        0.004750000312924385
+      ],
+      "materials": [
+        "fidelity_thermal_compound"
+      ]
+    },
+    {
+      "name": "syringe_rear_finger_flange",
+      "parent": null,
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.03100000135600567,
+        -0.00800000037997961,
+        -0.00800000037997961
+      ],
+      "max": [
+        -0.029000001028180122,
+        0.00800000037997961,
+        0.00800000037997961
+      ],
+      "materials": [
+        "fidelity_syringe_polypropylene"
+      ]
+    },
+    {
+      "name": "syringe_front_shoulder",
+      "parent": null,
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02800000086426735,
+        -0.006000000052154064,
+        -0.006000000052154064
+      ],
+      "max": [
+        0.030000001192092896,
+        0.006000000052154064,
+        0.006000000052154064
+      ],
+      "materials": [
+        "fidelity_syringe_polypropylene"
+      ]
+    },
+    {
+      "name": "syringe_hollow_Luer_nozzle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 128,
+      "faces": 128,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.029000001028180122,
+        -0.0022000002209097147,
+        -0.0022000002209097147
+      ],
+      "max": [
+        0.04100000113248825,
+        0.0022000002209097147,
+        0.0022000002209097147
+      ],
+      "materials": [
+        "fidelity_syringe_polypropylene"
+      ]
+    },
+    {
+      "name": "syringe_plunger_rod",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.04500000178813934,
+        -0.0022000002209097147,
+        -0.0022000002209097147
+      ],
+      "max": [
+        -0.02500000037252903,
+        0.0022000002209097147,
+        0.0022000002209097147
+      ],
+      "materials": [
+        "fidelity_syringe_polypropylene"
+      ]
+    },
+    {
+      "name": "syringe_plunger_thumb_pad",
+      "parent": null,
+      "hidden": false,
+      "vertices": 96,
+      "faces": 50,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.046000003814697266,
+        -0.00800000037997961,
+        -0.00800000037997961
+      ],
+      "max": [
+        -0.04400000348687172,
+        0.00800000037997961,
+        0.00800000037997961
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.025150001049041748,
+        -0.00609000027179718,
+        -0.001500000013038516
+      ],
+      "max": [
+        -0.02484999969601631,
+        -0.006010000593960285,
+        0.001500000013038516
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.02015000209212303,
+        -0.00609000027179718,
+        -0.002500000176951289
+      ],
+      "max": [
+        -0.019850000739097595,
+        -0.006010000593960285,
+        0.002500000176951289
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.015150000341236591,
+        -0.00609000027179718,
+        -0.001500000013038516
+      ],
+      "max": [
+        -0.014850000850856304,
+        -0.006010000593960285,
+        0.001500000013038516
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0101500004529953,
+        -0.00609000027179718,
+        -0.002500000176951289
+      ],
+      "max": [
+        -0.009850000962615013,
+        -0.006010000593960285,
+        0.002500000176951289
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.004",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.005150000564754009,
+        -0.00609000027179718,
+        -0.001500000013038516
+      ],
+      "max": [
+        -0.0048500001430511475,
+        -0.006010000593960285,
+        0.001500000013038516
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.005",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0001500000071246177,
+        -0.00609000027179718,
+        -0.002500000176951289
+      ],
+      "max": [
+        0.0001500000071246177,
+        -0.006010000593960285,
+        0.002500000176951289
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.006",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0048500001430511475,
+        -0.00609000027179718,
+        -0.001500000013038516
+      ],
+      "max": [
+        0.005150000564754009,
+        -0.006010000593960285,
+        0.001500000013038516
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.007",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009850000962615013,
+        -0.00609000027179718,
+        -0.002500000176951289
+      ],
+      "max": [
+        0.0101500004529953,
+        -0.006010000593960285,
+        0.002500000176951289
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.008",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.014850000850856304,
+        -0.00609000027179718,
+        -0.001500000013038516
+      ],
+      "max": [
+        0.015150000341236591,
+        -0.006010000593960285,
+        0.001500000013038516
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "syringe_volume_tick.009",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019850000739097595,
+        -0.00609000027179718,
+        -0.002500000176951289
+      ],
+      "max": [
+        0.02015000209212303,
+        -0.006010000593960285,
+        0.002500000176951289
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

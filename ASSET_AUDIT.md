@@ -1,4 +1,4 @@
-> Historical Phase 1 audit. Current web revisions and validation are documented in docs/ASSET_REVISION_REPORT.md and docs/VALIDATION.md.
+> Historical Phase 1 audit. Current web revisions and validation are documented in docs/ASSET_REVISION_REPORT.md and docs/VALIDATION.md. The subsequent 36-model fidelity candidate pass, outstanding exactness issues and hash-bound evidence are recorded in [docs/MODEL_FIDELITY_PROGRESS.md](docs/MODEL_FIDELITY_PROGRESS.md). No candidate has replaced the selected delivery.
 
 # Asset audit — Phase 1
 
@@ -271,3 +271,10 @@ Final validation: TypeScript and Vite production build pass; 4 importer rejectio
 ## Motherboard reconstruction follow-up — 27 October 2026
 
 Four separate r002 board revisions replace the generic web copies. The original library delivery and r001 history remain preserved. See [the motherboard audit](docs/MOTHERBOARD_REPLICA_AUDIT.md) for sources, actual geometry/texture methods and the remaining difference between visual reconstruction and an exact manufacturing replica.
+
+
+## Functional rig integration — 28 October 2026
+
+The workspace motion overhaul adds six separate `_motion_r001` web-project copies: ASUS B650-A cap/Q-Latches, AX120 and NH-U12S redux serviceable fans/mount screws, RM1 push-pins, LE520 block mounting fasteners and radiator case screws. Runtime metadata overlays them after matching the selected baseline hash. No fidelity candidate was promoted and `assets-src/web-delivery.json` remains unchanged. Original-library hashes were rechecked (50 GLB/Blender files unchanged).
+
+The current implementation, references, recordings and explicit remaining rig/clearance limits are documented in [WORKSPACE_MOTION_OVERHAUL.md](docs/WORKSPACE_MOTION_OVERHAUL.md). Earlier Phase 1 findings above describe the original import and should not be read as the current gameplay/rig inventory. Binding existence is validated across all 36 runtime GLBs; it does not certify manufacturing accuracy or collision-free travel.

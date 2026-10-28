@@ -1,0 +1,2417 @@
+{
+  "id": "plug_atx24",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_atx24_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_atx24_web_r002.blend",
+  "glbSha256": "7573a07f5cc7f2a85a0f15f8c413142516669b08e8870d91b35ac5cb15954df4",
+  "blendSha256": "0e267b3eec87d980be24e6c1aee5f1b0afb32ba6a6ea5f5caae18fd92073e951",
+  "dimensionsGltfMm": [
+    26.226939633488655,
+    10.871638543903828,
+    50.147999078035355
+  ],
+  "meshObjects": 100,
+  "vertices": 3968,
+  "objects": [
+    {
+      "name": "plug_atx24_terminal_0_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.025073999539017677,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.021126000210642815,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_0_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.023750001564621925,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.022450001910328865,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_0_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.023587500676512718,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.022612502798438072,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_0_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017226940020918846,
+        -0.0239499993622303,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.020894862711429596,
+        -0.0010824534110724926
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_1_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.02087399922311306,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.016925999894738197,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_1_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.01954999938607216,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.018250001594424248,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_1_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0193875003606081,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.018412500619888306,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_1_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017187904566526413,
+        -0.019749999046325684,
+        -0.002950000111013651
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.01693703606724739,
+        -0.0010824616765603423
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_2_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.016674000769853592,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.01272599957883358,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_2_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.015350000001490116,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.01405000127851963,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_2_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.015187500976026058,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.014212500303983688,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_2_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017147580161690712,
+        -0.015550000593066216,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.012980913743376732,
+        -0.00108246854506433
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_3_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.012474000453948975,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.008526000194251537,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_3_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.011149999685585499,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.009850000962615013,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_3_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.010987500660121441,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.010012499988079071,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_3_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017106201499700546,
+        -0.011350000277161598,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.009026662446558475,
+        -0.0010824739001691341
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_4_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.008274000138044357,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.00432599987834692,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_4_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.006950000766664743,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0056500001810491085,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_4_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.006787500809878111,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.005812500137835741,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_4_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017065411433577538,
+        -0.007149999961256981,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.005074416287243366,
+        -0.001082477392628789
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_5_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.00407399982213974,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.00012599999899975955,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_5_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0027500002179294825,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.001449999981559813,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_5_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0025875000283122063,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0016125000547617674,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_5_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017035311087965965,
+        -0.002950000111013651,
+        -0.002950000111013651
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0011242693290114403,
+        -0.0010824791388586164
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_6_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.00012599999899975955,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        0.00407399982213974,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_6_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.001449999981559813,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0027500002179294825,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_6_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0016125000547617674,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0025875000283122063,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_6_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017035311087965965,
+        0.0011242693290114403,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0029499998781830072,
+        -0.0010824791388586164
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_7_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.00432599987834692,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        0.008274000138044357,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_7_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0056500001810491085,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        0.006950000766664743,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_7_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.005812500137835741,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.006787500809878111,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_7_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017065411433577538,
+        0.005074416287243366,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.007149999961256981,
+        -0.001082477392628789
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_8_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.008526000194251537,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        0.012474000453948975,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_8_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.009850000962615013,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        0.011149999685585499,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_8_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.010012499988079071,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.010987500660121441,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_8_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017106201499700546,
+        0.009026662446558475,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.011350000277161598,
+        -0.0010824739001691341
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_9_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.01272599957883358,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        0.016674000769853592,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_9_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.01405000127851963,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        0.015350000001490116,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_9_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.014212500303983688,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.015187500976026058,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_9_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017147580161690712,
+        0.012980913743376732,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.015550000593066216,
+        -0.00108246854506433
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_10_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.016925999894738197,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        0.02087399922311306,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_10_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.018250001594424248,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        0.01954999938607216,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_10_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.018412500619888306,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0193875003606081,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_10_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017187904566526413,
+        0.01693703606724739,
+        -0.002950000111013651
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.019749999046325684,
+        -0.0010824616765603423
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_11_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.021126000210642815,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        0.025073999539017677,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_11_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.022450001910328865,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        0.023750001564621925,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_11_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.022612502798438072,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.023587500676512718,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_11_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017226940020918846,
+        0.020894862711429596,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0239499993622303,
+        -0.0010824534110724926
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_12_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.025073999539017677,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.021126000210642815,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_12_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.023750001564621925,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.022450001910328865,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_12_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.023587500676512718,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.022612502798438072,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_12_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017226940020918846,
+        -0.0239499993622303,
+        0.0010824534110724926
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.020894862711429596,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_13_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.02087399922311306,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.016925999894738197,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_13_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.01954999938607216,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.018250001594424248,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_13_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0193875003606081,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.018412500619888306,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_13_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017187904566526413,
+        -0.019749999046325684,
+        0.0010824616765603423
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.01693703606724739,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_14_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.016674000769853592,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.01272599957883358,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_14_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.015350000001490116,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.01405000127851963,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_14_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.015187500976026058,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.014212500303983688,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_14_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017147580161690712,
+        -0.015550000593066216,
+        0.00108246854506433
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.012980913743376732,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_15_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.012474000453948975,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.008526000194251537,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_15_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.011149999685585499,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.009850000962615013,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_15_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.010987500660121441,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.010012499988079071,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_15_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017106201499700546,
+        -0.011350000277161598,
+        0.0010824736673384905
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.009026662446558475,
+        0.002950000111013651
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_16_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.008274000138044357,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.00432599987834692,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_16_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.006950000766664743,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0056500001810491085,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_16_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.006787500809878111,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.005812500137835741,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_16_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017065411433577538,
+        -0.007149999961256981,
+        0.001082477392628789
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0050744167529046535,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_17_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.00407399982213974,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.00012599999899975955,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_17_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0027500002179294825,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.001449999981559813,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_17_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0025875000283122063,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0016125000547617674,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_17_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017035311087965965,
+        -0.0029499998781830072,
+        0.0010824791388586164
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0011242693290114403,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_18_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.00012599999899975955,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        0.00407399982213974,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_18_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.001449999981559813,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0027500002179294825,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_18_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0016125000547617674,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0025875000283122063,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_18_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017035311087965965,
+        0.0011242693290114403,
+        0.0010824791388586164
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0029499998781830072,
+        0.002950000111013651
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_19_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.00432599987834692,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        0.008274000138044357,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_19_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0056500001810491085,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        0.006950000766664743,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_19_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.005812500137835741,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.006787500809878111,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_19_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017065411433577538,
+        0.005074416287243366,
+        0.001082477392628789
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.007149999961256981,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_20_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.008526000194251537,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        0.012474000453948975,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_20_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.009850000962615013,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        0.011149999685585499,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_20_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.010012499988079071,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.010987500660121441,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_20_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017106201499700546,
+        0.009026662446558475,
+        0.0010824739001691341
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.011350000277161598,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_21_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.01272599957883358,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        0.016674000769853592,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_21_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.01405000127851963,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        0.015350000001490116,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_21_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.014212500303983688,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.015187500976026058,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_21_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017147580161690712,
+        0.012980913743376732,
+        0.0010824684286490083
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.015550000593066216,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_22_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.016925999894738197,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        0.02087399922311306,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_22_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.018250001594424248,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        0.01954999938607216,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_22_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.018412500619888306,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0193875003606081,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_22_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017187904566526413,
+        0.01693703606724739,
+        0.0010824616765603423
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.019749999046325684,
+        0.002950000111013651
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_23_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.021126000210642815,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        0.025073999539017677,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_23_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.022450001910328865,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        0.023750001564621925,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_23_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.022612502798438072,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.023587500676512718,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_atx24_terminal_23_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017226940020918846,
+        0.020894862711429596,
+        0.0010824534110724926
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0239499993622303,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "split_housing_coupling_rail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.005000000353902578,
+        0.016574999317526817,
+        -0.003950000274926424
+      ],
+      "max": [
+        -0.003000000026077032,
+        0.017024999484419823,
+        0.003950000274926424
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "split_housing_coupling_rail.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        0.016574999317526817,
+        -0.003950000274926424
+      ],
+      "max": [
+        0.0020000000949949026,
+        0.017024999484419823,
+        0.003950000274926424
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_locking_latch_flexure",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0052414038218557835,
+        -0.0006500000599771738,
+        0.003344489959999919
+      ],
+      "max": [
+        0.006021654698997736,
+        0.0006500000017695129,
+        0.006797638721764088
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_atx24_locking_latch_paddle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0030000002589076757,
+        -0.003000000026077032,
+        0.0053980001248419285
+      ],
+      "max": [
+        0.007000000216066837,
+        0.003000000026077032,
+        0.006498000118881464
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

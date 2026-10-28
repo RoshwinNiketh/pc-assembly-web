@@ -1,0 +1,87 @@
+{
+  "id": "screw_m3",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\screw_m3_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\screw_m3_web_r001.blend",
+  "dimensionsGltfMm": [
+    7.350000320002437,
+    6.000000052154064,
+    6.000000052154064
+  ],
+  "meshObjects": 3,
+  "vertices": 72,
+  "objects": [
+    {
+      "name": "threaded_shaft",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0030000002589076757,
+        -0.0015000001294538379,
+        -0.0015000001294538379
+      ],
+      "max": [
+        0.0030000002589076757,
+        0.0015000001294538379,
+        0.0015000001294538379
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "cross_head",
+      "parent": null,
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002749999752268195,
+        -0.003000000026077032,
+        -0.003000000026077032
+      ],
+      "max": [
+        0.0042500002309679985,
+        0.003000000026077032,
+        0.003000000026077032
+      ],
+      "materials": [
+        "web_brushed_aluminium"
+      ]
+    },
+    {
+      "name": "driver_slot",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0042500002309679985,
+        -0.0020000000949949026,
+        -0.0002500000118743628
+      ],
+      "max": [
+        0.004350000061094761,
+        0.0020000000949949026,
+        0.0002500000118743628
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

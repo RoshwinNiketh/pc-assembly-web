@@ -1,0 +1,29 @@
+.workshop.assembly-layout{grid-template-columns:210px minmax(0,1fr) 270px;gap:16px;align-items:start}
+.workshop.parts-collapsed{grid-template-columns:minmax(0,1fr) 270px}
+.workshop [hidden]{display:none!important}
+.workshop .parts-panel,.workshop .actions-panel{max-height:calc(100vh - 150px);overflow:auto;scrollbar-width:thin}
+.workshop .workbench-canvas{height:clamp(470px,65vh,850px);min-height:470px;touch-action:none}
+.workshop .camera-toolbar{display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px;background:var(--surface);border-block:1px solid var(--line)}
+.workshop .camera-toolbar button{font-size:12px;padding:8px 10px}
+.workshop .context-controls{padding:0;margin:0;border:0;min-width:0}
+.workshop .context-controls>legend{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--mint);margin-bottom:14px}
+.workshop .context-controls:disabled{opacity:.65}
+.workshop .action-monitor{border-block:1px solid var(--line);padding:16px 20px;background:#172d30}
+.workshop .action-monitor>div:first-child{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.workshop .action-monitor [role=status]{color:var(--mint)}
+.workshop .action-monitor progress{width:100%;accent-color:var(--mint);height:8px;margin:12px 0}
+.workshop .action-monitor .action-row{align-items:center;font-size:12px}
+.workshop .action-monitor small{display:block;color:var(--muted);margin-top:10px}
+.workshop .wiring summary{cursor:pointer;min-height:44px;padding:12px 0;color:var(--mint)}
+.workshop .wiring>button{width:100%;margin:4px 0;text-align:left;font-size:12px}
+@media(min-width:1500px){.in-workspace.build-page{max-width:none;padding-inline:28px}}
+@media(max-width:1100px){.workshop.assembly-layout{grid-template-columns:170px minmax(0,1fr)}.workshop.parts-collapsed{grid-template-columns:minmax(0,1fr)}.workshop .actions-panel{grid-column:1/-1;max-height:none}.workshop .context-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.workshop .context-controls>h2{grid-column:1/-1}}
+@media(max-width:600px){.workshop.assembly-layout{display:flex}.workshop .workbench{order:-1}.workshop .workbench-canvas{height:450px;min-height:350px}.workshop .context-controls{display:block}.workshop .parts-panel{max-height:300px}.workshop .camera-toolbar{gap:5px}.workshop .action-monitor>div:first-child{flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){.workshop *{scroll-behavior:auto;transition:none!important}}
+
+.workshop .assembly-loading{position:absolute;inset:12px auto auto 12px;z-index:2;background:var(--surface);padding:12px;border:1px solid var(--line);border-radius:6px;font-size:12px}
+.workshop .workbench-canvas{position:relative}
+.workshop .prerequisite{display:block;color:var(--gold);font-size:11px;line-height:1.6;padding:2px 3px 8px}
+.workshop .actions-panel .action-monitor{margin:-1px -1px 18px;border-radius:6px}
+.workshop .actions-panel button{min-height:44px}
+.workshop .workbench-canvas:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}

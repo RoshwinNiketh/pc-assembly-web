@@ -1,0 +1,472 @@
+{
+  "id": "cpu_r5_5600x",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_r5_5600x_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r5_5600x_web_r001.blend",
+  "dimensionsGltfMm": [
+    6.335000274702907,
+    39.99999910593033,
+    39.99999910593033
+  ],
+  "meshObjects": 19,
+  "vertices": 16512,
+  "objects": [
+    {
+      "name": "cpu_substrate",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 196,
+      "faces": 176,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0003499999875202775,
+        -0.019999999552965164,
+        -0.019999999552965164
+      ],
+      "max": [
+        0.001449999981559813,
+        0.019999999552965164,
+        0.019999999552965164
+      ],
+      "materials": [
+        "pcb_green",
+        "gold"
+      ]
+    },
+    {
+      "name": "integrated_heat_spreader",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.00139999995008111,
+        -0.017500000074505806,
+        -0.017500000074505806
+      ],
+      "max": [
+        0.00430000014603138,
+        0.017500000074505806,
+        0.017500000074505806
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "AM4_gold_pin_array_illustrative",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 14112,
+      "faces": 9408,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0020000000949949026,
+        -0.01714722439646721,
+        -0.017170000821352005
+      ],
+      "max": [
+        0.0,
+        0.01714722439646721,
+        0.017170000821352005
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "pin_one_triangle",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 6,
+      "faces": 5,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0014600000577047467,
+        -0.01899999938905239,
+        -0.01899999938905239
+      ],
+      "max": [
+        0.001509999972768128,
+        -0.01600000075995922,
+        -0.01600000075995922
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "cpu_brand",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 426,
+      "faces": 619,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999485611916,
+        -0.008416500873863697,
+        0.004100000020116568
+      ],
+      "max": [
+        0.004335000179708004,
+        0.008191500790417194,
+        0.006157999858260155
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "cpu_model",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 962,
+      "faces": 1431,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999485611916,
+        -0.0037245999556034803,
+        -0.0021798000670969486
+      ],
+      "max": [
+        0.004335000179708004,
+        0.0038301998283714056,
+        -0.0006397999241016805
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "identification",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 82,
+      "faces": 119,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.004304999951273203,
+        -0.00146100006531924,
+        -0.007450000382959843
+      ],
+      "max": [
+        0.004334999714046717,
+        0.001417500083334744,
+        -0.006413500290364027
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        -0.0031999999191612005,
+        -0.004399999976158142
+      ],
+      "max": [
+        9.500000305706635e-05,
+        -0.0017999999690800905,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.001",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        -0.000699999975040555,
+        -0.004399999976158142
+      ],
+      "max": [
+        9.500000305706635e-05,
+        0.000699999975040555,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.002",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        0.0017999999690800905,
+        -0.004399999976158142
+      ],
+      "max": [
+        9.500000305706635e-05,
+        0.0031999999191612005,
+        -0.0031999999191612005
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.003",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        -0.0031999999191612005,
+        -0.0019000000320374966
+      ],
+      "max": [
+        9.500000305706635e-05,
+        -0.0017999999690800905,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.004",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        -0.000699999975040555,
+        -0.0019000000320374966
+      ],
+      "max": [
+        9.500000305706635e-05,
+        0.000699999975040555,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.005",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        0.0017999999690800905,
+        -0.0019000000320374966
+      ],
+      "max": [
+        9.500000305706635e-05,
+        0.0031999999191612005,
+        -0.000699999975040555
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.006",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        -0.0031999999191612005,
+        0.0006000000284984708
+      ],
+      "max": [
+        9.500000305706635e-05,
+        -0.0017999999690800905,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.007",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        -0.000699999975040555,
+        0.0006000000284984708
+      ],
+      "max": [
+        9.500000305706635e-05,
+        0.000699999975040555,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.008",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        0.0017999999690800905,
+        0.0006000000284984708
+      ],
+      "max": [
+        9.500000305706635e-05,
+        0.0031999999191612005,
+        0.0017999999690800905
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.009",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        -0.0031999999191612005,
+        0.003100000089034438
+      ],
+      "max": [
+        9.500000305706635e-05,
+        -0.0017999999690800905,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.010",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        -0.000699999975040555,
+        0.003100000089034438
+      ],
+      "max": [
+        9.500000305706635e-05,
+        0.000699999975040555,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "CPU_underside_decoupler.011",
+      "parent": "cpu_r5_5600x",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.00015500000154133886,
+        0.0017999999690800905,
+        0.003100000089034438
+      ],
+      "max": [
+        9.500000305706635e-05,
+        0.0031999999191612005,
+        0.00430000014603138
+      ],
+      "materials": [
+        "graphite"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

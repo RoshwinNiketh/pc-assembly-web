@@ -12,7 +12,10 @@
     "assets:blender": "\"G:/Blender Foundation/Blender 5.2/blender.exe\" --background --factory-startup --python scripts/build-web-assets.py",
     "assets:motherboards": "python scripts/prepare-motherboard-textures.py && \"G:/Blender Foundation/Blender 5.2/blender.exe\" --background --factory-startup --python-exit-code 1 --python scripts/build-motherboards.py && npm run assets:motherboards:validate && node scripts/package-motherboards.mjs && node scripts/import-web-assets.mjs",
     "assets:motherboards:validate": "\"G:/Blender Foundation/Blender 5.2/blender.exe\" --background --factory-startup --python-exit-code 1 --python scripts/validate-motherboards.py",
-    "assets:motherboards:render": "\"G:/Blender Foundation/Blender 5.2/blender.exe\" --background --factory-startup --python-exit-code 1 --python scripts/render-motherboards.py"
+    "assets:motherboards:render": "\"G:/Blender Foundation/Blender 5.2/blender.exe\" --background --factory-startup --python-exit-code 1 --python scripts/render-motherboards.py",
+    "assets:fidelity:validate": "\"G:/Blender Foundation/Blender 5.2/blender.exe\" --background --factory-startup --python-exit-code 1 --python scripts/fidelity/validate.py",
+    "assets:fidelity:import": "node scripts/fidelity/import-candidates.mjs",
+    "assets:fidelity:render": "\"G:/Blender Foundation/Blender 5.2/blender.exe\" --background --factory-startup --python-exit-code 1 --python scripts/fidelity/audit.py -- candidate"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

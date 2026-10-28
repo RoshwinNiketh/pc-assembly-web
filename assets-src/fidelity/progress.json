@@ -1,0 +1,1362 @@
+{
+  "version": 1,
+  "startedAt": "2026-10-27T18:00:21.028546+00:00",
+  "branch": "codex/model-fidelity-overhaul",
+  "baseCommit": "b5e9cc1dd377d062072f2d52a8f712f4fd0e7104",
+  "scope": {
+    "products": 26,
+    "ancillary": 2,
+    "tools": 8,
+    "total": 36
+  },
+  "activePhase": "09-reference-convergence",
+  "phases": {
+    "02-motherboards": [
+      "mb_asus_b650a",
+      "mb_msi_z790p",
+      "mb_gigabyte_b550m",
+      "mb_b550i_aorus"
+    ],
+    "03-cases": [
+      "case_lancool_216",
+      "case_nr200p",
+      "case_lancool_216_aio"
+    ],
+    "04-core": [
+      "cpu_i5_14600k",
+      "cpu_i9_14900k",
+      "cpu_i5_14400",
+      "cpu_r5_5600x",
+      "cpu_r7_7800x3d",
+      "ram_corsair_ddr5",
+      "ram_kingston_ddr4",
+      "ssd_990pro",
+      "ssd_sn770"
+    ],
+    "05-cooling": [
+      "cooler_ax120",
+      "cooler_laminar",
+      "cooler_le520",
+      "cooler_u12s_redux",
+      "cooler_le520_radiator"
+    ],
+    "06-graphics": [
+      "gpu_rtx4070s",
+      "gpu_rtx4090",
+      "gpu_rx7800xt"
+    ],
+    "07-power": [
+      "psu_focus1000",
+      "psu_rm650e",
+      "psu_rm850x",
+      "psu_sf750"
+    ],
+    "08-tools": [
+      "plug_atx24",
+      "plug_eps8",
+      "plug_pcie8",
+      "plug_gpu16",
+      "plug_fan4",
+      "plug_front2",
+      "screw_m3",
+      "paste_tool"
+    ]
+  },
+  "constraints": [
+    "Original Android and asset-library directories are read-only.",
+    "No commits, pushes, purchases or deployment.",
+    "Exactness cannot be inferred from successful loading or matching envelopes.",
+    "Keep unverified assets as candidates; do not silently replace the selected delivery."
+  ],
+  "nextAction": "Continue product-by-product reference convergence. Verify motherboard reverse details and internal mating anchors against exact-revision orthographic references, then converge GPU silhouettes and connector fit. The logged CC BY-NC 4090 needs its official authenticated download. Do not promote the current candidates as exact replicas.",
+  "assets": [
+    {
+      "id": "case_lancool_216",
+      "name": "case lancool 216",
+      "kind": "product",
+      "phase": "03-cases",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\case_lancool_216_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_lancool_216_web_r001.blend",
+        "sha256": "a55f57982043ffc3ba4e4373feb9f08afb812e348fd54587fee276aae7673943",
+        "blendSha256": "d8411dfd57c187960ce4d1d590458b56b48b7cba1fda2d4bce95fa29b6c7fd33",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://lian-li.com/product/lancool-216/"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\case_lancool_216_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_lancool_216_web_r002.blend",
+        "sha256": "1674c560282bd6198915efd45c51abe0857ef4d29a6953d0289198a83f365c5c",
+        "blendSha256": "c19789d0b8c21b6f0020386da5ffa258f33a8a788fea893e82da6f0d07607420",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Perforation diameter/pitch and internal sheet folds are visual estimates; a full manufacturer chassis CAD model was not available.",
+        "Existing frame, I/O placement, drive-cage and fan details still need physical measurement to certify all-angle exactness."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/case_lancool_216/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/case_lancool_216/all-views.jpg"
+    },
+    {
+      "id": "case_nr200p",
+      "name": "Cooler Master NR200P (original)",
+      "kind": "product",
+      "phase": "03-cases",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\case_nr200p_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_nr200p_web_r001.blend",
+        "sha256": "c2942170cdb08ca72dbc98591ff160e435e4b10df3ffa50631460452a656288f",
+        "blendSha256": "11a33f5f1698863072f5553b4150a27b48ac6e4f6e2da32d1f2876df9c9cdb08",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.coolermaster.com/en-global/products/masterbox-nr200p.html"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\case_nr200p_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_nr200p_web_r002.blend",
+        "sha256": "62f6443ced41d487f33abf6407044230eb5801d531312495b8f98a04db0036d8",
+        "blendSha256": "294e2b2730f73c6bd5cc2b9320a433edffa98362b0f10a1b68663146de1f38d5",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Perforation diameter/pitch and internal sheet folds are visual estimates; a full manufacturer chassis CAD model was not available.",
+        "Existing frame, I/O placement, drive-cage and fan details still need physical measurement to certify all-angle exactness."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/case_nr200p/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/case_nr200p/all-views.jpg"
+    },
+    {
+      "id": "cooler_ax120",
+      "name": "cooler ax120",
+      "kind": "product",
+      "phase": "05-cooling",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_ax120_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_ax120_web_r001.blend",
+        "sha256": "fbf57994018e7377cda564a32770c7744b7fafb659622110f97ff239ed738806",
+        "blendSha256": "99139f846dd6ceac534bf4e02db40e0804ae928cb26be7fc8d70c281fd9945be",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.thermalright.com/product/assassin-x-120-refined-se/"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_ax120_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_ax120_web_r002.blend",
+        "sha256": "b143bb9adf6f5d03c145ac9c2595cf02e6bd7922d8f81c225b134228e8957000",
+        "blendSha256": "8ca8754d53fb1bc81894d03e79f18f8dd86c308c4d6a70ab8f13ddcc37e887c3",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Cooler mounting kits, fins, screws and hidden coldplate details remain reconstructed estimates, pending exact revision/physical measurement."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cooler_ax120/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cooler_ax120/all-views.jpg"
+    },
+    {
+      "id": "cooler_laminar",
+      "name": "Intel Laminar RM1",
+      "kind": "product",
+      "phase": "05-cooling",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_laminar_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_laminar_web_r001.blend",
+        "sha256": "efbe85bc99cadeda9204ac462cfc85e7e12da919ddea3d264ca2fb99c638ac4a",
+        "blendSha256": "7225094530852cfc1068f326693bd9d32e7ee13dd9603e4378fc55a13ee21db8",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.intel.com/content/www/us/en/support/articles/000089190/processors/intel-core-processors.html"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_laminar_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_laminar_web_r002.blend",
+        "sha256": "891f206718c0911d5e6526ed248dc69ba6b801e137965c2175d50b85e9eab9a0",
+        "blendSha256": "c5e8aec985ddfc311c0af23947b1f7cd2d015279f0c8e6520748646948ed4722",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Cooler mounting kits, fins, screws and hidden coldplate details remain reconstructed estimates, pending exact revision/physical measurement."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cooler_laminar/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cooler_laminar/all-views.jpg"
+    },
+    {
+      "id": "cooler_le520",
+      "name": "cooler le520",
+      "kind": "product",
+      "phase": "05-cooling",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_le520_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_web_r001.blend",
+        "sha256": "fb77ee13f0b713bed998da12cee57e5c3991f883899fd319cc7da50e7088385a",
+        "blendSha256": "a65073cd7557856e4e184e8a483a27cc57938ed86375fadcaf2a8e3775b17728",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.deepcool.com/products/Cooling/cpuliquidcoolers/LE520-240mm-Liquid-CPU-Cooler-1851-1700-AM5/2024/16608.shtml"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_le520_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_web_r002.blend",
+        "sha256": "26a5d5ff0f732ba33d2281244e1f2e6600ccbffd6bbf133eef7b1c25d6c684f0",
+        "blendSha256": "2c0055aba9dacf5826656860c2c79b90ab99798aff3d044bb5b83d25a32247bd",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Cooler mounting kits, fins, screws and hidden coldplate details remain reconstructed estimates, pending exact revision/physical measurement."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cooler_le520/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cooler_le520/all-views.jpg"
+    },
+    {
+      "id": "cooler_u12s_redux",
+      "name": "cooler u12s redux",
+      "kind": "product",
+      "phase": "05-cooling",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_u12s_redux_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_u12s_redux_web_r001.blend",
+        "sha256": "c4ef9cc844cbe1c679dec2e632a1a16e117471f3e2fb61738865bc4d02cf93a0",
+        "blendSha256": "1692aa4700b94bf3b5497d13968dd1c18ee3afc5ebacd36473b960a05f816cbc",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.noctua.at/en/products/nh-u12s-redux/specifications",
+        "https://www.noctua.at/en/3d-cad-models",
+        "https://www.noctua.at/en/products/nf-p12-redux-1700-pwm/downloads"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_u12s_redux_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_u12s_redux_web_r002.blend",
+        "sha256": "0b05e20b439afc03ec9185eabeef5b23146f25241f79d0c47e0b00f2a49706fa",
+        "blendSha256": "86cea70ed848d0ad5b9597d0a4ef4e4f85369074beb85610afe3d5625b6ae816",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Cooler mounting kits, fins, screws and hidden coldplate details remain reconstructed estimates, pending exact revision/physical measurement.",
+        "Noctua public CAD deliberately modifies impeller/internal frame details while retaining external/mount dimensions. See the unmodified vendor README; visualization/integration only, not manufacturing or airflow simulation."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cooler_u12s_redux/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cooler_u12s_redux/all-views.jpg"
+    },
+    {
+      "id": "cpu_i5_14600k",
+      "name": "Intel Core i5-14600K",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_i5_14600k_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i5_14600k_web_r001.blend",
+        "sha256": "6c532f8666def9164e2667b5609a3a322dd66205a966a26276d181d753efcb50",
+        "blendSha256": "d25358cd8a506c8183473845893f66c9a95eb3ee81c994f7d6c39e4724ba63d3",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://cdrdv2-public.intel.com/743844/743844-015.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_i5_14600k_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i5_14600k_web_r002.blend",
+        "sha256": "ade0eb13a9e1a11f744528f031f8b9cc3e7675317b14bad4725dfd97714077f9",
+        "blendSha256": "2a68f634c96c16120ba8f284f1a91f5e5e101d9baf8631b61dd3224baee42c2f",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "IHS local profiles, etching and component locations remain visual estimates. Exact land/pin map and package stepping require a matching underside reference; existing contact arrays remain illustrative."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cpu_i5_14600k/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cpu_i5_14600k/all-views.jpg"
+    },
+    {
+      "id": "cpu_i9_14900k",
+      "name": "Intel Core i9-14900K",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_i9_14900k_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i9_14900k_web_r001.blend",
+        "sha256": "5e44081ca2a27f777c2cefa17c766d04ad6ca31620e68c5bea6099278940416a",
+        "blendSha256": "a8c3db9243ba2d4dc5ae3589a14c4f29a38c407c9e5c0a3008725ba22063d936",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://cdrdv2-public.intel.com/743844/743844-015.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_i9_14900k_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i9_14900k_web_r002.blend",
+        "sha256": "725ed8e2151eb4517ea24bc0310fbcaa601085884c13ae4dd8d7c362647c4fa7",
+        "blendSha256": "2c2f4bba2b4d338cfb8ddf276e4a9935b03de86dcd439173ab3a905dfb860083",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "IHS local profiles, etching and component locations remain visual estimates. Exact land/pin map and package stepping require a matching underside reference; existing contact arrays remain illustrative."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cpu_i9_14900k/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cpu_i9_14900k/all-views.jpg"
+    },
+    {
+      "id": "cpu_r5_5600x",
+      "name": "AMD Ryzen 5 5600X",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_r5_5600x_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r5_5600x_web_r001.blend",
+        "sha256": "edaa1e1fe29be5df196ca4bdca0cc642d3c80953867ecd91227b9302bb7f14aa",
+        "blendSha256": "2dbc0d7a63b0fbd4f80cd6ad9569e7f72b42f45b74c8bc3f74fce9b840befc16",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600x.html"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_r5_5600x_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r5_5600x_web_r002.blend",
+        "sha256": "abd97a7cd07eead7e34e1d2b1f0c4f14bed7da0752778a4e0665f0ebf548b29f",
+        "blendSha256": "c86c66a4b4d6050f5c27c0925cb54ebcd76191b91c58d917d96a383125e223fe",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "IHS local profiles, etching and component locations remain visual estimates. Exact land/pin map and package stepping require a matching underside reference; existing contact arrays remain illustrative."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cpu_r5_5600x/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cpu_r5_5600x/all-views.jpg"
+    },
+    {
+      "id": "cpu_r7_7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_r7_7800x3d_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r7_7800x3d_web_r001.blend",
+        "sha256": "e13caf04bbcbb656e10bc0abc8dc5fec0ba1d1b6ae7b7b72f48333467b79aff6",
+        "blendSha256": "a1a567f3b07fda02f7d1771a7f2f81706dcb1a6dbd5e09ffb705e004ab8d0be8",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800x3d.html"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_r7_7800x3d_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_r7_7800x3d_web_r002.blend",
+        "sha256": "e8ec3c9fca187d405b8cd3a71cc60aa1878e803e30bef4f8f16a866abbb0fb89",
+        "blendSha256": "5908792d3ad386050d35babf81ec3d1dd3191d025c3649101e59c7893d4ed717",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "IHS local profiles, etching and component locations remain visual estimates. Exact land/pin map and package stepping require a matching underside reference; existing contact arrays remain illustrative."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cpu_r7_7800x3d/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cpu_r7_7800x3d/all-views.jpg"
+    },
+    {
+      "id": "gpu_rtx4070s",
+      "name": "NVIDIA RTX 4070 SUPER Founders Edition",
+      "kind": "product",
+      "phase": "06-graphics",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\gpu_rtx4070s_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rtx4070s_web_r001.blend",
+        "sha256": "d54fa1fc06d3de22f7c1f05adedad70c680bc380d330dd59b57a07015138392f",
+        "blendSha256": "9b2541afb22f82edc3b238486485b44d3379f6a448fd2f6c519bae766d5f2947",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/",
+        "https://www.nvidia.com/content/geforce-gtx/GEFORCE_RTX_4070_SUPER_User_Guide_Rev1.pdf",
+        "https://www.thefpsreview.com/2024/01/16/nvidia-geforce-rtx-4070-super-founders-edition-video-card-review/"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\gpu_rtx4070s_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rtx4070s_web_r002.blend",
+        "sha256": "55892c6c34834b80c02e77813d07bb9c9a5bf62525cc7bc8371187c63e690e64",
+        "blendSha256": "22cf3e871c5541768a01b3742c7fee44bc88b95d07566f5997192fab3ebcfb75",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Frame contours, fan blade profiles, fin spacing and hidden PCB routing still need exact-product geometry/reference correction. These candidates are not all-angle replicas.",
+        "Display-port shell dimensions are interface estimates; bracket apertures and power-interface mating frames need physical alignment review."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/gpu_rtx4070s/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/gpu_rtx4070s/all-views.jpg"
+    },
+    {
+      "id": "gpu_rtx4090",
+      "name": "NVIDIA RTX 4090 Founders Edition",
+      "kind": "product",
+      "phase": "06-graphics",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\gpu_rtx4090_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rtx4090_web_r001.blend",
+        "sha256": "22b8abbdf764f42c0a73464ee08445c8be7db0c164f2d8e56644429e1acfd37e",
+        "blendSha256": "c9b57bb85cb2f21df916d1aba69d51e95d13f026be4a9fb072067a68050ebb5b",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\gpu_rtx4090_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rtx4090_web_r002.blend",
+        "sha256": "e98995769134e20a3d86b0e73291549f35081219af630efcfa57afa589c54930",
+        "blendSha256": "59e5f73bdafcc8d094e6b5596e10cd61365b4fae54af024a097dfa97eb088bfc",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Frame contours, fan blade profiles, fin spacing and hidden PCB routing still need exact-product geometry/reference correction. These candidates are not all-angle replicas.",
+        "Display-port shell dimensions are interface estimates; bracket apertures and power-interface mating frames need physical alignment review."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/gpu_rtx4090/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/gpu_rtx4090/all-views.jpg"
+    },
+    {
+      "id": "gpu_rx7800xt",
+      "name": "AMD Radeon RX 7800 XT reference",
+      "kind": "product",
+      "phase": "06-graphics",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\gpu_rx7800xt_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rx7800xt_web_r001.blend",
+        "sha256": "66a6504c64bfd9d2a7edf3d8cc6b524636ba1f7f0885cf63600d9aa9b512b566",
+        "blendSha256": "3a8b5ad1d9f34881cd600ccddc44b06982ea954fd10f1f00c368bf7eaf1f6c5b",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html",
+        "https://www.digitalcitizen.life/amd-radeon-rx-7800-xt-review/"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\gpu_rx7800xt_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\gpu_rx7800xt_web_r002.blend",
+        "sha256": "253dc3d797d596b152d5f4e276bc4d896edaaf487f24d16976710e7ecab0f296",
+        "blendSha256": "046a328d4115a80e347cec0400d7ce452348261617c0d3c5bbe604e39f497de8",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Frame contours, fan blade profiles, fin spacing and hidden PCB routing still need exact-product geometry/reference correction. These candidates are not all-angle replicas.",
+        "Display-port shell dimensions are interface estimates; bracket apertures and power-interface mating frames need physical alignment review."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/gpu_rx7800xt/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/gpu_rx7800xt/all-views.jpg"
+    },
+    {
+      "id": "mb_asus_b650a",
+      "name": "ASUS ROG STRIX B650-A GAMING WIFI",
+      "kind": "product",
+      "phase": "02-motherboards",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_asus_b650a_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_asus_b650a_web_r002.blend",
+        "sha256": "4b475e5adbf19b63fb77d4216f2ed36dccd4b38a5534efa2bcfc6fddd17e35bc",
+        "blendSha256": "fc619096bca65110670a820e940acc3787ec6af9a492b4cb1b7119fb1630fd70",
+        "revision": "web_r002"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://rog.asus.com/us/motherboards/rog-strix/rog-strix-b650-a-gaming-wifi-model/spec/",
+        "https://rog.asus.com/motherboards/rog-strix/rog-strix-b650-a-gaming-wifi-model/",
+        "https://pausehardware.com/test-asus-rog-strix-b650-a-gaming-wifi/3/",
+        "https://analytika.sk/fileadmin/user_upload/developer_specs_atx2_2.PDF",
+        "https://www.protocase.com/resources/how-to-design-for-motherboards/How-to-Design-Enclosures-for-Motherboard.pdf",
+        "https://www.intel.sg/content/dam/doc/technical-specification/usb3-internal-connector-cable-specification.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_asus_b650a_web_r004.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_asus_b650a_web_r004.blend",
+        "sha256": "0de3ef0dc0a03e5aead16504665fc740a2459719b5781a7f35ff25a9c7e15c4f",
+        "blendSha256": "191e67188c199f397415454ebb52f1ffc26764119499337ab2b3b08fbb443808",
+        "revision": "web_r004"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+        "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation.",
+        "Rear-I/O uses nominal Intel ATX geometry; exact connector housing lengths, modern integrated-shield lips and case mating remain to be verified.",
+        "ASUS relief correction is constrained by PCB/cover limits; its camera, cap height and intermediate surfaces remain estimates. CPU/DIMM/PCIe anchor positions were retained and need independent fit verification."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/mb_asus_b650a/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/mb_asus_b650a/all-views.jpg"
+    },
+    {
+      "id": "mb_gigabyte_b550m",
+      "name": "GIGABYTE B550M DS3H rev.1.0",
+      "kind": "product",
+      "phase": "02-motherboards",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_gigabyte_b550m_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_gigabyte_b550m_web_r002.blend",
+        "sha256": "79ff48d743db4413bdfc36dfe261f71f36efef41e111c65112098ede47555413",
+        "blendSha256": "af37889fa5fa3e2952843e30c4e61da7e9d7154a8e200e6816c6700aacd54b99",
+        "revision": "web_r002"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-10-11-12-13/sp",
+        "https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-10-11-12-13",
+        "https://analytika.sk/fileadmin/user_upload/developer_specs_atx2_2.PDF",
+        "https://www.protocase.com/resources/how-to-design-for-motherboards/How-to-Design-Enclosures-for-Motherboard.pdf",
+        "https://www.intel.sg/content/dam/doc/technical-specification/usb3-internal-connector-cable-specification.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_gigabyte_b550m_web_r004.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_gigabyte_b550m_web_r004.blend",
+        "sha256": "44b56db87d344d9c1b3b99da74c0ee19ed11ef7c7c0ad7df3bcfaec1bc5d455d",
+        "blendSha256": "2c572920529c569bc4dcf4b408b91f37de25bd7929226feedd8a7946e50b0665",
+        "revision": "web_r004"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+        "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation.",
+        "Rear-I/O uses nominal Intel ATX geometry; exact connector housing lengths, modern integrated-shield lips and case mating remain to be verified."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/mb_gigabyte_b550m/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/mb_gigabyte_b550m/all-views.jpg"
+    },
+    {
+      "id": "mb_msi_z790p",
+      "name": "MSI PRO Z790-P WIFI (DDR5)",
+      "kind": "product",
+      "phase": "02-motherboards",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_msi_z790p_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_msi_z790p_web_r002.blend",
+        "sha256": "a114cff9e222d004c14a3afe3b5af2603968be18a99771aa1a70e88c175f2399",
+        "blendSha256": "f7f50c9f9adb186e49e7f27e84ff0ef36b3159a9e6e90c5ff1c42988e80ec610",
+        "revision": "web_r002"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.msi.com/Motherboard/PRO-Z790-P-WIFI/Specification",
+        "https://www.msi.com/Motherboard/PRO-Z790-P-WIFI",
+        "https://analytika.sk/fileadmin/user_upload/developer_specs_atx2_2.PDF",
+        "https://www.protocase.com/resources/how-to-design-for-motherboards/How-to-Design-Enclosures-for-Motherboard.pdf",
+        "https://www.intel.sg/content/dam/doc/technical-specification/usb3-internal-connector-cable-specification.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_msi_z790p_web_r004.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_msi_z790p_web_r004.blend",
+        "sha256": "19ea56c29248167edd719b1acfc1b57ec7f24aa69e456833fd079560be8e0fd3",
+        "blendSha256": "a004e79a75e6ef61054ebc253f0bb80df760126a0246d09ad369f0ffbcb16948",
+        "revision": "web_r004"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+        "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation.",
+        "Rear-I/O uses nominal Intel ATX geometry; exact connector housing lengths, modern integrated-shield lips and case mating remain to be verified."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/mb_msi_z790p/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/mb_msi_z790p/all-views.jpg"
+    },
+    {
+      "id": "psu_focus1000",
+      "name": "SEASONIC FOCUS GX-1000 (FX)",
+      "kind": "product",
+      "phase": "07-power",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\psu_focus1000_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_focus1000_web_r001.blend",
+        "sha256": "3575a313b22d2d111a43a146117c3b96b6bca27786f0b3d65d1af2b7ca493d0e",
+        "blendSha256": "0b55387db3c69f35c212a7ff9e27e100fc0c831b5ae40aa1f5cf3a049b8a1ba4",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://seasonic.com/wp-content/uploads/2024/04/FOCUS-GX-FX.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\psu_focus1000_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_focus1000_web_r002.blend",
+        "sha256": "a5d4b0ea78f5bf95f577db263e590a91dad99bc0cf8ac6e8caebbbcd3c95068e",
+        "blendSha256": "a70ade76bfeedae9d44c019e480a8d3fda29f7bc2512dec573611c65b9728954",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Exact side/rating artwork, modular keying/layout, stamped vents and internal component arrangement still require matching-revision reference verification. Electrical pinouts are not inferred from geometry."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/psu_focus1000/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/psu_focus1000/all-views.jpg"
+    },
+    {
+      "id": "psu_rm650e",
+      "name": "CORSAIR RM650e ATX 3.1",
+      "kind": "product",
+      "phase": "07-power",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\psu_rm650e_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_rm650e_web_r001.blend",
+        "sha256": "e6ce02c50cc1666546cba87fd17900ae3a8b2856fbfcf3852c06cbf9410158be",
+        "blendSha256": "c9ebcc7ae0e654d8bee1bac627317db63fb9abaa3dbc18d5e345b18fdb67d1a1",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.corsair.com/us/en/p/psu/CP-9020302-NA/rme-series-rm650e-fully-modular-low-noise-atx-power-supply-cp-9020302-na"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\psu_rm650e_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_rm650e_web_r002.blend",
+        "sha256": "cca5aaf5dc90c0cce7f289e4b27c1b3d3eb85f65a566b566c25801617fd06807",
+        "blendSha256": "4bbf591548d7e163f459b760daf3b6ad015f34cf287df34315735636c1b81c23",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Exact side/rating artwork, modular keying/layout, stamped vents and internal component arrangement still require matching-revision reference verification. Electrical pinouts are not inferred from geometry."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/psu_rm650e/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/psu_rm650e/all-views.jpg"
+    },
+    {
+      "id": "psu_rm850x",
+      "name": "CORSAIR RM850x (2018)",
+      "kind": "product",
+      "phase": "07-power",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\psu_rm850x_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_rm850x_web_r001.blend",
+        "sha256": "92906847e1ba495fbd4e078b8edf3ff2147f1b5ff6a6a130d488a1b96ffdc993",
+        "blendSha256": "b15e7f0b3c537dc80a73f95736ff85329f47148b6ef7280704f5fe1cd9c10be3",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.corsair.com/us/en/p/psu/cp-9020180-na/rmx-series-rm850x-850-watt-80-plus-gold-certified-fully-modular-psu-cp-9020180-na"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\psu_rm850x_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_rm850x_web_r002.blend",
+        "sha256": "85227a8dedd8d89795117b053b4fb2eacf18ca02f1133ed1405817b13d91a72c",
+        "blendSha256": "7408553e74553baf5becda9a47d87806b087d1e77a5207b33c71c3abc70ce621",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Exact side/rating artwork, modular keying/layout, stamped vents and internal component arrangement still require matching-revision reference verification. Electrical pinouts are not inferred from geometry."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/psu_rm850x/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/psu_rm850x/all-views.jpg"
+    },
+    {
+      "id": "ram_corsair_ddr5",
+      "name": "CORSAIR VENGEANCE RGB",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ram_corsair_ddr5_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ram_corsair_ddr5_web_r001.blend",
+        "sha256": "999986aa1c8fedb3c53231eecffeeb793a98d2de1ff2174c1ae5bc0c0e84ea55",
+        "blendSha256": "978571129cf5c17aeef137fed4ac99bf66a2337eb6c5969f05f2d1d5aceb13e2",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.corsair.com/us/en/p/memory/cmh32gx5m2b6000c30/vengeance-rgb-32gb-2x16gb-ddr5-dram-6000mt-s-c30-memory-kit-black-cmh32gx5m2b6000c30",
+        "https://help.corsair.com/hc/en-us/articles/34381966388881-RAM-Memory-Module-Dimensions"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ram_corsair_ddr5_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ram_corsair_ddr5_web_r002.blend",
+        "sha256": "b8ecdd04be96393c2cc0e46507d81ffa52fd37ef3c5a6821bc2d94edfc8fe5fa",
+        "blendSha256": "1f37cd8ce784a8de16fad90226bc9b1714d29966f72e62a587586ef5e24df87a",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Spreader moulding/rib outlines and exact PCB population require higher-resolution matching-SKU references. Sticker shows product identity, not an invented serial number."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/ram_corsair_ddr5/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/ram_corsair_ddr5/all-views.jpg"
+    },
+    {
+      "id": "ram_kingston_ddr4",
+      "name": "KINGSTON FURY BEAST",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ram_kingston_ddr4_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ram_kingston_ddr4_web_r001.blend",
+        "sha256": "5764e1c7f9207b8a0284beb7b100895c960ca305ca6a38bf7a5338b544471bc6",
+        "blendSha256": "75a65712a99c5a4edb2e8b4c4d5fc9d0695f7858eec0e69fc97f1c85671ed825",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.kingston.com/dataSheets/KF432C16BBK2_16.pdf",
+        "https://www.kingston.com/datasheets/KF432C16BBK2_16.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ram_kingston_ddr4_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ram_kingston_ddr4_web_r002.blend",
+        "sha256": "7accb01974f6c40eb3fe30d7cf115e998dbd089d7a300ad15d7aec86c8ab8edb",
+        "blendSha256": "154eeba31a5cb120cc739ee810e851cb0fd45929acfc0245f4a15b7414d060d8",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Spreader moulding/rib outlines and exact PCB population require higher-resolution matching-SKU references. Sticker shows product identity, not an invented serial number."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/ram_kingston_ddr4/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/ram_kingston_ddr4/all-views.jpg"
+    },
+    {
+      "id": "ssd_990pro",
+      "name": "SAMSUNG 990 PRO 2TB",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ssd_990pro_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ssd_990pro_web_r001.blend",
+        "sha256": "fc0482adf91f6d8ddc05ab483b4bf408bd9056633dbc0f7ee24db06a74e20151",
+        "blendSha256": "52a189d93e81d8338eb1502351c689fc392f0183163e764b1ffbbd6664e7f03c",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+        "https://www.tech-critter.com/samsung-990-pro-2tb-review/"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ssd_990pro_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ssd_990pro_web_r002.blend",
+        "sha256": "b7fdf31973cbd36f8c402142f68d2d55c1321a5dcd3bbe1af71baaa7ec24ad8c",
+        "blendSha256": "a17bdf228440dc55d733656653779e5313d6fad74cdfb35e27ffd9464022ca6f",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Passive positions and label typography are reconstructed, not a traced production PCB revision. Exact reverse regulatory artwork and NAND/DRAM package dimensions need matching 2 TB photographs."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/ssd_990pro/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/ssd_990pro/all-views.jpg"
+    },
+    {
+      "id": "ssd_sn770",
+      "name": "WD_BLACK SN770 1TB",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ssd_sn770_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ssd_sn770_web_r001.blend",
+        "sha256": "df57342673f4c7971f7c4a5d6e031869f92e70dd9429bef65daa2b600e3eae2a",
+        "blendSha256": "e312757b6f0d10dc1326c9b53a2cf03a214774863012e553f551b6918d054ed1",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/western-digital/product/internal-drives/wd-black-ssd/product-brief-wd-black-sn770-nvme-ssd.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\ssd_sn770_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\ssd_sn770_web_r002.blend",
+        "sha256": "700a1d857fb633a8bea5a8f669b096b5a43fa531b9b563df8c75f88c5d297f05",
+        "blendSha256": "05467901a50f887f83a315a3817a473c65d5d6b1cc68aa233e53552c1f45d958",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Passive positions and label typography are reconstructed, not a traced production PCB revision. Exact reverse regulatory artwork and NAND/DRAM package dimensions need matching 2 TB photographs."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/ssd_sn770/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/ssd_sn770/all-views.jpg"
+    },
+    {
+      "id": "cooler_le520_radiator",
+      "name": "cooler le520 radiator",
+      "kind": "ancillary",
+      "phase": "05-cooling",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_le520_radiator_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_radiator_web_r001.blend",
+        "sha256": "5c5540226197f107c7b51115e4aa99544f21a0a6fc965606525df036740d0393",
+        "blendSha256": "d752912e00d8ce9e24d57293f794cccd6f47c90a7afba4636e4d2f4c09e224ea",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.deepcool.com/products/Cooling/cpuliquidcoolers/LE520-240mm-Liquid-CPU-Cooler-1851-1700-AM5/2024/16608.shtml"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_le520_radiator_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_radiator_web_r002.blend",
+        "sha256": "81a814d7afefc4689962628a69a5303d4c486eb2a395f3d1df6de8c9b60bce27",
+        "blendSha256": "fcdca8970053c1424ba8052f9203c2f8df55f77c4f8f0f745e59ca8db45a3de4",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Cooler mounting kits, fins, screws and hidden coldplate details remain reconstructed estimates, pending exact revision/physical measurement."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cooler_le520_radiator/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cooler_le520_radiator/all-views.jpg"
+    },
+    {
+      "id": "case_lancool_216_aio",
+      "name": "case lancool 216 aio",
+      "kind": "ancillary",
+      "phase": "03-cases",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\case_lancool_216_aio_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_lancool_216_aio_web_r001.blend",
+        "sha256": "12456dc98ac7844d33e4c87c5fd2b0aabf72ac3e7396b8989017ed88b8444db3",
+        "blendSha256": "58d3b48ad2bf24972075b2d417a0051a2d3a00ac66652dcc9273b3b13f6ccf54",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://lian-li.com/product/lancool-216/"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\case_lancool_216_aio_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_lancool_216_aio_web_r002.blend",
+        "sha256": "84d024dd52196d6fc99b81cf5555a34db759e32abdf0e27d2f41c2001f6d6b54",
+        "blendSha256": "3d0d66b478c775111eaec8b424ad8ca3ca042e9887b2c56bc4e264826bbfc0c7",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Perforation diameter/pitch and internal sheet folds are visual estimates; a full manufacturer chassis CAD model was not available.",
+        "Existing frame, I/O placement, drive-cage and fan details still need physical measurement to certify all-angle exactness."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/case_lancool_216_aio/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/case_lancool_216_aio/all-views.jpg"
+    },
+    {
+      "id": "mb_b550i_aorus",
+      "name": "GIGABYTE B550I AORUS PRO AX rev.1.0",
+      "kind": "product",
+      "phase": "02-motherboards",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_b550i_aorus_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_b550i_aorus_web_r002.blend",
+        "sha256": "9e0f5b7dcc92751f7da98874fd35b2049ab711235b8927bbec39cc106ddf6285",
+        "blendSha256": "622228886d9c95c3667e88b928d5038576ff2cc0a8409d0dab7b845a2f07a0d3",
+        "revision": "web_r002"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-10/sp",
+        "https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-10",
+        "https://unikoshardware.com/2020/07/90a-mosfet-b550i-aorus-pro-ax-review-english.html",
+        "https://analytika.sk/fileadmin/user_upload/developer_specs_atx2_2.PDF",
+        "https://www.protocase.com/resources/how-to-design-for-motherboards/How-to-Design-Enclosures-for-Motherboard.pdf",
+        "https://www.intel.sg/content/dam/doc/technical-specification/usb3-internal-connector-cable-specification.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_b550i_aorus_web_r004.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_b550i_aorus_web_r004.blend",
+        "sha256": "593feb94c100899ad48144e86ea409e8fc4a07fbd61ff84e1d52041372ce45c3",
+        "blendSha256": "adc8b13f46c4207a15d597dec59bc40d6d08e85562bf924cb0dc1e58b7429620",
+        "revision": "web_r004"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+        "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation.",
+        "Rear plate thickness/fold depth and tiny rear components remain visual estimates; reviewer photographs are references only, not exported textures.",
+        "Rear-I/O uses nominal Intel ATX geometry; exact connector housing lengths, modern integrated-shield lips and case mating remain to be verified."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/mb_b550i_aorus/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/mb_b550i_aorus/all-views.jpg"
+    },
+    {
+      "id": "psu_sf750",
+      "name": "Corsair SF750 (2024)",
+      "kind": "product",
+      "phase": "07-power",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\psu_sf750_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_sf750_web_r001.blend",
+        "sha256": "f2af2eb81f31b893eeecb37efc5d1fb20370f546c718b203a7deb5b63280fb59",
+        "blendSha256": "e7e16674463924ddabdab68e409c00993c1ad09809bc272a54576f0404ba15ee",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.corsair.com/us/en/p/psu/cp-9020284-na/sf-series-sf750-fully-modular-80-plus-platinum-sfx-power-supply-cp-9020284-na"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\psu_sf750_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\psu_sf750_web_r002.blend",
+        "sha256": "8063894dff654d71035e2a77a6fdab1323e443aba272c31a1f618cacdd7e26d3",
+        "blendSha256": "08dd982ae7006a42b6beb9f0e4b9272bbb1bc2a2d905d084e2998aa75e9ac328",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Exact side/rating artwork, modular keying/layout, stamped vents and internal component arrangement still require matching-revision reference verification. Electrical pinouts are not inferred from geometry.",
+        "SF750 port layout and estimated Micro-Fit-style mouldings need an orthographic photo before installation frames can be aligned. Fan perforation layout is traced in style from the official gallery, not manufacturer CAD."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/psu_sf750/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/psu_sf750/all-views.jpg"
+    },
+    {
+      "id": "plug_atx24",
+      "name": "plug_atx24",
+      "kind": "tool",
+      "phase": "08-tools",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_atx24_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_atx24_web_r001.blend",
+        "sha256": "47fe6fd32d75c7b5871f5dc89ec34ab6b1afd934180b2d710acf52d69a2ae5bd",
+        "blendSha256": "108cca2995503175274fcb63110cbcad9db27a25ffddac9aa71e31e81d0fec90",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.molex.com/en-us/products/part-detail/0039012240"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_atx24_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_atx24_web_r002.blend",
+        "sha256": "7573a07f5cc7f2a85a0f15f8c413142516669b08e8870d91b35ac5cb15954df4",
+        "blendSha256": "0e267b3eec87d980be24e6c1aee5f1b0afb32ba6a6ea5f5caae18fd92073e951",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Generic training geometry. Exact cable housing key maps, moulding profiles, crimp variants and product-specific dimensions require physical/interface drawing review. No electrical pinout certification is implied."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/plug_atx24/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/plug_atx24/all-views.jpg"
+    },
+    {
+      "id": "plug_eps8",
+      "name": "plug_eps8",
+      "kind": "tool",
+      "phase": "08-tools",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_eps8_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_eps8_web_r001.blend",
+        "sha256": "ec5fb8903aae25d176b638db4483fe0ae0e954f94f29f255925a4ea4cd8129a9",
+        "blendSha256": "554cee0b1fd6e549176885eae9b5824951fd4171b040cf26e43c47c0d70909c4",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.molex.com/en-us/products/part-detail/0039012240"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_eps8_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_eps8_web_r002.blend",
+        "sha256": "8b102714f7fd3c8006ac59f7fb30b15314972617bd0be8b2155a949f31b77524",
+        "blendSha256": "f0c91bb90fb041d1e0fc9d19e7bf650f6d8715fc274b666a12cc95270f05e9d7",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Generic training geometry. Exact cable housing key maps, moulding profiles, crimp variants and product-specific dimensions require physical/interface drawing review. No electrical pinout certification is implied."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/plug_eps8/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/plug_eps8/all-views.jpg"
+    },
+    {
+      "id": "plug_pcie8",
+      "name": "plug_pcie8",
+      "kind": "tool",
+      "phase": "08-tools",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_pcie8_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_pcie8_web_r001.blend",
+        "sha256": "ec5fb8903aae25d176b638db4483fe0ae0e954f94f29f255925a4ea4cd8129a9",
+        "blendSha256": "61f42e85e24cd4d66345d24d167a2a85b1e7c251656c1d53fb1b4817e3d797de",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.molex.com/en-us/products/part-detail/0039012240"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_pcie8_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_pcie8_web_r002.blend",
+        "sha256": "deac06b058c936af2abf238ed1d32c11c53257c1a8fad1c826a03cc41af503af",
+        "blendSha256": "ef62f42ccf10e63ed8fa0658f46403157f1de0716991b38953e14c1b26e9268a",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Generic training geometry. Exact cable housing key maps, moulding profiles, crimp variants and product-specific dimensions require physical/interface drawing review. No electrical pinout certification is implied."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/plug_pcie8/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/plug_pcie8/all-views.jpg"
+    },
+    {
+      "id": "plug_gpu16",
+      "name": "plug_gpu16",
+      "kind": "tool",
+      "phase": "08-tools",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_gpu16_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_gpu16_web_r001.blend",
+        "sha256": "08accf395d595fa46e739cf48267013e85b555b99cd02ef63e2ad690e460c5ad",
+        "blendSha256": "eb7c5f823dc913fe17ee54704ae5960e93c28e0629101e9779e4438893508b33",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.amphenol-cs.com/product-series/minitek-pwr-cem-5-pcie.html"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_gpu16_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_gpu16_web_r002.blend",
+        "sha256": "682814745e8e74398b0234baa3a21863ef189a9405409c9f083511528957d7fa",
+        "blendSha256": "7052d550a304635e56209d55dac9caa3b007f3d70d86a9e1ccf90e31d354b307",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Generic training geometry. Exact cable housing key maps, moulding profiles, crimp variants and product-specific dimensions require physical/interface drawing review. No electrical pinout certification is implied."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/plug_gpu16/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/plug_gpu16/all-views.jpg"
+    },
+    {
+      "id": "plug_fan4",
+      "name": "plug_fan4",
+      "kind": "tool",
+      "phase": "08-tools",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_fan4_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_fan4_web_r001.blend",
+        "sha256": "7a439bf45a5534df2478aa356946905709765eff034b10f2dec41a63255f6383",
+        "blendSha256": "34e770d0e0e38faf773ec8e26a0efdc077d0a68e007afd29868dad8bbd8fc6f0",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.molex.com/en-us/products/series-chart/47054"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_fan4_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_fan4_web_r002.blend",
+        "sha256": "9cd21ba9f059a868b1ecb8d6c1f7448920cc2747e46010b7c1737ff9f87dad8a",
+        "blendSha256": "ca27f38bf37d74623a675bc1661474bfa99bc377a0ed33ce7e9368cac96d5689",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Generic training geometry. Exact cable housing key maps, moulding profiles, crimp variants and product-specific dimensions require physical/interface drawing review. No electrical pinout certification is implied."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/plug_fan4/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/plug_fan4/all-views.jpg"
+    },
+    {
+      "id": "plug_front2",
+      "name": "plug_front2",
+      "kind": "tool",
+      "phase": "08-tools",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_front2_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_front2_web_r001.blend",
+        "sha256": "714ade0643b95d98826add61b277c40913436e8256f4bc0e8c4056a6455e5fdc",
+        "blendSha256": "d255a1b28c568a8588f216307261ede257c5a96fa154422c0b6f509b5aa60f58",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_front2_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_front2_web_r002.blend",
+        "sha256": "fd3b15de2b5d4ca9c49d13a739bd1de375621e9abee1d700c0e8809dfa605406",
+        "blendSha256": "c9c3cbf08fc21ab2080521047098b12e047961d541037c241746bf1cf050f447",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Generic training geometry. Exact cable housing key maps, moulding profiles, crimp variants and product-specific dimensions require physical/interface drawing review. No electrical pinout certification is implied."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/plug_front2/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/plug_front2/all-views.jpg"
+    },
+    {
+      "id": "screw_m3",
+      "name": "screw_m3",
+      "kind": "tool",
+      "phase": "08-tools",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\screw_m3_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\screw_m3_web_r001.blend",
+        "sha256": "9aaa5368f0365d4b804e536bd49416981fa45c1887e6ae71b64986a7743c7784",
+        "blendSha256": "1be8065a41401d35cce4eb9058fd9098f7491a1c35632a4bcc8b25420f6886ad",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\screw_m3_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\screw_m3_web_r002.blend",
+        "sha256": "de80c9cd5874aba855cdf5373671b91aa59fa1cfb9cdd0311247f2ec1e1e4d82",
+        "blendSha256": "3187e56119e80f4458edfb1355fab512f27afb42e1b07b901653739e64d5471d",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Training-tool geometry; no exact screw-head standard or branded paste-syringe replica is claimed."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/screw_m3/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/screw_m3/all-views.jpg"
+    },
+    {
+      "id": "paste_tool",
+      "name": "paste_tool",
+      "kind": "tool",
+      "phase": "08-tools",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\paste_tool_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\paste_tool_web_r001.blend",
+        "sha256": "86ed447cc95a1f217aee8c8d57c2c1b0ead062cc4d48d082a7e945aab4b2f2cc",
+        "blendSha256": "143f170258b37cf0d18614f28cf1e2c2961ca0ee6cad96ca838ef8266fb7f5e9",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\paste_tool_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\paste_tool_web_r002.blend",
+        "sha256": "85bf55e99b346f5ffb3472b7722155f7c6a32da82727885466aa62328929f8a1",
+        "blendSha256": "95f2c61f5e7c3116513d9216f10bc9c705eb64f492341a1c214182b38d61418f",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "Training-tool geometry; no exact screw-head standard or branded paste-syringe replica is claimed."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/paste_tool/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/paste_tool/all-views.jpg"
+    },
+    {
+      "id": "cpu_i5_14400",
+      "name": "Intel Core i5-14400",
+      "kind": "product",
+      "phase": "04-core",
+      "baseline": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_i5_14400_web_r001.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i5_14400_web_r001.blend",
+        "sha256": "d551c826a609eb850ec9e4f4f9b360cbac17ef73f4ee6aef33984da0a39e3b37",
+        "blendSha256": "7a97498295f1ee5657851b42845c55216e13f9cb173a13834c37b49d34e0a00c",
+        "revision": "web_r001"
+      },
+      "status": "candidate_validated_review_required",
+      "referenceUrls": [
+        "https://www.intel.com/content/www/us/en/support/articles/000089190/processors/intel-core-processors.html",
+        "https://cdrdv2-public.intel.com/743844/743844-015.pdf"
+      ],
+      "candidate": {
+        "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cpu_i5_14400_web_r002.glb",
+        "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cpu_i5_14400_web_r002.blend",
+        "sha256": "2fdc5987114c14515611b59765182b309a48cc61bcd1e3a2dc32e3d56b6cc200",
+        "blendSha256": "6063b72fc72b240963e1df8da5062cc19596ac827521cd2e653219f18cfb27f2",
+        "revision": "web_r002"
+      },
+      "referenceReview": "partial; unresolved detail recorded per asset",
+      "geometryCheck": "hash/frame/interface and model-specific contract checks passed",
+      "sixViewReview": "seven exported-GLB views saved; exact visual likeness not approved",
+      "browserCheck": "loaded and measured in Chromium; hash-bound evidence",
+      "promotion": "not_promoted",
+      "unresolved": [
+        "IHS local profiles, etching and component locations remain visual estimates. Exact land/pin map and package stepping require a matching underside reference; existing contact arrays remain illustrative."
+      ],
+      "baselineEvidence": "test-artifacts/fidelity/baseline/cpu_i5_14400/all-views.jpg",
+      "candidateEvidence": "test-artifacts/fidelity/candidate/cpu_i5_14400/all-views.jpg"
+    }
+  ],
+  "baselineAudit": "complete: 36 geometry inventories and 252 exported-GLB views",
+  "externalCandidates": [
+    {
+      "product": "Noctua NF-P12 redux fan",
+      "source": "https://www.noctua.at/en/products/nf-p12-redux-1700-pwm/downloads",
+      "local": "assets-src/fidelity/references/vendor-noctua/NF-P12_redux_Public-CAD.stp",
+      "decision": "Use for compatible visualization/integration after tessellation; vendor discloses intentionally altered impeller internals."
+    },
+    {
+      "product": "Motherboard searches",
+      "decision": "No exact full-board CAD with verified reusable licence found in the focused searches. I/O shield-only files and wrong revisions rejected."
+    }
+  ],
+  "updatedAt": "2026-10-27T20:14:53.935638+00:00",
+  "candidateCount": 36,
+  "promotedCount": 0,
+  "exactReplicaCertifiedCount": 0,
+  "baselineIntegrity": "72 selected web source hashes unchanged; 50 original library hashes separately verified",
+  "checks": {
+    "contracts": "36 passed",
+    "browserLoads": "36 passed; no console errors",
+    "renders": "252 candidate plus 252 baseline views",
+    "typescriptAndVite": "passed",
+    "regressionTests": "15 passed"
+  }
+}

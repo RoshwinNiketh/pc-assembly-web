@@ -1,0 +1,1625 @@
+{
+  "id": "plug_gpu16",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_gpu16_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_gpu16_web_r002.blend",
+  "glbSha256": "682814745e8e74398b0234baa3a21863ef189a9405409c9f083511528957d7fa",
+  "blendSha256": "7052d550a304635e56209d55dac9caa3b007f3d70d86a9e1ccf90e31d354b307",
+  "dimensionsGltfMm": [
+    26.061832904815674,
+    8.579639485105872,
+    17.820000648498535
+  ],
+  "meshObjects": 67,
+  "vertices": 2600,
+  "objects": [
+    {
+      "name": "GPU16_power_0_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.008910000324249268,
+        -0.0029100000392645597
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.006089999806135893,
+        -9.000000136438757e-05
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_0_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.008150000125169754,
+        -0.0021500003058463335
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.006850000005215406,
+        -0.0008500000694766641
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_0_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.007987500168383121,
+        -0.0019875001162290573
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.007012499962002039,
+        -0.0010125001426786184
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_0_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017061833292245865,
+        -0.008189999498426914,
+        -0.0021899999119341373
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.006362776271998882,
+        -0.0006901973974891007
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_1_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.005909999832510948,
+        -0.0029100000392645597
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.0030900000128895044,
+        -9.000000136438757e-05
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_1_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.005150000564754009,
+        -0.0021500003058463335
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0038499999791383743,
+        -0.0008500000694766641
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_1_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.004987500607967377,
+        -0.0019875001162290573
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.004012499935925007,
+        -0.0010125001426786184
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_1_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.01703799143433571,
+        -0.005189999938011169,
+        -0.002190000144764781
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0035410034470260143,
+        -0.0006901982123963535
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_2_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.0029100000392645597,
+        -0.0029100000392645597
+      ],
+      "max": [
+        0.008999999612569809,
+        -9.000000136438757e-05,
+        -9.000000136438757e-05
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_2_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0021500003058463335,
+        -0.0021500003058463335
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0008500000694766641,
+        -0.0008500000694766641
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_2_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0019875001162290573,
+        -0.0019875001162290573
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0010125001426786184,
+        -0.0010125001426786184
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_2_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017020484432578087,
+        -0.0021899999119341373,
+        -0.0021899999119341373
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0007201117696240544,
+        -0.0006901986780576408
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_3_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        9.000000136438757e-05,
+        -0.0029100000392645597
+      ],
+      "max": [
+        0.008999999612569809,
+        0.0029100000392645597,
+        -9.000000136438757e-05
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_3_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0008500000694766641,
+        -0.0021500003058463335
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0021500003058463335,
+        -0.0008500000694766641
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_3_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0010125001426786184,
+        -0.0019875001162290573
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0019875001162290573,
+        -0.0010125001426786184
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_3_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017020484432578087,
+        0.0007201115950010717,
+        -0.002190000144764781
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.002190000144764781,
+        -0.000690198503434658
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_4_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.0030900000128895044,
+        -0.0029100000392645597
+      ],
+      "max": [
+        0.008999999612569809,
+        0.005909999832510948,
+        -9.000000136438757e-05
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_4_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0038499999791383743,
+        -0.0021500003058463335
+      ],
+      "max": [
+        0.00570000009611249,
+        0.005150000564754009,
+        -0.0008500000694766641
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_4_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.004012499935925007,
+        -0.0019875001162290573
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.004987500607967377,
+        -0.0010125001426786184
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_4_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.01703799143433571,
+        0.0035410034470260143,
+        -0.0021899999119341373
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.005189999938011169,
+        -0.0006901981541886926
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_5_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.006089999806135893,
+        -0.0029100000392645597
+      ],
+      "max": [
+        0.008999999612569809,
+        0.008910000324249268,
+        -9.000000136438757e-05
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_5_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.006850000005215406,
+        -0.0021500003058463335
+      ],
+      "max": [
+        0.00570000009611249,
+        0.008150000125169754,
+        -0.0008500000694766641
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_5_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.007012499962002039,
+        -0.0019875001162290573
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.007987500168383121,
+        -0.0010125001426786184
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_5_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017061833292245865,
+        0.006362776271998882,
+        -0.0021899999119341373
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.008189999498426914,
+        -0.0006901973392814398
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_6_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.008910000324249268,
+        9.000000136438757e-05
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.006089999806135893,
+        0.0029100000392645597
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_6_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.008150000125169754,
+        0.0008500000694766641
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.006850000005215406,
+        0.0021500003058463335
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_6_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.007987500168383121,
+        0.0010125001426786184
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.007012499962002039,
+        0.0019875001162290573
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_6_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017061833292245865,
+        -0.008189999498426914,
+        0.0006901973392814398
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.006362776271998882,
+        0.0021899999119341373
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_7_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.005909999832510948,
+        9.000000136438757e-05
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.0030900000128895044,
+        0.0029100000392645597
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_7_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.005150000564754009,
+        0.0008500000694766641
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0038499999791383743,
+        0.0021500003058463335
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_7_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.004987500607967377,
+        0.0010125001426786184
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.004012499935925007,
+        0.0019875001162290573
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_7_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.01703799143433571,
+        -0.005189999938011169,
+        0.0006901982123963535
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0035410034470260143,
+        0.0021899999119341373
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_8_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.0029100000392645597,
+        9.000000136438757e-05
+      ],
+      "max": [
+        0.008999999612569809,
+        -9.000000136438757e-05,
+        0.0029100000392645597
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_8_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0021500003058463335,
+        0.0008500000694766641
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0008500000694766641,
+        0.0021500003058463335
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_8_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0019875001162290573,
+        0.0010125001426786184
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0010125001426786184,
+        0.0019875001162290573
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_8_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017020484432578087,
+        -0.0021899999119341373,
+        0.0006901986198499799
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0007201117696240544,
+        0.0021899999119341373
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_9_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        9.000000136438757e-05,
+        9.000000136438757e-05
+      ],
+      "max": [
+        0.008999999612569809,
+        0.0029100000392645597,
+        0.0029100000392645597
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_9_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0008500000694766641,
+        0.0008500000694766641
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0021500003058463335,
+        0.0021500003058463335
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_9_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0010125001426786184,
+        0.0010125001426786184
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0019875001162290573,
+        0.0019875001162290573
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_9_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017020484432578087,
+        0.0007201115950010717,
+        0.000690198503434658
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0021899999119341373,
+        0.002190000144764781
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_10_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.0030900000128895044,
+        9.000000136438757e-05
+      ],
+      "max": [
+        0.008999999612569809,
+        0.005909999832510948,
+        0.0029100000392645597
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_10_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0038499999791383743,
+        0.0008500000694766641
+      ],
+      "max": [
+        0.00570000009611249,
+        0.005150000564754009,
+        0.0021500003058463335
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_10_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.004012499935925007,
+        0.0010125001426786184
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.004987500607967377,
+        0.0019875001162290573
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_10_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.01703799143433571,
+        0.0035410034470260143,
+        0.0006901981541886926
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.005189999938011169,
+        0.002190000144764781
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_power_11_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.006089999806135893,
+        9.000000136438757e-05
+      ],
+      "max": [
+        0.008999999612569809,
+        0.008910000324249268,
+        0.0029100000392645597
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_power_11_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.006850000005215406,
+        0.0008500000694766641
+      ],
+      "max": [
+        0.00570000009611249,
+        0.008150000125169754,
+        0.0021500003058463335
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_11_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.007012499962002039,
+        0.0010125001426786184
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.007987500168383121,
+        0.0019875001162290573
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_power_11_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017061833292245865,
+        0.006362776271998882,
+        0.0006901973974891007
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.008189999498426914,
+        0.0021899999119341373
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_sense_0_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.003000000026077032,
+        -0.003845999948680401,
+        0.0033539999276399612
+      ],
+      "max": [
+        0.008200000040233135,
+        -0.0021540001034736633,
+        0.005045999772846699
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_sense_0_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0033000002149492502,
+        0.003900000127032399
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0027000000700354576,
+        0.004500000271946192
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_sense_0_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0032250001095235348,
+        0.003975000232458115
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.002775000175461173,
+        0.004424999933689833
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_sense_0_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017030123621225357,
+        -0.003413999918848276,
+        0.003450930817052722
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0024062672164291143,
+        0.004613999743014574
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_sense_1_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.003000000026077032,
+        -0.00184599997010082,
+        0.0033539999276399612
+      ],
+      "max": [
+        0.008200000040233135,
+        -0.0001539999939268455,
+        0.005045999772846699
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_sense_1_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0013000000035390258,
+        0.003900000127032399
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0007000000332482159,
+        0.004500000271946192
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_sense_1_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.001225000130943954,
+        0.003975000232458115
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0007750000222586095,
+        0.004424999933689833
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_sense_1_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017027756199240685,
+        -0.0014140000566840172,
+        0.003450931515544653
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0005260297330096364,
+        0.004613999743014574
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_sense_2_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.003000000026077032,
+        0.0001539999939268455,
+        0.0033539999276399612
+      ],
+      "max": [
+        0.008200000040233135,
+        0.00184599997010082,
+        0.005045999772846699
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_sense_2_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0007000000332482159,
+        0.003900000127032399
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0013000000035390258,
+        0.004500000271946192
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_sense_2_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0007750000222586095,
+        0.003975000232458115
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.001225000130943954,
+        0.004424999933689833
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_sense_2_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017027756199240685,
+        0.0005260296165943146,
+        0.003450931515544653
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0014140000566840172,
+        0.004613999743014574
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_sense_3_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.003000000026077032,
+        0.0021540001034736633,
+        0.0033539999276399612
+      ],
+      "max": [
+        0.008200000040233135,
+        0.003845999948680401,
+        0.005045999772846699
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "GPU16_sense_3_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0027000000700354576,
+        0.003900000127032399
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0033000002149492502,
+        0.004500000271946192
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_sense_3_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.002775000175461173,
+        0.003975000232458115
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0032250001095235348,
+        0.004424999933689833
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "GPU16_sense_3_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017030123621225357,
+        0.0024062672164291143,
+        0.003450930817052722
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.003413999918848276,
+        0.004613999743014574
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "GPU16_signal_bridge",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.005500000435858965,
+        -0.004500000271946192,
+        0.002775000175461173
+      ],
+      "max": [
+        0.005500000435858965,
+        0.004500000271946192,
+        0.003425000002607703
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_gpu16_locking_latch_flexure",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0052414038218557835,
+        -0.0006500001181848347,
+        0.0022164899855852127
+      ],
+      "max": [
+        0.006021654698997736,
+        0.0006500001181848347,
+        0.005669639445841312
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_gpu16_locking_latch_paddle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0030000002589076757,
+        -0.003000000026077032,
+        0.004270000383257866
+      ],
+      "max": [
+        0.007000000216066837,
+        0.003000000026077032,
+        0.005370000377297401
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

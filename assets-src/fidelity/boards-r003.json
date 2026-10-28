@@ -1,0 +1,4245 @@
+{
+  "assets": [
+    {
+      "id": "mb_asus_b650a",
+      "kind": "product",
+      "name": "ASUS ROG STRIX B650-A GAMING WIFI",
+      "url": "/assets/models/web/mb_asus_b650a_web_r003.glb",
+      "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_asus_b650a_web_r003.glb",
+      "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_asus_b650a_web_r003.blend",
+      "sha256": "a8e9c96ee4620c8b742e2afed69ab438eb0941dd99895c10a5a75fa080b25093",
+      "bytes": 7944756,
+      "dimensionsMm": [
+        48.64999861456454,
+        321.44440710544586,
+        270.4565227031708
+      ],
+      "anchors": [
+        {
+          "name": "board_screw_0",
+          "node": "anchor__board_screw_0",
+          "position_m": [
+            0.001,
+            0.1487033195020747,
+            0.09052966466036114
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_1",
+          "node": "anchor__board_screw_1",
+          "position_m": [
+            0.001,
+            0.1487033195020747,
+            -0.04269475494411006
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_2",
+          "node": "anchor__board_screw_2",
+          "position_m": [
+            0.001,
+            0.1487033195020747,
+            -0.11570593293207222
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_3",
+          "node": "anchor__board_screw_3",
+          "position_m": [
+            0.001,
+            -0.01117911479944675,
+            0.11276870163370593
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_4",
+          "node": "anchor__board_screw_4",
+          "position_m": [
+            0.001,
+            -0.01117911479944675,
+            -0.043114359415305246
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_5",
+          "node": "anchor__board_screw_5",
+          "position_m": [
+            0.001,
+            -0.01117911479944675,
+            -0.11570593293207222
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_6",
+          "node": "anchor__board_screw_6",
+          "position_m": [
+            0.001,
+            -0.1354149377593361,
+            0.11276870163370593
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_7",
+          "node": "anchor__board_screw_7",
+          "position_m": [
+            0.001,
+            -0.1354149377593361,
+            -0.043114359415305246
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_8",
+          "node": "anchor__board_screw_8",
+          "position_m": [
+            0.001,
+            -0.1354149377593361,
+            -0.11570593293207222
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "motherboard_mount",
+          "node": "anchor__motherboard_mount",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "confidence": "documented_PCB_envelope_center",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_0",
+          "node": "anchor__cooler_mount_0",
+          "position_m": [
+            0.001,
+            0.10701244813278007,
+            0.021650042992261406
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_1",
+          "node": "anchor__cooler_mount_1",
+          "position_m": [
+            0.001,
+            0.10701244813278007,
+            -0.03234995700773859
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_2",
+          "node": "anchor__cooler_mount_2",
+          "position_m": [
+            0.001,
+            0.017012448132780095,
+            0.021650042992261406
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_3",
+          "node": "anchor__cooler_mount_3",
+          "position_m": [
+            0.001,
+            0.017012448132780095,
+            -0.03234995700773859
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cpu_install",
+          "node": "anchor__cpu_install",
+          "position_m": [
+            0.0047,
+            0.06201244813278008,
+            -0.005349957007738595
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_contact",
+          "node": "anchor__cooler_contact",
+          "position_m": [
+            0.008,
+            0.06201244813278008,
+            -0.005349957007738595
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_A1",
+          "node": "anchor__ram_A1",
+          "position_m": [
+            0.0068,
+            0.05905947441217151,
+            -0.059688736027515066
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_A2",
+          "node": "anchor__ram_A2",
+          "position_m": [
+            0.0068,
+            0.05905947441217151,
+            -0.06829062768701635
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_B1",
+          "node": "anchor__ram_B1",
+          "position_m": [
+            0.0068,
+            0.05905947441217151,
+            -0.07647291487532246
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_B2",
+          "node": "anchor__ram_B2",
+          "position_m": [
+            0.0068,
+            0.05905947441217151,
+            -0.08507480653482373
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "gpu_install",
+          "node": "anchor__gpu_install",
+          "position_m": [
+            0.007,
+            -0.030162517289073293,
+            0.06582975064488392
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "atx_power",
+          "node": "anchor__atx_power",
+          "position_m": [
+            0.011,
+            0.06095781466113417,
+            -0.11528632846087704
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "eps_power",
+          "node": "anchor__eps_power",
+          "position_m": [
+            0.011,
+            0.1487033195020747,
+            0.06472398968185726
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "eps_power_1",
+          "node": "anchor__eps_power_1",
+          "position_m": [
+            0.011,
+            0.1487033195020747,
+            0.07961994840928632
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_0",
+          "node": "anchor__fan_header_0",
+          "position_m": [
+            0.0078,
+            0.1432192254495159,
+            -0.08213757523645743
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_1",
+          "node": "anchor__fan_header_1",
+          "position_m": [
+            0.0078,
+            0.1432192254495159,
+            -0.09388650042992262
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_2",
+          "node": "anchor__fan_header_2",
+          "position_m": [
+            0.0078,
+            0.02974066390041493,
+            -0.1022785898538263
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "front_panel",
+          "node": "anchor__front_panel",
+          "position_m": [
+            0.0078,
+            -0.14680497925311203,
+            -0.09598452278589854
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_0",
+          "node": "anchor__m2_install_0",
+          "position_m": [
+            0.003,
+            -0.011600968188105099,
+            -0.048988822012037844
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_0",
+          "node": "anchor__m2_screw_0",
+          "position_m": [
+            0.003,
+            -0.011600968188105099,
+            0.030945829750644877
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_1",
+          "node": "anchor__m2_install_1",
+          "position_m": [
+            0.003,
+            -0.07403526970954358,
+            -0.03514187446259675
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_1",
+          "node": "anchor__m2_screw_1",
+          "position_m": [
+            0.003,
+            -0.07403526970954358,
+            0.04500257953568358
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_2",
+          "node": "anchor__m2_install_2",
+          "position_m": [
+            0.003,
+            -0.11200207468879671,
+            -0.10563542562338779
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_2",
+          "node": "anchor__m2_screw_2",
+          "position_m": [
+            0.003,
+            -0.11200207468879671,
+            -0.025490971625107477
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        }
+      ],
+      "movingParts": [
+        {
+          "node": "cpu_load_plate_pivot",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            100
+          ],
+          "pivot_gltf_m": [
+            0.0048,
+            0.09808091286307054,
+            -0.005349957007738595
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "cpu_retention_lever_pivot",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -80
+          ],
+          "pivot_gltf_m": [
+            0.0048,
+            0.02488934993084371,
+            -0.03530266552020635
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A1_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.12761065006915628,
+            -0.059688736027515066
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A1_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.00949170124481327,
+            -0.059688736027515066
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A2_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.12761065006915628,
+            -0.06829062768701635
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A2_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.00949170124481327,
+            -0.06829062768701635
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B1_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.12761065006915628,
+            -0.07647291487532246
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B1_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.00949170124481327,
+            -0.07647291487532246
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B2_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.12761065006915628,
+            -0.08507480653482373
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B2_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.00949170124481327,
+            -0.08507480653482373
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "pcie_0_retention_latch",
+          "axis_gltf": "Y",
+          "range_degrees": [
+            0,
+            30
+          ],
+          "pivot_gltf_m": [
+            0.004,
+            -0.030162517289073293,
+            -0.011077386070507317
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "pcie_1_retention_latch",
+          "axis_gltf": "Y",
+          "range_degrees": [
+            0,
+            30
+          ],
+          "pivot_gltf_m": [
+            0.004,
+            -0.1316182572614108,
+            -0.00897936371453136
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        }
+      ],
+      "nodes": [
+        {
+          "index": 0,
+          "name": "anchor__atx_power",
+          "children": []
+        },
+        {
+          "index": 1,
+          "name": "anchor__board_screw_0",
+          "children": []
+        },
+        {
+          "index": 2,
+          "name": "anchor__board_screw_1",
+          "children": []
+        },
+        {
+          "index": 3,
+          "name": "anchor__board_screw_2",
+          "children": []
+        },
+        {
+          "index": 4,
+          "name": "anchor__board_screw_3",
+          "children": []
+        },
+        {
+          "index": 5,
+          "name": "anchor__board_screw_4",
+          "children": []
+        },
+        {
+          "index": 6,
+          "name": "anchor__board_screw_5",
+          "children": []
+        },
+        {
+          "index": 7,
+          "name": "anchor__board_screw_6",
+          "children": []
+        },
+        {
+          "index": 8,
+          "name": "anchor__board_screw_7",
+          "children": []
+        },
+        {
+          "index": 9,
+          "name": "anchor__board_screw_8",
+          "children": []
+        },
+        {
+          "index": 10,
+          "name": "anchor__cooler_contact",
+          "children": []
+        },
+        {
+          "index": 11,
+          "name": "anchor__cooler_mount_0",
+          "children": []
+        },
+        {
+          "index": 12,
+          "name": "anchor__cooler_mount_1",
+          "children": []
+        },
+        {
+          "index": 13,
+          "name": "anchor__cooler_mount_2",
+          "children": []
+        },
+        {
+          "index": 14,
+          "name": "anchor__cooler_mount_3",
+          "children": []
+        },
+        {
+          "index": 15,
+          "name": "anchor__cpu_install",
+          "children": []
+        },
+        {
+          "index": 16,
+          "name": "anchor__eps_power",
+          "children": []
+        },
+        {
+          "index": 17,
+          "name": "anchor__eps_power_1",
+          "children": []
+        },
+        {
+          "index": 18,
+          "name": "anchor__fan_header_0",
+          "children": []
+        },
+        {
+          "index": 19,
+          "name": "anchor__fan_header_1",
+          "children": []
+        },
+        {
+          "index": 20,
+          "name": "anchor__fan_header_2",
+          "children": []
+        },
+        {
+          "index": 21,
+          "name": "anchor__front_panel",
+          "children": []
+        },
+        {
+          "index": 22,
+          "name": "anchor__gpu_install",
+          "children": []
+        },
+        {
+          "index": 23,
+          "name": "anchor__m2_install_0",
+          "children": []
+        },
+        {
+          "index": 24,
+          "name": "anchor__m2_install_1",
+          "children": []
+        },
+        {
+          "index": 25,
+          "name": "anchor__m2_install_2",
+          "children": []
+        },
+        {
+          "index": 26,
+          "name": "anchor__m2_screw_0",
+          "children": []
+        },
+        {
+          "index": 27,
+          "name": "anchor__m2_screw_1",
+          "children": []
+        },
+        {
+          "index": 28,
+          "name": "anchor__m2_screw_2",
+          "children": []
+        },
+        {
+          "index": 29,
+          "name": "anchor__motherboard_mount",
+          "children": []
+        },
+        {
+          "index": 30,
+          "name": "anchor__ram_A1",
+          "children": []
+        },
+        {
+          "index": 31,
+          "name": "anchor__ram_A2",
+          "children": []
+        },
+        {
+          "index": 32,
+          "name": "anchor__ram_B1",
+          "children": []
+        },
+        {
+          "index": 33,
+          "name": "anchor__ram_B2",
+          "children": []
+        },
+        {
+          "index": 34,
+          "name": "candidate_static_black_PBT_moulded_plastic",
+          "children": []
+        },
+        {
+          "index": 35,
+          "name": "candidate_static_connector_contact_tin_gold",
+          "children": []
+        },
+        {
+          "index": 36,
+          "name": "candidate_static_dark_graphite_heatsink_sides",
+          "children": []
+        },
+        {
+          "index": 37,
+          "name": "candidate_static_manufacturer_rear_IO_markings",
+          "children": []
+        },
+        {
+          "index": 38,
+          "name": "candidate_static_nickel_tin_stainless_steel",
+          "children": []
+        },
+        {
+          "index": 39,
+          "name": "candidate_static_nickel_tin_stainless_steel.001",
+          "children": []
+        },
+        {
+          "index": 40,
+          "name": "candidate_static_nickel_tin_stainless_steel.002",
+          "children": []
+        },
+        {
+          "index": 41,
+          "name": "candidate_static_nickel_tin_stainless_steel.003",
+          "children": []
+        },
+        {
+          "index": 42,
+          "name": "candidate_static_nickel_tin_stainless_steel.004",
+          "children": []
+        },
+        {
+          "index": 43,
+          "name": "candidate_static_photo_calibrated_brushed_heatsink_faces",
+          "children": []
+        },
+        {
+          "index": 44,
+          "name": "candidate_static_photo_calibrated_component_markings",
+          "children": []
+        },
+        {
+          "index": 45,
+          "name": "candidate_static_photo_calibrated_component_markings.001",
+          "children": []
+        },
+        {
+          "index": 46,
+          "name": "candidate_static_photo_calibrated_component_markings.002",
+          "children": []
+        },
+        {
+          "index": 47,
+          "name": "candidate_static_photo_calibrated_component_markings.003",
+          "children": []
+        },
+        {
+          "index": 48,
+          "name": "candidate_static_plated_contact_and_brass",
+          "children": []
+        },
+        {
+          "index": 49,
+          "name": "candidate_static_plated_contact_and_brass.001",
+          "children": []
+        },
+        {
+          "index": 50,
+          "name": "candidate_static_recesses_and_contact_shadows",
+          "children": []
+        },
+        {
+          "index": 51,
+          "name": "candidate_static_reference_aluminium_sides",
+          "children": []
+        },
+        {
+          "index": 52,
+          "name": "candidate_static_USB_10G_red_insert",
+          "children": []
+        },
+        {
+          "index": 53,
+          "name": "AM5_independent_open_load_plate",
+          "children": []
+        },
+        {
+          "index": 54,
+          "name": "cpu_load_plate_pivot",
+          "children": [
+            53
+          ]
+        },
+        {
+          "index": 55,
+          "name": "AM5_formed_steel_locking_lever",
+          "children": []
+        },
+        {
+          "index": 56,
+          "name": "cpu_retention_lever_pivot",
+          "children": [
+            55
+          ]
+        },
+        {
+          "index": 57,
+          "name": "dimm_A1_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 58,
+          "name": "dimm_A1_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 59,
+          "name": "dimm_A1_latch_lower",
+          "children": [
+            57,
+            58
+          ]
+        },
+        {
+          "index": 60,
+          "name": "dimm_A1_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 61,
+          "name": "dimm_A1_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 62,
+          "name": "dimm_A1_latch_upper",
+          "children": [
+            60,
+            61
+          ]
+        },
+        {
+          "index": 63,
+          "name": "dimm_A2_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 64,
+          "name": "dimm_A2_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 65,
+          "name": "dimm_A2_latch_lower",
+          "children": [
+            63,
+            64
+          ]
+        },
+        {
+          "index": 66,
+          "name": "dimm_A2_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 67,
+          "name": "dimm_A2_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 68,
+          "name": "dimm_A2_latch_upper",
+          "children": [
+            66,
+            67
+          ]
+        },
+        {
+          "index": 69,
+          "name": "dimm_B1_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 70,
+          "name": "dimm_B1_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 71,
+          "name": "dimm_B1_latch_lower",
+          "children": [
+            69,
+            70
+          ]
+        },
+        {
+          "index": 72,
+          "name": "dimm_B1_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 73,
+          "name": "dimm_B1_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 74,
+          "name": "dimm_B1_latch_upper",
+          "children": [
+            72,
+            73
+          ]
+        },
+        {
+          "index": 75,
+          "name": "dimm_B2_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 76,
+          "name": "dimm_B2_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 77,
+          "name": "dimm_B2_latch_lower",
+          "children": [
+            75,
+            76
+          ]
+        },
+        {
+          "index": 78,
+          "name": "dimm_B2_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 79,
+          "name": "dimm_B2_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 80,
+          "name": "dimm_B2_latch_upper",
+          "children": [
+            78,
+            79
+          ]
+        },
+        {
+          "index": 81,
+          "name": "LGA_spring_contact_tips",
+          "children": []
+        },
+        {
+          "index": 82,
+          "name": "captive_Phillips_screw",
+          "children": []
+        },
+        {
+          "index": 83,
+          "name": "captive_Phillips_screw.001",
+          "children": []
+        },
+        {
+          "index": 84,
+          "name": "m2_cover_0_thermal_pad",
+          "children": []
+        },
+        {
+          "index": 85,
+          "name": "m2_cover_0",
+          "children": [
+            82,
+            83,
+            84
+          ]
+        },
+        {
+          "index": 86,
+          "name": "captive_Phillips_screw.002",
+          "children": []
+        },
+        {
+          "index": 87,
+          "name": "captive_Phillips_screw.003",
+          "children": []
+        },
+        {
+          "index": 88,
+          "name": "m2_cover_1_thermal_pad",
+          "children": []
+        },
+        {
+          "index": 89,
+          "name": "m2_cover_1",
+          "children": [
+            86,
+            87,
+            88
+          ]
+        },
+        {
+          "index": 90,
+          "name": "captive_Phillips_screw.004",
+          "children": []
+        },
+        {
+          "index": 91,
+          "name": "captive_Phillips_screw.005",
+          "children": []
+        },
+        {
+          "index": 92,
+          "name": "m2_cover_2_thermal_pad",
+          "children": []
+        },
+        {
+          "index": 93,
+          "name": "m2_cover_2",
+          "children": [
+            90,
+            91,
+            92
+          ]
+        },
+        {
+          "index": 94,
+          "name": "PCB_mb_asus_b650a",
+          "children": []
+        },
+        {
+          "index": 95,
+          "name": "PCIe_0_release_paddle",
+          "children": []
+        },
+        {
+          "index": 96,
+          "name": "pcie_0_retention_latch",
+          "children": [
+            95
+          ]
+        },
+        {
+          "index": 97,
+          "name": "PCIe_1_release_paddle",
+          "children": []
+        },
+        {
+          "index": 98,
+          "name": "pcie_1_retention_latch",
+          "children": [
+            97
+          ]
+        },
+        {
+          "index": 99,
+          "name": "screw_cross_recesses",
+          "children": []
+        }
+      ],
+      "animations": [],
+      "textures": 3,
+      "warnings": [
+        "PCB outline uses documented dimensions. Visible feature positions traced from official photographs; undocumented heights, fine connector internals and unseen underside remain estimates.",
+        "Photographic markings retain manufacturer ownership. Public redistribution rights have not been established.",
+        "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+        "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation."
+      ],
+      "frame": "glTF metres; +X component-facing normal, +Y PCB top, +Z rear I/O edge; origin at PCB centre.",
+      "status": "FIDELITY_CANDIDATE_REVIEW_REQUIRED",
+      "revision": "web_r003",
+      "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\mb_asus_b650a_r003.glb",
+      "corrections": [
+        "Added 5 closed end/side wall solids to incomplete I/O/VRM covers; retained rear port apertures.",
+        "Reoriented 4 board-edge SATA receptacles and recessed contacts toward their cable-entry direction."
+      ],
+      "referenceUrl": "https://rog.asus.com/us/motherboards/rog-strix/rog-strix-b650-a-gaming-wifi-model/spec/",
+      "missingNodes": [],
+      "blendSha256": "e0ad0768c59eb124970700ae2abaecf18082a53a2002e6ead2fc050fc4184078",
+      "pcbDimensionsMm": [
+        1.6,
+        305,
+        244
+      ],
+      "fidelity": {
+        "manufacturerCAD": false,
+        "classification": "reference_informed_candidate",
+        "baselineSha256": "4b475e5adbf19b63fb77d4216f2ed36dccd4b38a5534efa2bcfc6fddd17e35bc",
+        "referenceUrls": [
+          "https://rog.asus.com/motherboards/rog-strix/rog-strix-b650-a-gaming-wifi-model/",
+          "https://pausehardware.com/test-asus-rog-strix-b650-a-gaming-wifi/3/"
+        ],
+        "unresolved": [
+          "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+          "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation."
+        ],
+        "reviewStatus": "not_promoted"
+      }
+    },
+    {
+      "id": "mb_msi_z790p",
+      "kind": "product",
+      "name": "MSI PRO Z790-P WIFI (DDR5)",
+      "url": "/assets/models/web/mb_msi_z790p_web_r003.glb",
+      "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_msi_z790p_web_r003.glb",
+      "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_msi_z790p_web_r003.blend",
+      "sha256": "477a1dc751fc0df7215615da3560b8199fa5155e33de4cfb446617b05f442c2a",
+      "bytes": 6278512,
+      "dimensionsMm": [
+        43.815998593345284,
+        310.0070506334305,
+        258.20352137088776
+      ],
+      "anchors": [
+        {
+          "name": "board_screw_0",
+          "node": "anchor__board_screw_0",
+          "position_m": [
+            0.001,
+            0.14791764705882354,
+            0.11340352941176471
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_1",
+          "node": "anchor__board_screw_1",
+          "position_m": [
+            0.001,
+            0.14791764705882354,
+            0.0022411764705882434
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_2",
+          "node": "anchor__board_screw_2",
+          "position_m": [
+            0.001,
+            0.14791764705882354,
+            -0.11654117647058825
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_3",
+          "node": "anchor__board_screw_3",
+          "position_m": [
+            0.001,
+            0.015240000000000009,
+            0.11340352941176471
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_4",
+          "node": "anchor__board_screw_4",
+          "position_m": [
+            0.001,
+            0.015240000000000009,
+            0.0022411764705882434
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_5",
+          "node": "anchor__board_screw_5",
+          "position_m": [
+            0.001,
+            0.015240000000000009,
+            -0.11654117647058825
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_6",
+          "node": "anchor__board_screw_6",
+          "position_m": [
+            0.001,
+            -0.14209058823529414,
+            0.11340352941176471
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_7",
+          "node": "anchor__board_screw_7",
+          "position_m": [
+            0.001,
+            -0.14209058823529414,
+            0.0022411764705882434
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_8",
+          "node": "anchor__board_screw_8",
+          "position_m": [
+            0.001,
+            -0.14209058823529414,
+            -0.11654117647058825
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "motherboard_mount",
+          "node": "anchor__motherboard_mount",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "confidence": "documented_PCB_envelope_center",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_0",
+          "node": "anchor__cooler_mount_0",
+          "position_m": [
+            0.001,
+            0.10040823529411765,
+            0.033172941176470586
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_1",
+          "node": "anchor__cooler_mount_1",
+          "position_m": [
+            0.001,
+            0.10040823529411765,
+            -0.044827058823529414
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_2",
+          "node": "anchor__cooler_mount_2",
+          "position_m": [
+            0.001,
+            0.022408235294117645,
+            0.033172941176470586
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_3",
+          "node": "anchor__cooler_mount_3",
+          "position_m": [
+            0.001,
+            0.022408235294117645,
+            -0.044827058823529414
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cpu_install",
+          "node": "anchor__cpu_install",
+          "position_m": [
+            0.0047,
+            0.061408235294117645,
+            -0.005827058823529413
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_contact",
+          "node": "anchor__cooler_contact",
+          "position_m": [
+            0.008,
+            0.061408235294117645,
+            -0.005827058823529413
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_A1",
+          "node": "anchor__ram_A1",
+          "position_m": [
+            0.0068,
+            0.0562535294117647,
+            -0.05871882352941178
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_A2",
+          "node": "anchor__ram_A2",
+          "position_m": [
+            0.0068,
+            0.0562535294117647,
+            -0.06768352941176473
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_B1",
+          "node": "anchor__ram_B1",
+          "position_m": [
+            0.0068,
+            0.0562535294117647,
+            -0.07664823529411764
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_B2",
+          "node": "anchor__ram_B2",
+          "position_m": [
+            0.0068,
+            0.0562535294117647,
+            -0.08561294117647059
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "gpu_install",
+          "node": "anchor__gpu_install",
+          "position_m": [
+            0.007,
+            -0.03047999999999999,
+            0.06578588235294118
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "atx_power",
+          "node": "anchor__atx_power",
+          "position_m": [
+            0.011,
+            0.07082117647058825,
+            -0.11340352941176472
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "eps_power",
+          "node": "anchor__eps_power",
+          "position_m": [
+            0.011,
+            0.14657294117647057,
+            0.07440705882352941
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "eps_power_1",
+          "node": "anchor__eps_power_1",
+          "position_m": [
+            0.011,
+            0.14657294117647057,
+            0.054236470588235296
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_0",
+          "node": "anchor__fan_header_0",
+          "position_m": [
+            0.0078,
+            0.14702117647058824,
+            -0.06633882352941178
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_1",
+          "node": "anchor__fan_header_1",
+          "position_m": [
+            0.0078,
+            0.14702117647058824,
+            -0.08023411764705883
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_2",
+          "node": "anchor__fan_header_2",
+          "position_m": [
+            0.0078,
+            0.14702117647058824,
+            -0.09412941176470586
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "front_panel",
+          "node": "anchor__front_panel",
+          "position_m": [
+            0.0078,
+            -0.14791764705882357,
+            -0.10085294117647059
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_0",
+          "node": "anchor__m2_install_0",
+          "position_m": [
+            0.003,
+            -0.007171764705882367,
+            -0.03406588235294116
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_0",
+          "node": "anchor__m2_screw_0",
+          "position_m": [
+            0.003,
+            -0.007171764705882367,
+            0.04885764705882353
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_1",
+          "node": "anchor__m2_install_1",
+          "position_m": [
+            0.003,
+            -0.06947647058823529,
+            -0.031376470588235277
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_1",
+          "node": "anchor__m2_screw_1",
+          "position_m": [
+            0.003,
+            -0.06947647058823529,
+            0.049305882352941185
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_2",
+          "node": "anchor__m2_install_2",
+          "position_m": [
+            0.003,
+            -0.11071411764705882,
+            -0.0004482352941176515
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_2",
+          "node": "anchor__m2_screw_2",
+          "position_m": [
+            0.003,
+            -0.11071411764705882,
+            0.07888941176470589
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_3",
+          "node": "anchor__m2_install_3",
+          "position_m": [
+            0.003,
+            -0.11071411764705882,
+            -0.09278470588235292
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_3",
+          "node": "anchor__m2_screw_3",
+          "position_m": [
+            0.003,
+            -0.11071411764705882,
+            -0.01299882352941178
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        }
+      ],
+      "movingParts": [
+        {
+          "node": "cpu_load_plate_pivot",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            100
+          ],
+          "pivot_gltf_m": [
+            0.0048,
+            0.09906000000000001,
+            -0.005827058823529413
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "cpu_retention_lever_pivot",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -80
+          ],
+          "pivot_gltf_m": [
+            0.0048,
+            0.02196352941176471,
+            -0.03506588235294116
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A1_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.1277470588235294,
+            -0.05871882352941178
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A1_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.015240000000000009,
+            -0.05871882352941178
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A2_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.1277470588235294,
+            -0.06768352941176473
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A2_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.015240000000000009,
+            -0.06768352941176473
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B1_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.1277470588235294,
+            -0.07664823529411764
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B1_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.015240000000000009,
+            -0.07664823529411764
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B2_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.1277470588235294,
+            -0.08561294117647059
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B2_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.015240000000000009,
+            -0.08561294117647059
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "pcie_0_retention_latch",
+          "axis_gltf": "Y",
+          "range_degrees": [
+            0,
+            30
+          ],
+          "pivot_gltf_m": [
+            0.004,
+            -0.03047999999999999,
+            -0.014205882352941174
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "pcie_1_retention_latch",
+          "axis_gltf": "Y",
+          "range_degrees": [
+            0,
+            30
+          ],
+          "pivot_gltf_m": [
+            0.004,
+            -0.09144000000000002,
+            -0.013757647058823508
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "pcie_2_retention_latch",
+          "axis_gltf": "Y",
+          "range_degrees": [
+            0,
+            30
+          ],
+          "pivot_gltf_m": [
+            0.004,
+            -0.13222941176470587,
+            -0.013757647058823508
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        }
+      ],
+      "nodes": [
+        {
+          "index": 0,
+          "name": "anchor__atx_power",
+          "children": []
+        },
+        {
+          "index": 1,
+          "name": "anchor__board_screw_0",
+          "children": []
+        },
+        {
+          "index": 2,
+          "name": "anchor__board_screw_1",
+          "children": []
+        },
+        {
+          "index": 3,
+          "name": "anchor__board_screw_2",
+          "children": []
+        },
+        {
+          "index": 4,
+          "name": "anchor__board_screw_3",
+          "children": []
+        },
+        {
+          "index": 5,
+          "name": "anchor__board_screw_4",
+          "children": []
+        },
+        {
+          "index": 6,
+          "name": "anchor__board_screw_5",
+          "children": []
+        },
+        {
+          "index": 7,
+          "name": "anchor__board_screw_6",
+          "children": []
+        },
+        {
+          "index": 8,
+          "name": "anchor__board_screw_7",
+          "children": []
+        },
+        {
+          "index": 9,
+          "name": "anchor__board_screw_8",
+          "children": []
+        },
+        {
+          "index": 10,
+          "name": "anchor__cooler_contact",
+          "children": []
+        },
+        {
+          "index": 11,
+          "name": "anchor__cooler_mount_0",
+          "children": []
+        },
+        {
+          "index": 12,
+          "name": "anchor__cooler_mount_1",
+          "children": []
+        },
+        {
+          "index": 13,
+          "name": "anchor__cooler_mount_2",
+          "children": []
+        },
+        {
+          "index": 14,
+          "name": "anchor__cooler_mount_3",
+          "children": []
+        },
+        {
+          "index": 15,
+          "name": "anchor__cpu_install",
+          "children": []
+        },
+        {
+          "index": 16,
+          "name": "anchor__eps_power",
+          "children": []
+        },
+        {
+          "index": 17,
+          "name": "anchor__eps_power_1",
+          "children": []
+        },
+        {
+          "index": 18,
+          "name": "anchor__fan_header_0",
+          "children": []
+        },
+        {
+          "index": 19,
+          "name": "anchor__fan_header_1",
+          "children": []
+        },
+        {
+          "index": 20,
+          "name": "anchor__fan_header_2",
+          "children": []
+        },
+        {
+          "index": 21,
+          "name": "anchor__front_panel",
+          "children": []
+        },
+        {
+          "index": 22,
+          "name": "anchor__gpu_install",
+          "children": []
+        },
+        {
+          "index": 23,
+          "name": "anchor__m2_install_0",
+          "children": []
+        },
+        {
+          "index": 24,
+          "name": "anchor__m2_install_1",
+          "children": []
+        },
+        {
+          "index": 25,
+          "name": "anchor__m2_install_2",
+          "children": []
+        },
+        {
+          "index": 26,
+          "name": "anchor__m2_install_3",
+          "children": []
+        },
+        {
+          "index": 27,
+          "name": "anchor__m2_screw_0",
+          "children": []
+        },
+        {
+          "index": 28,
+          "name": "anchor__m2_screw_1",
+          "children": []
+        },
+        {
+          "index": 29,
+          "name": "anchor__m2_screw_2",
+          "children": []
+        },
+        {
+          "index": 30,
+          "name": "anchor__m2_screw_3",
+          "children": []
+        },
+        {
+          "index": 31,
+          "name": "anchor__motherboard_mount",
+          "children": []
+        },
+        {
+          "index": 32,
+          "name": "anchor__ram_A1",
+          "children": []
+        },
+        {
+          "index": 33,
+          "name": "anchor__ram_A2",
+          "children": []
+        },
+        {
+          "index": 34,
+          "name": "anchor__ram_B1",
+          "children": []
+        },
+        {
+          "index": 35,
+          "name": "anchor__ram_B2",
+          "children": []
+        },
+        {
+          "index": 36,
+          "name": "candidate_static_black_PBT_moulded_plastic",
+          "children": []
+        },
+        {
+          "index": 37,
+          "name": "candidate_static_connector_contact_tin_gold",
+          "children": []
+        },
+        {
+          "index": 38,
+          "name": "candidate_static_dark_graphite_heatsink_sides",
+          "children": []
+        },
+        {
+          "index": 39,
+          "name": "candidate_static_manufacturer_rear_IO_markings",
+          "children": []
+        },
+        {
+          "index": 40,
+          "name": "candidate_static_nickel_tin_stainless_steel",
+          "children": []
+        },
+        {
+          "index": 41,
+          "name": "candidate_static_nickel_tin_stainless_steel.001",
+          "children": []
+        },
+        {
+          "index": 42,
+          "name": "candidate_static_nickel_tin_stainless_steel.002",
+          "children": []
+        },
+        {
+          "index": 43,
+          "name": "candidate_static_nickel_tin_stainless_steel.003",
+          "children": []
+        },
+        {
+          "index": 44,
+          "name": "candidate_static_nickel_tin_stainless_steel.004",
+          "children": []
+        },
+        {
+          "index": 45,
+          "name": "candidate_static_photo_calibrated_brushed_heatsink_faces",
+          "children": []
+        },
+        {
+          "index": 46,
+          "name": "candidate_static_photo_calibrated_component_markings",
+          "children": []
+        },
+        {
+          "index": 47,
+          "name": "candidate_static_photo_calibrated_component_markings.001",
+          "children": []
+        },
+        {
+          "index": 48,
+          "name": "candidate_static_photo_calibrated_component_markings.002",
+          "children": []
+        },
+        {
+          "index": 49,
+          "name": "candidate_static_photo_calibrated_component_markings.003",
+          "children": []
+        },
+        {
+          "index": 50,
+          "name": "candidate_static_plated_contact_and_brass",
+          "children": []
+        },
+        {
+          "index": 51,
+          "name": "candidate_static_plated_contact_and_brass.001",
+          "children": []
+        },
+        {
+          "index": 52,
+          "name": "candidate_static_recesses_and_contact_shadows",
+          "children": []
+        },
+        {
+          "index": 53,
+          "name": "candidate_static_reference_aluminium_sides",
+          "children": []
+        },
+        {
+          "index": 54,
+          "name": "candidate_static_USB_3_blue_insert",
+          "children": []
+        },
+        {
+          "index": 55,
+          "name": "cpu_transport_cover",
+          "children": []
+        },
+        {
+          "index": 56,
+          "name": "LGA1700_independent_open_load_plate",
+          "children": []
+        },
+        {
+          "index": 57,
+          "name": "cpu_load_plate_pivot",
+          "children": [
+            55,
+            56
+          ]
+        },
+        {
+          "index": 58,
+          "name": "LGA1700_formed_steel_locking_lever",
+          "children": []
+        },
+        {
+          "index": 59,
+          "name": "cpu_retention_lever_pivot",
+          "children": [
+            58
+          ]
+        },
+        {
+          "index": 60,
+          "name": "dimm_A1_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 61,
+          "name": "dimm_A1_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 62,
+          "name": "dimm_A1_latch_lower",
+          "children": [
+            60,
+            61
+          ]
+        },
+        {
+          "index": 63,
+          "name": "dimm_A1_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 64,
+          "name": "dimm_A1_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 65,
+          "name": "dimm_A1_latch_upper",
+          "children": [
+            63,
+            64
+          ]
+        },
+        {
+          "index": 66,
+          "name": "dimm_A2_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 67,
+          "name": "dimm_A2_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 68,
+          "name": "dimm_A2_latch_lower",
+          "children": [
+            66,
+            67
+          ]
+        },
+        {
+          "index": 69,
+          "name": "dimm_A2_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 70,
+          "name": "dimm_A2_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 71,
+          "name": "dimm_A2_latch_upper",
+          "children": [
+            69,
+            70
+          ]
+        },
+        {
+          "index": 72,
+          "name": "dimm_B1_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 73,
+          "name": "dimm_B1_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 74,
+          "name": "dimm_B1_latch_lower",
+          "children": [
+            72,
+            73
+          ]
+        },
+        {
+          "index": 75,
+          "name": "dimm_B1_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 76,
+          "name": "dimm_B1_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 77,
+          "name": "dimm_B1_latch_upper",
+          "children": [
+            75,
+            76
+          ]
+        },
+        {
+          "index": 78,
+          "name": "dimm_B2_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 79,
+          "name": "dimm_B2_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 80,
+          "name": "dimm_B2_latch_lower",
+          "children": [
+            78,
+            79
+          ]
+        },
+        {
+          "index": 81,
+          "name": "dimm_B2_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 82,
+          "name": "dimm_B2_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 83,
+          "name": "dimm_B2_latch_upper",
+          "children": [
+            81,
+            82
+          ]
+        },
+        {
+          "index": 84,
+          "name": "LGA_spring_contact_tips",
+          "children": []
+        },
+        {
+          "index": 85,
+          "name": "captive_Phillips_screw",
+          "children": []
+        },
+        {
+          "index": 86,
+          "name": "captive_Phillips_screw.001",
+          "children": []
+        },
+        {
+          "index": 87,
+          "name": "m2_cover_0_thermal_pad",
+          "children": []
+        },
+        {
+          "index": 88,
+          "name": "m2_cover_0",
+          "children": [
+            85,
+            86,
+            87
+          ]
+        },
+        {
+          "index": 89,
+          "name": "PCB_mb_msi_z790p",
+          "children": []
+        },
+        {
+          "index": 90,
+          "name": "PCIe_0_release_paddle",
+          "children": []
+        },
+        {
+          "index": 91,
+          "name": "pcie_0_retention_latch",
+          "children": [
+            90
+          ]
+        },
+        {
+          "index": 92,
+          "name": "PCIe_1_release_paddle",
+          "children": []
+        },
+        {
+          "index": 93,
+          "name": "pcie_1_retention_latch",
+          "children": [
+            92
+          ]
+        },
+        {
+          "index": 94,
+          "name": "PCIe_2_release_paddle",
+          "children": []
+        },
+        {
+          "index": 95,
+          "name": "pcie_2_retention_latch",
+          "children": [
+            94
+          ]
+        },
+        {
+          "index": 96,
+          "name": "rear_IO_10_USB_RED_USB_tongue",
+          "children": []
+        },
+        {
+          "index": 97,
+          "name": "screw_cross_recesses",
+          "children": []
+        }
+      ],
+      "animations": [],
+      "textures": 3,
+      "warnings": [
+        "PCB outline uses documented dimensions. Visible feature positions traced from official photographs; undocumented heights, fine connector internals and unseen underside remain estimates.",
+        "Photographic markings retain manufacturer ownership. Public redistribution rights have not been established.",
+        "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+        "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation."
+      ],
+      "frame": "glTF metres; +X component-facing normal, +Y PCB top, +Z rear I/O edge; origin at PCB centre.",
+      "status": "FIDELITY_CANDIDATE_REVIEW_REQUIRED",
+      "revision": "web_r003",
+      "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\mb_msi_z790p_r004.glb",
+      "corrections": [
+        "Added 4 closed end/side wall solids to incomplete I/O/VRM covers; retained rear port apertures.",
+        "Reoriented 4 board-edge SATA receptacles and recessed contacts toward their cable-entry direction."
+      ],
+      "referenceUrl": "https://www.msi.com/Motherboard/PRO-Z790-P-WIFI/Specification",
+      "missingNodes": [],
+      "blendSha256": "f5e1dfffaa02ddc52db5d0f87bc9d598e0c0a8ba268617ddc61ed9ea9a1071ef",
+      "pcbDimensionsMm": [
+        1.6,
+        304.8,
+        243.84
+      ],
+      "fidelity": {
+        "manufacturerCAD": false,
+        "classification": "reference_informed_candidate",
+        "baselineSha256": "a114cff9e222d004c14a3afe3b5af2603968be18a99771aa1a70e88c175f2399",
+        "referenceUrls": [
+          "https://www.msi.com/Motherboard/PRO-Z790-P-WIFI"
+        ],
+        "unresolved": [
+          "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+          "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation."
+        ],
+        "reviewStatus": "not_promoted"
+      }
+    },
+    {
+      "id": "mb_b550i_aorus",
+      "kind": "product",
+      "name": "GIGABYTE B550I AORUS PRO AX rev.1.0",
+      "anchors": [
+        {
+          "name": "board_screw_0",
+          "node": "anchor__board_screw_0",
+          "position_m": [
+            0.001,
+            0.07900243309002433,
+            0.052163814180929094
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_1",
+          "node": "anchor__board_screw_1",
+          "position_m": [
+            0.001,
+            0.07900243309002433,
+            -0.07959657701711492
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_2",
+          "node": "anchor__board_screw_2",
+          "position_m": [
+            0.001,
+            -0.07879562043795622,
+            0.07668704156479217
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_3",
+          "node": "anchor__board_screw_3",
+          "position_m": [
+            0.001,
+            -0.07879562043795622,
+            -0.07959657701711492
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "motherboard_mount",
+          "node": "anchor__motherboard_mount",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "confidence": "documented_PCB_envelope_center",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_0",
+          "node": "anchor__cooler_mount_0",
+          "position_m": [
+            0.006200000000000001,
+            0.06659367396593674,
+            0.02771271393643032
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_1",
+          "node": "anchor__cooler_mount_1",
+          "position_m": [
+            0.006200000000000001,
+            0.06659367396593674,
+            -0.026673594132029337
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_2",
+          "node": "anchor__cooler_mount_2",
+          "position_m": [
+            0.006200000000000001,
+            -0.0171654501216545,
+            0.02771271393643032
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_3",
+          "node": "anchor__cooler_mount_3",
+          "position_m": [
+            0.006200000000000001,
+            -0.0171654501216545,
+            -0.026673594132029337
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cpu_install",
+          "node": "anchor__cpu_install",
+          "position_m": [
+            0.0047,
+            0.023783454987834546,
+            0
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_contact",
+          "node": "anchor__cooler_contact",
+          "position_m": [
+            0.008,
+            0.023783454987834546,
+            0
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_A1",
+          "node": "anchor__ram_A1",
+          "position_m": [
+            0.0068,
+            0.005687347931873476,
+            -0.05424205378973108
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_B1",
+          "node": "anchor__ram_B1",
+          "position_m": [
+            0.0068,
+            0.005687347931873476,
+            -0.06359413202933985
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "gpu_install",
+          "node": "anchor__gpu_install",
+          "position_m": [
+            0.007,
+            -0.07796836982968369,
+            0.027564792176039122
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "atx_power",
+          "node": "anchor__atx_power",
+          "position_m": [
+            0.011,
+            0.04529197080291971,
+            -0.07897310513447434
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "eps_power",
+          "node": "anchor__eps_power",
+          "position_m": [
+            0.011,
+            0.07941605839416059,
+            0.07315403422982886
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_0",
+          "node": "anchor__fan_header_0",
+          "position_m": [
+            0.0078,
+            0.08086374695863746,
+            -0.0037408312958435346
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_1",
+          "node": "anchor__fan_header_1",
+          "position_m": [
+            0.0078,
+            0.08086374695863746,
+            -0.02660146699266505
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_2",
+          "node": "anchor__fan_header_2",
+          "position_m": [
+            0.0078,
+            0.07900243309002433,
+            0.04364303178484107
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "front_panel",
+          "node": "anchor__front_panel",
+          "position_m": [
+            0.0078,
+            0.08086374695863746,
+            -0.0037408312958435346
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_0",
+          "node": "anchor__m2_install_0",
+          "position_m": [
+            0.003,
+            -0.0467396593673966,
+            -0.044474327628361864
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_0",
+          "node": "anchor__m2_screw_0",
+          "position_m": [
+            0.003,
+            -0.0467396593673966,
+            0.03553789731051345
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_1",
+          "node": "anchor__m2_install_1",
+          "position_m": [
+            -0.003,
+            0.009513381995133813,
+            -0.04364303178484107
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_1",
+          "node": "anchor__m2_screw_1",
+          "position_m": [
+            -0.003,
+            0.009513381995133813,
+            0.03616136919315403
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        }
+      ],
+      "movingParts": [
+        {
+          "node": "cpu_retention_lever_pivot",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -70
+          ],
+          "pivot_gltf_m": [
+            0.0047,
+            0.0010340632603406306,
+            0.02436063569682152
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A1_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.07465936739659366,
+            -0.05424205378973108
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A1_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.06328467153284671,
+            -0.05424205378973108
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B1_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.07465936739659366,
+            -0.06359413202933985
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B1_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.06328467153284671,
+            -0.06359413202933985
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "pcie_0_retention_latch",
+          "axis_gltf": "Y",
+          "range_degrees": [
+            0,
+            30
+          ],
+          "pivot_gltf_m": [
+            0.004,
+            -0.07796836982968369,
+            -0.050176039119804415
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        }
+      ],
+      "animations": [],
+      "textures": 3,
+      "warnings": [
+        "PCB outline uses documented dimensions. Visible feature positions traced from official photographs; undocumented heights, fine connector internals and unseen underside remain estimates.",
+        "Photographic markings retain manufacturer ownership. Public redistribution rights have not been established.",
+        "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+        "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation.",
+        "Rear plate thickness/fold depth and tiny rear components remain visual estimates; reviewer photographs are references only, not exported textures."
+      ],
+      "frame": "glTF metres; +X component-facing normal, +Y PCB top, +Z rear I/O edge; origin at PCB centre.",
+      "url": "/assets/models/web/mb_b550i_aorus_web_r003.glb",
+      "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_b550i_aorus_web_r003.glb",
+      "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_b550i_aorus_web_r003.blend",
+      "sha256": "262f29d5a99ddde52a1e737424c3772ac2c62e48ee8d98690ddaaf7fe18ec090",
+      "bytes": 4159664,
+      "nodes": [
+        {
+          "index": 0,
+          "name": "anchor__atx_power",
+          "children": []
+        },
+        {
+          "index": 1,
+          "name": "anchor__board_screw_0",
+          "children": []
+        },
+        {
+          "index": 2,
+          "name": "anchor__board_screw_1",
+          "children": []
+        },
+        {
+          "index": 3,
+          "name": "anchor__board_screw_2",
+          "children": []
+        },
+        {
+          "index": 4,
+          "name": "anchor__board_screw_3",
+          "children": []
+        },
+        {
+          "index": 5,
+          "name": "anchor__cooler_contact",
+          "children": []
+        },
+        {
+          "index": 6,
+          "name": "anchor__cooler_mount_0",
+          "children": []
+        },
+        {
+          "index": 7,
+          "name": "anchor__cooler_mount_1",
+          "children": []
+        },
+        {
+          "index": 8,
+          "name": "anchor__cooler_mount_2",
+          "children": []
+        },
+        {
+          "index": 9,
+          "name": "anchor__cooler_mount_3",
+          "children": []
+        },
+        {
+          "index": 10,
+          "name": "anchor__cpu_install",
+          "children": []
+        },
+        {
+          "index": 11,
+          "name": "anchor__eps_power",
+          "children": []
+        },
+        {
+          "index": 12,
+          "name": "anchor__fan_header_0",
+          "children": []
+        },
+        {
+          "index": 13,
+          "name": "anchor__fan_header_1",
+          "children": []
+        },
+        {
+          "index": 14,
+          "name": "anchor__fan_header_2",
+          "children": []
+        },
+        {
+          "index": 15,
+          "name": "anchor__front_panel",
+          "children": []
+        },
+        {
+          "index": 16,
+          "name": "anchor__gpu_install",
+          "children": []
+        },
+        {
+          "index": 17,
+          "name": "anchor__m2_install_0",
+          "children": []
+        },
+        {
+          "index": 18,
+          "name": "anchor__m2_install_1",
+          "children": []
+        },
+        {
+          "index": 19,
+          "name": "anchor__m2_screw_0",
+          "children": []
+        },
+        {
+          "index": 20,
+          "name": "anchor__m2_screw_1",
+          "children": []
+        },
+        {
+          "index": 21,
+          "name": "anchor__motherboard_mount",
+          "children": []
+        },
+        {
+          "index": 22,
+          "name": "anchor__ram_A1",
+          "children": []
+        },
+        {
+          "index": 23,
+          "name": "anchor__ram_B1",
+          "children": []
+        },
+        {
+          "index": 24,
+          "name": "AORUS_VRM_IO_extended_heatsink",
+          "children": []
+        },
+        {
+          "index": 25,
+          "name": "AORUS_VRM_to_chipset_heatpipe",
+          "children": []
+        },
+        {
+          "index": 26,
+          "name": "candidate_static_anodised_rear_plate",
+          "children": []
+        },
+        {
+          "index": 27,
+          "name": "candidate_static_anodised_rear_plate.001",
+          "children": []
+        },
+        {
+          "index": 28,
+          "name": "candidate_static_black_PBT_moulded_plastic",
+          "children": []
+        },
+        {
+          "index": 29,
+          "name": "candidate_static_connector_moulded_black",
+          "children": []
+        },
+        {
+          "index": 30,
+          "name": "candidate_static_dark_graphite_heatsink_sides",
+          "children": []
+        },
+        {
+          "index": 31,
+          "name": "candidate_static_manufacturer_rear_IO_markings",
+          "children": []
+        },
+        {
+          "index": 32,
+          "name": "candidate_static_nickel_tin_stainless_steel",
+          "children": []
+        },
+        {
+          "index": 33,
+          "name": "candidate_static_nickel_tin_stainless_steel.001",
+          "children": []
+        },
+        {
+          "index": 34,
+          "name": "candidate_static_nickel_tin_stainless_steel.002",
+          "children": []
+        },
+        {
+          "index": 35,
+          "name": "candidate_static_nickel_tin_stainless_steel.003",
+          "children": []
+        },
+        {
+          "index": 36,
+          "name": "candidate_static_nickel_tin_stainless_steel.004",
+          "children": []
+        },
+        {
+          "index": 37,
+          "name": "candidate_static_photo_calibrated_component_markings",
+          "children": []
+        },
+        {
+          "index": 38,
+          "name": "candidate_static_photo_calibrated_component_markings.001",
+          "children": []
+        },
+        {
+          "index": 39,
+          "name": "candidate_static_photo_calibrated_component_markings.002",
+          "children": []
+        },
+        {
+          "index": 40,
+          "name": "candidate_static_plated_contact_and_brass",
+          "children": []
+        },
+        {
+          "index": 41,
+          "name": "candidate_static_plated_contact_and_brass.001",
+          "children": []
+        },
+        {
+          "index": 42,
+          "name": "candidate_static_recesses_and_contact_shadows",
+          "children": []
+        },
+        {
+          "index": 43,
+          "name": "candidate_static_reference_aluminium_sides",
+          "children": []
+        },
+        {
+          "index": 44,
+          "name": "candidate_static_reinforcement_stainless",
+          "children": []
+        },
+        {
+          "index": 45,
+          "name": "candidate_static_USB_3_blue_insert",
+          "children": []
+        },
+        {
+          "index": 46,
+          "name": "AM4_cam_locking_lever",
+          "children": []
+        },
+        {
+          "index": 47,
+          "name": "cpu_retention_lever_pivot",
+          "children": [
+            46
+          ]
+        },
+        {
+          "index": 48,
+          "name": "dimm_A1_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 49,
+          "name": "dimm_A1_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 50,
+          "name": "dimm_A1_latch_lower",
+          "children": [
+            48,
+            49
+          ]
+        },
+        {
+          "index": 51,
+          "name": "dimm_A1_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 52,
+          "name": "dimm_A1_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 53,
+          "name": "dimm_A1_latch_upper",
+          "children": [
+            51,
+            52
+          ]
+        },
+        {
+          "index": 54,
+          "name": "dimm_B1_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 55,
+          "name": "dimm_B1_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 56,
+          "name": "dimm_B1_latch_lower",
+          "children": [
+            54,
+            55
+          ]
+        },
+        {
+          "index": 57,
+          "name": "dimm_B1_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 58,
+          "name": "dimm_B1_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 59,
+          "name": "dimm_B1_latch_upper",
+          "children": [
+            57,
+            58
+          ]
+        },
+        {
+          "index": 60,
+          "name": "AORUS_M2_brushed_aluminium_raised_facet",
+          "children": []
+        },
+        {
+          "index": 61,
+          "name": "captive_Phillips_screw",
+          "children": []
+        },
+        {
+          "index": 62,
+          "name": "captive_Phillips_screw.001",
+          "children": []
+        },
+        {
+          "index": 63,
+          "name": "m2_cover_0_thermal_pad",
+          "children": []
+        },
+        {
+          "index": 64,
+          "name": "m2_cover_0",
+          "children": [
+            60,
+            61,
+            62,
+            63
+          ]
+        },
+        {
+          "index": 65,
+          "name": "PCB_mb_b550i_aorus",
+          "children": []
+        },
+        {
+          "index": 66,
+          "name": "PCIe_0_release_paddle",
+          "children": []
+        },
+        {
+          "index": 67,
+          "name": "pcie_0_retention_latch",
+          "children": [
+            66
+          ]
+        },
+        {
+          "index": 68,
+          "name": "rear_IO_7_USB_RED_USB_tongue",
+          "children": []
+        },
+        {
+          "index": 69,
+          "name": "screw_cross_recesses",
+          "children": []
+        }
+      ],
+      "revision": "web_r003",
+      "originalSource": null,
+      "corrections": [
+        "Added 5 closed end/side wall solids to incomplete I/O/VRM covers; retained rear port apertures.",
+        "Reoriented 0 board-edge SATA receptacles and recessed contacts toward their cable-entry direction.",
+        "Replaced undersized L-shaped rear plate with a full-board plate, socket and rear M.2 cutouts and folded corner outline from teardown.",
+        "Added DIMM stainless side reinforcement and rear M.2 connector/standoff."
+      ],
+      "referenceUrl": "https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-10/sp",
+      "status": "FIDELITY_CANDIDATE_REVIEW_REQUIRED",
+      "missingNodes": [],
+      "dimensionsMm": [
+        49.97999919578433,
+        170.00000178813934,
+        178.8548156619072
+      ],
+      "blendSha256": "665701ef3dadfc3b50412e9744f9372095952ec78d677a8819f3bb6abebc578c",
+      "pcbDimensionsMm": [
+        1.6,
+        170,
+        170
+      ],
+      "fidelity": {
+        "manufacturerCAD": false,
+        "classification": "reference_informed_candidate",
+        "baselineSha256": "9e0f5b7dcc92751f7da98874fd35b2049ab711235b8927bbec39cc106ddf6285",
+        "referenceUrls": [
+          "https://www.gigabyte.com/Motherboard/B550I-AORUS-PRO-AX-rev-10",
+          "https://unikoshardware.com/2020/07/90a-mosfet-b550i-aorus-pro-ax-review-english.html"
+        ],
+        "unresolved": [
+          "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+          "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation.",
+          "Rear plate thickness/fold depth and tiny rear components remain visual estimates; reviewer photographs are references only, not exported textures."
+        ],
+        "reviewStatus": "not_promoted"
+      }
+    },
+    {
+      "id": "mb_gigabyte_b550m",
+      "kind": "product",
+      "name": "GIGABYTE B550M DS3H rev.1.0",
+      "url": "/assets/models/web/mb_gigabyte_b550m_web_r003.glb",
+      "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\mb_gigabyte_b550m_web_r003.glb",
+      "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\mb_gigabyte_b550m_web_r003.blend",
+      "sha256": "c53b1b79e6e25808458d29d7b03078d539761140584f1925b6662fe90a2fce45",
+      "bytes": 4785768,
+      "dimensionsMm": [
+        43.445332208648324,
+        244.50000375509262,
+        257.18270242214203
+      ],
+      "anchors": [
+        {
+          "name": "board_screw_0",
+          "node": "anchor__board_screw_0",
+          "position_m": [
+            0.001,
+            0.1154054054054054,
+            0.08962653562653564
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_1",
+          "node": "anchor__board_screw_1",
+          "position_m": [
+            0.001,
+            0.1154054054054054,
+            -0.04316461916461918
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_2",
+          "node": "anchor__board_screw_2",
+          "position_m": [
+            0.001,
+            0.1154054054054054,
+            -0.11570515970515971
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_3",
+          "node": "anchor__board_screw_3",
+          "position_m": [
+            0.001,
+            -0.04166584766584768,
+            0.11210810810810812
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_4",
+          "node": "anchor__board_screw_4",
+          "position_m": [
+            0.001,
+            -0.04166584766584768,
+            -0.043464373464373436
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_5",
+          "node": "anchor__board_screw_5",
+          "position_m": [
+            0.001,
+            -0.04166584766584768,
+            -0.11570515970515971
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_6",
+          "node": "anchor__board_screw_6",
+          "position_m": [
+            0.001,
+            -0.08782800982800984,
+            0.11210810810810812
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_7",
+          "node": "anchor__board_screw_7",
+          "position_m": [
+            0.001,
+            -0.10881081081081082,
+            -0.043464373464373436
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "board_screw_8",
+          "node": "anchor__board_screw_8",
+          "position_m": [
+            0.001,
+            -0.11690417690417693,
+            -0.11570515970515971
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "motherboard_mount",
+          "node": "anchor__motherboard_mount",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "confidence": "documented_PCB_envelope_center",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_0",
+          "node": "anchor__cooler_mount_0",
+          "position_m": [
+            0.006200000000000001,
+            0.08303194103194103,
+            0.03326904176904177
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_1",
+          "node": "anchor__cooler_mount_1",
+          "position_m": [
+            0.006200000000000001,
+            0.08303194103194103,
+            -0.028173218673218686
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_2",
+          "node": "anchor__cooler_mount_2",
+          "position_m": [
+            0.006200000000000001,
+            -0.004646191646191653,
+            0.03326904176904177
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_mount_3",
+          "node": "anchor__cooler_mount_3",
+          "position_m": [
+            0.006200000000000001,
+            -0.004646191646191653,
+            -0.028173218673218686
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cpu_install",
+          "node": "anchor__cpu_install",
+          "position_m": [
+            0.0047,
+            0.039867321867321864,
+            -0.0008992628992628937
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "cooler_contact",
+          "node": "anchor__cooler_contact",
+          "position_m": [
+            0.008,
+            0.039867321867321864,
+            -0.0008992628992628937
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_A1",
+          "node": "anchor__ram_A1",
+          "position_m": [
+            0.0068,
+            0.038068796068796075,
+            -0.053356265356265344
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_A2",
+          "node": "anchor__ram_A2",
+          "position_m": [
+            0.0068,
+            0.038068796068796075,
+            -0.06384766584766584
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_B1",
+          "node": "anchor__ram_B1",
+          "position_m": [
+            0.0068,
+            0.038068796068796075,
+            -0.07403931203931205
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "ram_B2",
+          "node": "anchor__ram_B2",
+          "position_m": [
+            0.0068,
+            0.038068796068796075,
+            -0.08453071253071255
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "gpu_install",
+          "node": "anchor__gpu_install",
+          "position_m": [
+            0.007,
+            -0.06085012285012286,
+            0.06543488943488944
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "atx_power",
+          "node": "anchor__atx_power",
+          "position_m": [
+            0.011,
+            0.04586240786240785,
+            -0.11600491400491401
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "eps_power",
+          "node": "anchor__eps_power",
+          "position_m": [
+            0.011,
+            0.11360687960687961,
+            0.07433906633906634
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_0",
+          "node": "anchor__fan_header_0",
+          "position_m": [
+            0.0078,
+            0.1154054054054054,
+            -0.020083538083538088
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_1",
+          "node": "anchor__fan_header_1",
+          "position_m": [
+            0.0078,
+            0.09082555282555282,
+            -0.1184029484029484
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "fan_header_2",
+          "node": "anchor__fan_header_2",
+          "position_m": [
+            0.0078,
+            -0.020083538083538088,
+            0.08722850122850122
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "front_panel",
+          "node": "anchor__front_panel",
+          "position_m": [
+            0.0078,
+            -0.1151056511056511,
+            -0.043464373464373436
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_0",
+          "node": "anchor__m2_install_0",
+          "position_m": [
+            0.003,
+            -0.041965601965601965,
+            -0.019484029484029494
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_0",
+          "node": "anchor__m2_screw_0",
+          "position_m": [
+            0.003,
+            -0.041965601965601965,
+            0.06025061425061426
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_install_1",
+          "node": "anchor__m2_install_1",
+          "position_m": [
+            0.003,
+            -0.08033415233415232,
+            -0.03866830466830467
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        },
+        {
+          "name": "m2_screw_1",
+          "node": "anchor__m2_screw_1",
+          "position_m": [
+            0.003,
+            -0.08033415233415232,
+            0.04136609336609337
+          ],
+          "confidence": "photo_calibrated_layout_height_estimated",
+          "coordinate_frame": "asset_local_gltf_Y_up",
+          "units": "metres"
+        }
+      ],
+      "movingParts": [
+        {
+          "node": "cpu_retention_lever_pivot",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -70
+          ],
+          "pivot_gltf_m": [
+            0.0047,
+            0.01708599508599508,
+            0.024880835380835378
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A1_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.10581326781326782,
+            -0.053356265356265344
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A1_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.029675675675675677,
+            -0.053356265356265344
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A2_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.10581326781326782,
+            -0.06384766584766584
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_A2_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.029675675675675677,
+            -0.06384766584766584
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B1_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.10581326781326782,
+            -0.07403931203931205
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B1_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.029675675675675677,
+            -0.07403931203931205
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B2_latch_upper",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            -28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            0.10581326781326782,
+            -0.08453071253071255
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "dimm_B2_latch_lower",
+          "axis_gltf": "Z",
+          "range_degrees": [
+            0,
+            28
+          ],
+          "pivot_gltf_m": [
+            0.0038,
+            -0.029675675675675677,
+            -0.08453071253071255
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "pcie_0_retention_latch",
+          "axis_gltf": "Y",
+          "range_degrees": [
+            0,
+            30
+          ],
+          "pivot_gltf_m": [
+            0.004,
+            -0.06085012285012286,
+            -0.010793611793611803
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        },
+        {
+          "node": "pcie_1_retention_latch",
+          "axis_gltf": "Y",
+          "range_degrees": [
+            0,
+            30
+          ],
+          "pivot_gltf_m": [
+            0.004,
+            -0.10191646191646192,
+            -0.010793611793611803
+          ],
+          "motion_type": "rotation",
+          "confidence": "hinge_axis_from_reference; travel_estimated"
+        }
+      ],
+      "nodes": [
+        {
+          "index": 0,
+          "name": "anchor__atx_power",
+          "children": []
+        },
+        {
+          "index": 1,
+          "name": "anchor__board_screw_0",
+          "children": []
+        },
+        {
+          "index": 2,
+          "name": "anchor__board_screw_1",
+          "children": []
+        },
+        {
+          "index": 3,
+          "name": "anchor__board_screw_2",
+          "children": []
+        },
+        {
+          "index": 4,
+          "name": "anchor__board_screw_3",
+          "children": []
+        },
+        {
+          "index": 5,
+          "name": "anchor__board_screw_4",
+          "children": []
+        },
+        {
+          "index": 6,
+          "name": "anchor__board_screw_5",
+          "children": []
+        },
+        {
+          "index": 7,
+          "name": "anchor__board_screw_6",
+          "children": []
+        },
+        {
+          "index": 8,
+          "name": "anchor__board_screw_7",
+          "children": []
+        },
+        {
+          "index": 9,
+          "name": "anchor__board_screw_8",
+          "children": []
+        },
+        {
+          "index": 10,
+          "name": "anchor__cooler_contact",
+          "children": []
+        },
+        {
+          "index": 11,
+          "name": "anchor__cooler_mount_0",
+          "children": []
+        },
+        {
+          "index": 12,
+          "name": "anchor__cooler_mount_1",
+          "children": []
+        },
+        {
+          "index": 13,
+          "name": "anchor__cooler_mount_2",
+          "children": []
+        },
+        {
+          "index": 14,
+          "name": "anchor__cooler_mount_3",
+          "children": []
+        },
+        {
+          "index": 15,
+          "name": "anchor__cpu_install",
+          "children": []
+        },
+        {
+          "index": 16,
+          "name": "anchor__eps_power",
+          "children": []
+        },
+        {
+          "index": 17,
+          "name": "anchor__fan_header_0",
+          "children": []
+        },
+        {
+          "index": 18,
+          "name": "anchor__fan_header_1",
+          "children": []
+        },
+        {
+          "index": 19,
+          "name": "anchor__fan_header_2",
+          "children": []
+        },
+        {
+          "index": 20,
+          "name": "anchor__front_panel",
+          "children": []
+        },
+        {
+          "index": 21,
+          "name": "anchor__gpu_install",
+          "children": []
+        },
+        {
+          "index": 22,
+          "name": "anchor__m2_install_0",
+          "children": []
+        },
+        {
+          "index": 23,
+          "name": "anchor__m2_install_1",
+          "children": []
+        },
+        {
+          "index": 24,
+          "name": "anchor__m2_screw_0",
+          "children": []
+        },
+        {
+          "index": 25,
+          "name": "anchor__m2_screw_1",
+          "children": []
+        },
+        {
+          "index": 26,
+          "name": "anchor__motherboard_mount",
+          "children": []
+        },
+        {
+          "index": 27,
+          "name": "anchor__ram_A1",
+          "children": []
+        },
+        {
+          "index": 28,
+          "name": "anchor__ram_A2",
+          "children": []
+        },
+        {
+          "index": 29,
+          "name": "anchor__ram_B1",
+          "children": []
+        },
+        {
+          "index": 30,
+          "name": "anchor__ram_B2",
+          "children": []
+        },
+        {
+          "index": 31,
+          "name": "B550M_PS2_six_contact_dielectric",
+          "children": []
+        },
+        {
+          "index": 32,
+          "name": "candidate_static_black_PBT_moulded_plastic",
+          "children": []
+        },
+        {
+          "index": 33,
+          "name": "candidate_static_dark_graphite_heatsink_sides",
+          "children": []
+        },
+        {
+          "index": 34,
+          "name": "candidate_static_manufacturer_rear_IO_markings",
+          "children": []
+        },
+        {
+          "index": 35,
+          "name": "candidate_static_nickel_tin_stainless_steel",
+          "children": []
+        },
+        {
+          "index": 36,
+          "name": "candidate_static_nickel_tin_stainless_steel.001",
+          "children": []
+        },
+        {
+          "index": 37,
+          "name": "candidate_static_nickel_tin_stainless_steel.002",
+          "children": []
+        },
+        {
+          "index": 38,
+          "name": "candidate_static_nickel_tin_stainless_steel.003",
+          "children": []
+        },
+        {
+          "index": 39,
+          "name": "candidate_static_photo_calibrated_brushed_heatsink_faces",
+          "children": []
+        },
+        {
+          "index": 40,
+          "name": "candidate_static_photo_calibrated_component_markings",
+          "children": []
+        },
+        {
+          "index": 41,
+          "name": "candidate_static_photo_calibrated_component_markings.001",
+          "children": []
+        },
+        {
+          "index": 42,
+          "name": "candidate_static_photo_calibrated_component_markings.002",
+          "children": []
+        },
+        {
+          "index": 43,
+          "name": "candidate_static_photo_calibrated_component_markings.003",
+          "children": []
+        },
+        {
+          "index": 44,
+          "name": "candidate_static_plated_contact_and_brass",
+          "children": []
+        },
+        {
+          "index": 45,
+          "name": "candidate_static_recesses_and_contact_shadows",
+          "children": []
+        },
+        {
+          "index": 46,
+          "name": "candidate_static_USB_3_blue_insert",
+          "children": []
+        },
+        {
+          "index": 47,
+          "name": "AM4_cam_locking_lever",
+          "children": []
+        },
+        {
+          "index": 48,
+          "name": "cpu_retention_lever_pivot",
+          "children": [
+            47
+          ]
+        },
+        {
+          "index": 49,
+          "name": "dimm_A1_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 50,
+          "name": "dimm_A1_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 51,
+          "name": "dimm_A1_latch_lower",
+          "children": [
+            49,
+            50
+          ]
+        },
+        {
+          "index": 52,
+          "name": "dimm_A1_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 53,
+          "name": "dimm_A1_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 54,
+          "name": "dimm_A1_latch_upper",
+          "children": [
+            52,
+            53
+          ]
+        },
+        {
+          "index": 55,
+          "name": "dimm_A2_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 56,
+          "name": "dimm_A2_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 57,
+          "name": "dimm_A2_latch_lower",
+          "children": [
+            55,
+            56
+          ]
+        },
+        {
+          "index": 58,
+          "name": "dimm_A2_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 59,
+          "name": "dimm_A2_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 60,
+          "name": "dimm_A2_latch_upper",
+          "children": [
+            58,
+            59
+          ]
+        },
+        {
+          "index": 61,
+          "name": "dimm_B1_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 62,
+          "name": "dimm_B1_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 63,
+          "name": "dimm_B1_latch_lower",
+          "children": [
+            61,
+            62
+          ]
+        },
+        {
+          "index": 64,
+          "name": "dimm_B1_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 65,
+          "name": "dimm_B1_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 66,
+          "name": "dimm_B1_latch_upper",
+          "children": [
+            64,
+            65
+          ]
+        },
+        {
+          "index": 67,
+          "name": "dimm_B2_latch_lower_hook",
+          "children": []
+        },
+        {
+          "index": 68,
+          "name": "dimm_B2_latch_lower_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 69,
+          "name": "dimm_B2_latch_lower",
+          "children": [
+            67,
+            68
+          ]
+        },
+        {
+          "index": 70,
+          "name": "dimm_B2_latch_upper_hook",
+          "children": []
+        },
+        {
+          "index": 71,
+          "name": "dimm_B2_latch_upper_moulded_grip",
+          "children": []
+        },
+        {
+          "index": 72,
+          "name": "dimm_B2_latch_upper",
+          "children": [
+            70,
+            71
+          ]
+        },
+        {
+          "index": 73,
+          "name": "PCB_mb_gigabyte_b550m",
+          "children": []
+        },
+        {
+          "index": 74,
+          "name": "PCIe_0_release_paddle",
+          "children": []
+        },
+        {
+          "index": 75,
+          "name": "pcie_0_retention_latch",
+          "children": [
+            74
+          ]
+        },
+        {
+          "index": 76,
+          "name": "PCIe_1_release_paddle",
+          "children": []
+        },
+        {
+          "index": 77,
+          "name": "pcie_1_retention_latch",
+          "children": [
+            76
+          ]
+        },
+        {
+          "index": 78,
+          "name": "rear_IO_3_DVI_insulating_tongue",
+          "children": []
+        },
+        {
+          "index": 79,
+          "name": "screw_cross_recesses",
+          "children": []
+        }
+      ],
+      "animations": [],
+      "textures": 3,
+      "warnings": [
+        "PCB outline uses documented dimensions. Visible feature positions traced from official photographs; undocumented heights, fine connector internals and unseen underside remain estimates.",
+        "Photographic markings retain manufacturer ownership. Public redistribution rights have not been established.",
+        "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+        "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation."
+      ],
+      "frame": "glTF metres; +X component-facing normal, +Y PCB top, +Z rear I/O edge; origin at PCB centre.",
+      "status": "FIDELITY_CANDIDATE_REVIEW_REQUIRED",
+      "revision": "web_r003",
+      "originalSource": "G:\\Game Development\\PC-Assembly AR\\PC_Assembly_3D_Library\\Refinement_Revisions\\AR_Stability_Fidelity_20261023_r001\\GLB\\mb_gigabyte_b550m_r004.glb",
+      "corrections": [
+        "Added a recessed six-contact PS/2 insert and physical polarisation key behind the rear barrel."
+      ],
+      "referenceUrl": "https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-10-11-12-13/sp",
+      "missingNodes": [],
+      "blendSha256": "db01e769392559f81d10482f77ccdbd6c2f298967dc2bccd55b2ec3d438c6eaf",
+      "pcbDimensionsMm": [
+        1.6,
+        244,
+        244
+      ],
+      "fidelity": {
+        "manufacturerCAD": false,
+        "classification": "reference_informed_candidate",
+        "baselineSha256": "79ff48d743db4413bdfc36dfe261f71f36efef41e111c65112098ede47555413",
+        "referenceUrls": [
+          "https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-10-11-12-13"
+        ],
+        "unresolved": [
+          "No manufacturer full-board CAD located. Hidden circuitry, precise moulding dimensions and fine reverse traces are not independently measured.",
+          "r002 photo-calibration perspective and component-height estimates still require physical or orthographic dimensional validation."
+        ],
+        "reviewStatus": "not_promoted"
+      }
+    }
+  ]
+}

@@ -1,0 +1,881 @@
+{
+  "id": "plug_eps8",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\plug_eps8_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\plug_eps8_web_r002.blend",
+  "glbSha256": "8b102714f7fd3c8006ac59f7fb30b15314972617bd0be8b2155a949f31b77524",
+  "blendSha256": "f0c91bb90fb041d1e0fc9d19e7bf650f6d8715fc274b666a12cc95270f05e9d7",
+  "dimensionsGltfMm": [
+    26.065411046147346,
+    10.871638543903828,
+    16.548000276088715
+  ],
+  "meshObjects": 36,
+  "vertices": 1440,
+  "objects": [
+    {
+      "name": "plug_eps8_terminal_0_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.008274000138044357,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.00432599987834692,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_0_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.006950000766664743,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0056500001810491085,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_0_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.006787500809878111,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.005812500137835741,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_0_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017065411433577538,
+        -0.007149999961256981,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.005074416287243366,
+        -0.001082477392628789
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_1_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.00407399982213974,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.00012599999899975955,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_1_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0027500002179294825,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.001449999981559813,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_1_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0025875000283122063,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0016125000547617674,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_1_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017035311087965965,
+        -0.002950000111013651,
+        -0.002950000111013651
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0011242693290114403,
+        -0.0010824791388586164
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_2_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.00012599999899975955,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        0.00407399982213974,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_2_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.001449999981559813,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0027500002179294825,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_2_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0016125000547617674,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0025875000283122063,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_2_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017035311087965965,
+        0.0011242693290114403,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0029499998781830072,
+        -0.0010824791388586164
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_3_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.00432599987834692,
+        -0.00407399982213974
+      ],
+      "max": [
+        0.008999999612569809,
+        0.008274000138044357,
+        -0.00012599999899975955
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_3_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0056500001810491085,
+        -0.0027500002179294825
+      ],
+      "max": [
+        0.00570000009611249,
+        0.006950000766664743,
+        -0.001449999981559813
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_3_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.005812500137835741,
+        -0.0025875000283122063
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.006787500809878111,
+        -0.0016125000547617674
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_3_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017065411433577538,
+        0.005074416287243366,
+        -0.0029499998781830072
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.007149999961256981,
+        -0.001082477392628789
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_4_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.008274000138044357,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.00432599987834692,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_4_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.006950000766664743,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.0056500001810491085,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_4_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.006787500809878111,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.005812500137835741,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_4_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017065411433577538,
+        -0.007149999961256981,
+        0.001082477392628789
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0050744167529046535,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_5_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        -0.00407399982213974,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        -0.00012599999899975955,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_5_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        -0.0027500002179294825,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        -0.001449999981559813,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_5_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        -0.0025875000283122063,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        -0.0016125000547617674,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_5_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017035311087965965,
+        -0.0029499998781830072,
+        0.0010824791388586164
+      ],
+      "max": [
+        -0.007000000216066837,
+        -0.0011242693290114403,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_6_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 16,
+      "faces": 12,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.00012599999899975955,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        0.00407399982213974,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_6_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.001449999981559813,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        0.0027500002179294825,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_6_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.0016125000547617674,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.0025875000283122063,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_6_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017035311087965965,
+        0.0011242693290114403,
+        0.0010824791388586164
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.0029499998781830072,
+        0.002950000111013651
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_7_keyed_cell",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007000000216066837,
+        0.00432599987834692,
+        0.00012599999899975955
+      ],
+      "max": [
+        0.008999999612569809,
+        0.008274000138044357,
+        0.00407399982213974
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_7_female_contact_sleeve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 64,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.002699999837204814,
+        0.0056500001810491085,
+        0.001449999981559813
+      ],
+      "max": [
+        0.00570000009611249,
+        0.006950000766664743,
+        0.0027500002179294825
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_7_rear_crimp",
+      "parent": null,
+      "hidden": false,
+      "vertices": 48,
+      "faces": 48,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.004500000271946192,
+        0.005812500137835741,
+        0.0016125000547617674
+      ],
+      "max": [
+        -0.001500000013038516,
+        0.006787500809878111,
+        0.0025875000283122063
+      ],
+      "materials": [
+        "fidelity_tinned_crimp"
+      ]
+    },
+    {
+      "name": "plug_eps8_terminal_7_short_cable_tail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.017065411433577538,
+        0.005074416287243366,
+        0.001082477392628789
+      ],
+      "max": [
+        -0.007000000216066837,
+        0.007149999961256981,
+        0.0029499998781830072
+      ],
+      "materials": [
+        "fidelity_cable_insulation"
+      ]
+    },
+    {
+      "name": "split_housing_coupling_rail",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.005000000353902578,
+        -0.00022500001068692654,
+        -0.003950000274926424
+      ],
+      "max": [
+        -0.003000000026077032,
+        0.00022500001068692654,
+        0.003950000274926424
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "split_housing_coupling_rail.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0,
+        -0.00022500001068692654,
+        -0.003950000274926424
+      ],
+      "max": [
+        0.0020000000949949026,
+        0.00022500001068692654,
+        0.003950000274926424
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_locking_latch_flexure",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0052414038218557835,
+        -0.0006500000599771738,
+        0.003344489959999919
+      ],
+      "max": [
+        0.006021654698997736,
+        0.0006500000017695129,
+        0.006797638721764088
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    },
+    {
+      "name": "plug_eps8_locking_latch_paddle",
+      "parent": null,
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0030000002589076757,
+        -0.003000000026077032,
+        0.0053980001248419285
+      ],
+      "max": [
+        0.007000000216066837,
+        0.003000000026077032,
+        0.006498000118881464
+      ],
+      "materials": [
+        "fidelity_connector_black_nylon"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

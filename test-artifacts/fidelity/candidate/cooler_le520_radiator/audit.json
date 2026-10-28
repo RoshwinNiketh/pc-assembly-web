@@ -1,0 +1,2561 @@
+{
+  "id": "cooler_le520_radiator",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\cooler_le520_radiator_web_r002.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\cooler_le520_radiator_web_r002.blend",
+  "glbSha256": "81a814d7afefc4689962628a69a5303d4c486eb2a395f3d1df6de8c9b60bce27",
+  "blendSha256": "fcdca8970053c1424ba8052f9203c2f8df55f77c4f8f0f745e59ca8db45a3de4",
+  "dimensionsGltfMm": [
+    121.0000030696392,
+    53.64000052213669,
+    291.9999957084656
+  ],
+  "meshObjects": 106,
+  "vertices": 25156,
+  "objects": [
+    {
+      "name": "LE520_folded_heat_exchange_foil_0",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.055045001208782196,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.05225500091910362,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_1",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.050244998186826706,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.04745500162243843,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_2",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.045444998890161514,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.04265499860048294,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_3",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.04064499959349632,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.03785499930381775,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_4",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.03584500029683113,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.03305500000715256,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_5",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.03104499913752079,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.028255000710487366,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_6",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0262449998408556,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.023454999551177025,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_7",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.021445000544190407,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.018655000254511833,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_8",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.016644999384880066,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.013855000026524067,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_9",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.011845000088214874,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.0090549997985363,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_10",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007044999860227108,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.004255000036209822,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_11",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002245000097900629,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.0005450000171549618,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_12",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0025549998972564936,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.0053449999541044235,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_13",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007354999892413616,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.01014500018209219,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_14",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.012155000120401382,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.014945000410079956,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_15",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.016954999417066574,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.019744999706745148,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_16",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.021755000576376915,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.02454500086605549,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_17",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.026554999873042107,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.02934500016272068,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_18",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03135500103235245,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.03414500132203102,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_19",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03615500032901764,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.03894500061869621,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_20",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04095499962568283,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.043744999915361404,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_21",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04575499892234802,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.048544999212026596,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_folded_heat_exchange_foil_22",
+      "parent": null,
+      "hidden": false,
+      "vertices": 964,
+      "faces": 962,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050554998219013214,
+        -0.11900000274181366,
+        0.026000000536441803
+      ],
+      "max": [
+        0.05334499850869179,
+        0.11900000274181366,
+        0.050999999046325684
+      ],
+      "materials": [
+        "fidelity_radiator_foil"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_stationary_stator_spoke",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007621469907462597,
+        0.06798146665096283,
+        0.023000000044703484
+      ],
+      "max": [
+        0.031349241733551025,
+        0.09830734133720398,
+        0.02500000037252903
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_stationary_stator_spoke.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.03830733895301819,
+        0.06762146949768066,
+        0.023000000044703484
+      ],
+      "max": [
+        -0.007981464266777039,
+        0.09134923666715622,
+        0.02500000037252903
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_stationary_stator_spoke.002",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.031349241733551025,
+        0.021692661568522453,
+        0.023000000044703484
+      ],
+      "max": [
+        -0.007621469907462597,
+        0.052018534392118454,
+        0.02500000037252903
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_stationary_stator_spoke.003",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007981464266777039,
+        0.028650758787989616,
+        0.023000000044703484
+      ],
+      "max": [
+        0.03830733895301819,
+        0.05237852782011032,
+        0.02500000037252903
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_rear_bearing_motor",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.013000000268220901,
+        0.04700000211596489,
+        0.004449999891221523
+      ],
+      "max": [
+        0.013000000268220901,
+        0.07300000637769699,
+        0.020549999549984932
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_stationary_stator_spoke.004",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007621469907462597,
+        -0.052018534392118454,
+        0.023000000044703484
+      ],
+      "max": [
+        0.031349241733551025,
+        -0.021692661568522453,
+        0.02500000037252903
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_stationary_stator_spoke.005",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.03830733895301819,
+        -0.05237852782011032,
+        0.023000000044703484
+      ],
+      "max": [
+        -0.007981464266777039,
+        -0.028650758787989616,
+        0.02500000037252903
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_stationary_stator_spoke.006",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.031349241733551025,
+        -0.09830734133720398,
+        0.023000000044703484
+      ],
+      "max": [
+        -0.007621469907462597,
+        -0.06798146665096283,
+        0.02500000037252903
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_stationary_stator_spoke.007",
+      "parent": null,
+      "hidden": false,
+      "vertices": 24,
+      "faces": 16,
+      "boundaryEdges": 16,
+      "nonManifoldEdges": 16,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.007981464266777039,
+        -0.09134923666715622,
+        0.023000000044703484
+      ],
+      "max": [
+        0.03830733895301819,
+        -0.06762146949768066,
+        0.02500000037252903
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_fan_rear_bearing_motor.001",
+      "parent": null,
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.013000000268220901,
+        -0.07300000637769699,
+        0.004449999891221523
+      ],
+      "max": [
+        0.013000000268220901,
+        -0.04700000211596489,
+        0.020549999549984932
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "LE520_radiator_anti_leak_valve",
+      "parent": null,
+      "hidden": false,
+      "vertices": 128,
+      "faces": 128,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05900000408291817,
+        0.12600000202655792,
+        0.03450000286102295
+      ],
+      "max": [
+        0.06100000441074371,
+        0.1340000033378601,
+        0.042500000447034836
+      ],
+      "materials": [
+        "fidelity_cooler_moulded_black"
+      ]
+    },
+    {
+      "name": "radiator_rear_tank",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05999999865889549,
+        -0.14100000262260437,
+        0.02500000037252903
+      ],
+      "max": [
+        0.05999999865889549,
+        -0.11999999731779099,
+        0.052000001072883606
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_front_tank",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05999999865889549,
+        0.11999999731779099,
+        0.02500000037252903
+      ],
+      "max": [
+        0.05999999865889549,
+        0.14100000262260437,
+        0.052000001072883606
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_side_rail",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05999999865889549,
+        -0.11999999731779099,
+        0.02500000037252903
+      ],
+      "max": [
+        -0.05700000002980232,
+        0.11999999731779099,
+        0.052000001072883606
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_side_rail.001",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05700000002980232,
+        -0.11999999731779099,
+        0.02500000037252903
+      ],
+      "max": [
+        0.05999999865889549,
+        0.11999999731779099,
+        0.052000001072883606
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.052650000900030136,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.051350001245737076,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.001",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.04812826216220856,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.0468282625079155,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.002",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.04360652342438698,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.04230652004480362,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.003",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0390847809612751,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.03778478130698204,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.004",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.03456304222345352,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.03326304256916046,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.005",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.030041303485631943,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.028741303831338882,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.006",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.025519564747810364,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.024219565093517303,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.007",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.020997826009988785,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.019697826355695724,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.008",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.016476087272167206,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.015176086686551571,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.009",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.011954347603023052,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.010654347948729992,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.010",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.007432608865201473,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.006132608745247126,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.011",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.002910869661718607,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        -0.0016108695417642593,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.012",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0016108695417642593,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.002910869661718607,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.013",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.006132608745247126,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.007432608865201473,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.014",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.010654347948729992,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.011954347603023052,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.015",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.015176086686551571,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.016476087272167206,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.016",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.019697826355695724,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.020997826009988785,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.017",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.024219565093517303,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.025519564747810364,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.018",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.028741303831338882,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.030041303485631943,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.019",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03326304256916046,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.03456304222345352,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.020",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.03778478130698204,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.0390847809612751,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.021",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.04230652004480362,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.04360652342438698,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.022",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0468282625079155,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.04812826216220856,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_flat_coolant_channel.023",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.051350001245737076,
+        -0.11999999731779099,
+        0.02800000086426735
+      ],
+      "max": [
+        0.052650000900030136,
+        0.11999999731779099,
+        0.04800000041723251
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "ARGB_fan_frame_0",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 344,
+      "faces": 296,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05999999865889549,
+        0.0,
+        0.0
+      ],
+      "max": [
+        0.05999999865889549,
+        0.11999999731779099,
+        0.02500000037252903
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_0_housing",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054999999701976776,
+        0.004999999888241291,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.054999999701976776,
+        0.11500000208616257,
+        0.024000000208616257
+      ],
+      "materials": [
+        "white"
+      ]
+    },
+    {
+      "name": "radiator_fan_0_motor_hub",
+      "parent": "radiator_fan_0_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.010449999943375587,
+        0.049550000578165054,
+        0.007499999832361937
+      ],
+      "max": [
+        0.010449999943375587,
+        0.07045000046491623,
+        0.017500000074505806
+      ],
+      "materials": [
+        "white"
+      ]
+    },
+    {
+      "name": "radiator_fan_0_swept_blades",
+      "parent": "radiator_fan_0_fan_blades_0",
+      "hidden": false,
+      "vertices": 108,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05163295194506645,
+        0.009608537890017033,
+        0.011300000362098217
+      ],
+      "max": [
+        0.049487993121147156,
+        0.1113056018948555,
+        0.013700000010430813
+      ],
+      "materials": [
+        "white"
+      ]
+    },
+    {
+      "name": "radiator_fan_0_rgb_hub",
+      "parent": "radiator_fan_0_fan_blades_0",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.009349999949336052,
+        0.05065000057220459,
+        0.007400000002235174
+      ],
+      "max": [
+        0.009349999949336052,
+        0.0693499967455864,
+        0.01759999990463257
+      ],
+      "materials": [
+        "rgb_lightbar"
+      ]
+    },
+    {
+      "name": "radiator_case_screw",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05400000140070915,
+        0.11100000143051147,
+        0.05204999819397926
+      ],
+      "max": [
+        -0.050999999046325684,
+        0.11400000005960464,
+        0.05355000123381615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_case_screw_driver_recess",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05355000123381615,
+        0.11235000193119049,
+        0.05355999991297722
+      ],
+      "max": [
+        -0.05144999921321869,
+        0.11264999955892563,
+        0.05364000052213669
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05400000140070915,
+        0.11100000143051147,
+        0.0002500000118743628
+      ],
+      "max": [
+        -0.050999999046325684,
+        0.11400000005960464,
+        0.0017500000540167093
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw_driver_recess",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05355000123381615,
+        0.11235000193119049,
+        0.0017600000137463212
+      ],
+      "max": [
+        -0.05144999921321869,
+        0.11264999955892563,
+        0.0018400000408291817
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_case_screw.001",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05400000140070915,
+        0.006000000052154064,
+        0.05204999819397926
+      ],
+      "max": [
+        -0.050999999046325684,
+        0.008999999612569809,
+        0.05355000123381615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_case_screw_driver_recess.001",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05355000123381615,
+        0.007350000087171793,
+        0.05355999991297722
+      ],
+      "max": [
+        -0.05144999921321869,
+        0.0076500000432133675,
+        0.05364000052213669
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw.001",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05400000140070915,
+        0.006000000052154064,
+        0.0002500000118743628
+      ],
+      "max": [
+        -0.050999999046325684,
+        0.008999999612569809,
+        0.0017500000540167093
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw_driver_recess.001",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05355000123381615,
+        0.007350000087171793,
+        0.0017600000137463212
+      ],
+      "max": [
+        -0.05144999921321869,
+        0.0076500000432133675,
+        0.0018400000408291817
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_case_screw.002",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        0.11100000143051147,
+        0.05204999819397926
+      ],
+      "max": [
+        0.05400000140070915,
+        0.11400000005960464,
+        0.05355000123381615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_case_screw_driver_recess.002",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05144999921321869,
+        0.11235000193119049,
+        0.05355999991297722
+      ],
+      "max": [
+        0.05355000123381615,
+        0.11264999955892563,
+        0.05364000052213669
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw.002",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        0.11100000143051147,
+        0.0002500000118743628
+      ],
+      "max": [
+        0.05400000140070915,
+        0.11400000005960464,
+        0.0017500000540167093
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw_driver_recess.002",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05144999921321869,
+        0.11235000193119049,
+        0.0017600000137463212
+      ],
+      "max": [
+        0.05355000123381615,
+        0.11264999955892563,
+        0.0018400000408291817
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_case_screw.003",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        0.006000000052154064,
+        0.05204999819397926
+      ],
+      "max": [
+        0.05400000140070915,
+        0.008999999612569809,
+        0.05355000123381615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_case_screw_driver_recess.003",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05144999921321869,
+        0.007350000087171793,
+        0.05355999991297722
+      ],
+      "max": [
+        0.05355000123381615,
+        0.0076500000432133675,
+        0.05364000052213669
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw.003",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        0.006000000052154064,
+        0.0002500000118743628
+      ],
+      "max": [
+        0.05400000140070915,
+        0.008999999612569809,
+        0.0017500000540167093
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw_driver_recess.003",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05144999921321869,
+        0.007350000087171793,
+        0.0017600000137463212
+      ],
+      "max": [
+        0.05355000123381615,
+        0.0076500000432133675,
+        0.0018400000408291817
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "ARGB_fan_frame_1",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 344,
+      "faces": 296,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05999999865889549,
+        -0.11999999731779099,
+        0.0
+      ],
+      "max": [
+        0.05999999865889549,
+        0.0,
+        0.02500000037252903
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_1_housing",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054999999701976776,
+        -0.11500000208616257,
+        0.0010000000474974513
+      ],
+      "max": [
+        0.054999999701976776,
+        -0.004999999888241291,
+        0.024000000208616257
+      ],
+      "materials": [
+        "white"
+      ]
+    },
+    {
+      "name": "radiator_fan_1_motor_hub",
+      "parent": "radiator_fan_1_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.010449999943375587,
+        -0.07045000046491623,
+        0.007499999832361937
+      ],
+      "max": [
+        0.010449999943375587,
+        -0.049550000578165054,
+        0.017500000074505806
+      ],
+      "materials": [
+        "white"
+      ]
+    },
+    {
+      "name": "radiator_fan_1_swept_blades",
+      "parent": "radiator_fan_1_fan_blades_0",
+      "hidden": false,
+      "vertices": 108,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05163295194506645,
+        -0.11039146035909653,
+        0.011300000362098217
+      ],
+      "max": [
+        0.049487993121147156,
+        -0.008694399148225784,
+        0.013700000010430813
+      ],
+      "materials": [
+        "white"
+      ]
+    },
+    {
+      "name": "radiator_fan_1_rgb_hub",
+      "parent": "radiator_fan_1_fan_blades_0",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.009349999949336052,
+        -0.0693499967455864,
+        0.007400000002235174
+      ],
+      "max": [
+        0.009349999949336052,
+        -0.05065000057220459,
+        0.01759999990463257
+      ],
+      "materials": [
+        "rgb_lightbar"
+      ]
+    },
+    {
+      "name": "radiator_case_screw.004",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05400000140070915,
+        -0.008999999612569809,
+        0.05204999819397926
+      ],
+      "max": [
+        -0.050999999046325684,
+        -0.006000000052154064,
+        0.05355000123381615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_case_screw_driver_recess.004",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05355000123381615,
+        -0.0076500000432133675,
+        0.05355999991297722
+      ],
+      "max": [
+        -0.05144999921321869,
+        -0.007350000087171793,
+        0.05364000052213669
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw.004",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05400000140070915,
+        -0.008999999612569809,
+        0.0002500000118743628
+      ],
+      "max": [
+        -0.050999999046325684,
+        -0.006000000052154064,
+        0.0017500000540167093
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw_driver_recess.004",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05355000123381615,
+        -0.0076500000432133675,
+        0.0017600000137463212
+      ],
+      "max": [
+        -0.05144999921321869,
+        -0.007350000087171793,
+        0.0018400000408291817
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_case_screw.005",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05400000140070915,
+        -0.11400000005960464,
+        0.05204999819397926
+      ],
+      "max": [
+        -0.050999999046325684,
+        -0.11100000143051147,
+        0.05355000123381615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_case_screw_driver_recess.005",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05355000123381615,
+        -0.11264999955892563,
+        0.05355999991297722
+      ],
+      "max": [
+        -0.05144999921321869,
+        -0.11235000193119049,
+        0.05364000052213669
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw.005",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05400000140070915,
+        -0.11400000005960464,
+        0.0002500000118743628
+      ],
+      "max": [
+        -0.050999999046325684,
+        -0.11100000143051147,
+        0.0017500000540167093
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw_driver_recess.005",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05355000123381615,
+        -0.11264999955892563,
+        0.0017600000137463212
+      ],
+      "max": [
+        -0.05144999921321869,
+        -0.11235000193119049,
+        0.0018400000408291817
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_case_screw.006",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        -0.008999999612569809,
+        0.05204999819397926
+      ],
+      "max": [
+        0.05400000140070915,
+        -0.006000000052154064,
+        0.05355000123381615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_case_screw_driver_recess.006",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05144999921321869,
+        -0.0076500000432133675,
+        0.05355999991297722
+      ],
+      "max": [
+        0.05355000123381615,
+        -0.007350000087171793,
+        0.05364000052213669
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw.006",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        -0.008999999612569809,
+        0.0002500000118743628
+      ],
+      "max": [
+        0.05400000140070915,
+        -0.006000000052154064,
+        0.0017500000540167093
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw_driver_recess.006",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05144999921321869,
+        -0.0076500000432133675,
+        0.0017600000137463212
+      ],
+      "max": [
+        0.05355000123381615,
+        -0.007350000087171793,
+        0.0018400000408291817
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_case_screw.007",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        -0.11400000005960464,
+        0.05204999819397926
+      ],
+      "max": [
+        0.05400000140070915,
+        -0.11100000143051147,
+        0.05355000123381615
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_case_screw_driver_recess.007",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05144999921321869,
+        -0.11264999955892563,
+        0.05355999991297722
+      ],
+      "max": [
+        0.05355000123381615,
+        -0.11235000193119049,
+        0.05364000052213669
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw.007",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 24,
+      "faces": 14,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.050999999046325684,
+        -0.11400000005960464,
+        0.0002500000118743628
+      ],
+      "max": [
+        0.05400000140070915,
+        -0.11100000143051147,
+        0.0017500000540167093
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "radiator_fan_screw_driver_recess.007",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05144999921321869,
+        -0.11264999955892563,
+        0.0017600000137463212
+      ],
+      "max": [
+        0.05355000123381615,
+        -0.11235000193119049,
+        0.0018400000408291817
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "radiator_hose_collar",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.02199999988079071,
+        0.13899999856948853,
+        0.032499998807907104
+      ],
+      "max": [
+        -0.009999999776482582,
+        0.1509999930858612,
+        0.04450000077486038
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "radiator_hose_collar.001",
+      "parent": "cooler_le520_radiator",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.009999999776482582,
+        0.13899999856948853,
+        0.032499998807907104
+      ],
+      "max": [
+        0.02199999988079071,
+        0.1509999930858612,
+        0.04450000077486038
+      ],
+      "materials": [
+        "graphite"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

@@ -1,0 +1,6943 @@
+{
+  "id": "case_lancool_216_aio",
+  "source": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\exports\\case_lancool_216_aio_web_r001.glb",
+  "blend": "G:\\Career Projects\\PC-Builder Website\\pc-assembly-web\\assets-src\\blender\\case_lancool_216_aio_web_r001.blend",
+  "dimensionsGltfMm": [
+    234.99999940395355,
+    491.6999936103821,
+    481.3999980688095
+  ],
+  "meshObjects": 288,
+  "vertices": 24114,
+  "objects": [
+    {
+      "name": "web_solid_forward_floor",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        0.005000002682209015,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        0.22499999403953552,
+        0.019499998539686203
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    },
+    {
+      "name": "web_drive_cage_side_access_support",
+      "parent": null,
+      "hidden": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.053999997675418854,
+        0.05250000208616257,
+        0.026000000536441803
+      ],
+      "max": [
+        -0.052000001072883606,
+        0.14750000834465027,
+        0.10599999874830246
+      ],
+      "materials": [
+        "web_graphite"
+      ]
+    },
+    {
+      "name": "rubber_foot",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11749999970197678,
+        -0.24044999480247498,
+        0.0
+      ],
+      "max": [
+        -0.09950000047683716,
+        -0.2204499989748001,
+        0.014000000432133675
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "vertical_frame_rail",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11349999904632568,
+        -0.23544999957084656,
+        0.024000000208616257
+      ],
+      "max": [
+        -0.10350000113248825,
+        -0.22544999420642853,
+        0.4916999936103821
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "rubber_foot.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11749999970197678,
+        0.2204499989748001,
+        0.0
+      ],
+      "max": [
+        -0.09950000047683716,
+        0.24044999480247498,
+        0.014000000432133675
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "vertical_frame_rail.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11349999904632568,
+        0.22544999420642853,
+        0.024000000208616257
+      ],
+      "max": [
+        -0.10350000113248825,
+        0.23544999957084656,
+        0.4916999936103821
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "rubber_foot.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09950000047683716,
+        -0.24044999480247498,
+        0.0
+      ],
+      "max": [
+        0.11749999970197678,
+        -0.2204499989748001,
+        0.014000000432133675
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "vertical_frame_rail.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10350000113248825,
+        -0.23544999957084656,
+        0.024000000208616257
+      ],
+      "max": [
+        0.11349999904632568,
+        -0.22544999420642853,
+        0.4916999936103821
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "rubber_foot.003",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09950000047683716,
+        0.2204499989748001,
+        0.0
+      ],
+      "max": [
+        0.11749999970197678,
+        0.24044999480247498,
+        0.014000000432133675
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "vertical_frame_rail.003",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10350000113248825,
+        0.22544999420642853,
+        0.024000000208616257
+      ],
+      "max": [
+        0.11349999904632568,
+        0.23544999957084656,
+        0.4916999936103821
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "horizontal_frame_rail",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10999999940395355,
+        -0.23544999957084656,
+        0.01899999938905239
+      ],
+      "max": [
+        0.10999999940395355,
+        -0.22544999420642853,
+        0.028999999165534973
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "horizontal_frame_rail.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10999999940395355,
+        0.22544999420642853,
+        0.01899999938905239
+      ],
+      "max": [
+        0.10999999940395355,
+        0.23544999957084656,
+        0.028999999165534973
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "depth_frame_rail",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11349999904632568,
+        -0.23295000195503235,
+        0.01899999938905239
+      ],
+      "max": [
+        -0.10350000113248825,
+        0.23295000195503235,
+        0.028999999165534973
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "depth_frame_rail.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10350000113248825,
+        -0.23295000195503235,
+        0.01899999938905239
+      ],
+      "max": [
+        0.11349999904632568,
+        0.23295000195503235,
+        0.028999999165534973
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "horizontal_frame_rail.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10999999940395355,
+        -0.23544999957084656,
+        0.48069998621940613
+      ],
+      "max": [
+        0.10999999940395355,
+        -0.22544999420642853,
+        0.49070000648498535
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "horizontal_frame_rail.003",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10999999940395355,
+        0.22544999420642853,
+        0.48069998621940613
+      ],
+      "max": [
+        0.10999999940395355,
+        0.23544999957084656,
+        0.49070000648498535
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "depth_frame_rail.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11349999904632568,
+        -0.23295000195503235,
+        0.48069998621940613
+      ],
+      "max": [
+        -0.10350000113248825,
+        0.23295000195503235,
+        0.49070000648498535
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "depth_frame_rail.003",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10350000113248825,
+        -0.23295000195503235,
+        0.48069998621940613
+      ],
+      "max": [
+        0.11349999904632568,
+        0.23295000195503235,
+        0.49070000648498535
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "case_side_panel_glass",
+      "parent": "case_side_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11550000309944153,
+        -0.2284500002861023,
+        0.030500000342726707
+      ],
+      "max": [
+        0.11749999970197678,
+        0.2284500002861023,
+        0.4851999878883362
+      ],
+      "materials": [
+        "tempered_glass"
+      ]
+    },
+    {
+      "name": "case_side_panel_trim",
+      "parent": "case_side_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11349999904632568,
+        -0.22994999587535858,
+        0.02500000037252903
+      ],
+      "max": [
+        0.11749999970197678,
+        0.22994999587535858,
+        0.032999999821186066
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "case_side_panel_trim.001",
+      "parent": "case_side_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11349999904632568,
+        -0.22994999587535858,
+        0.48069998621940613
+      ],
+      "max": [
+        0.11749999970197678,
+        0.22994999587535858,
+        0.4887000024318695
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "case_side_panel_trim.002",
+      "parent": "case_side_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11349999904632568,
+        -0.2334499955177307,
+        0.028999999165534973
+      ],
+      "max": [
+        0.11749999970197678,
+        -0.22544999420642853,
+        0.48669999837875366
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "case_side_panel_trim.003",
+      "parent": "case_side_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.11349999904632568,
+        0.22544999420642853,
+        0.028999999165534973
+      ],
+      "max": [
+        0.11749999970197678,
+        0.2334499955177307,
+        0.48669999837875366
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "case_right_side_panel",
+      "parent": "case_side_steel_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11749999970197678,
+        -0.22994999587535858,
+        0.028999999165534973
+      ],
+      "max": [
+        -0.11550000309944153,
+        0.22994999587535858,
+        0.48669999837875366
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "motherboard_tray",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 180,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07975000143051147,
+        -0.23845000565052032,
+        0.13750000298023224
+      ],
+      "max": [
+        -0.07824999839067459,
+        0.01954999938607216,
+        0.4584999978542328
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_0",
+      "parent": "standoff_mount_0",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.23478826880455017,
+        0.41880002617836
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.2301117330789566,
+        0.42420002818107605
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_1",
+      "parent": "standoff_mount_1",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.13978826999664307,
+        0.41880002617836
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.1351117342710495,
+        0.42420002818107605
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_2",
+      "parent": "standoff_mount_2",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.004788268357515335,
+        0.41880002617836
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.000111731409560889,
+        0.42420002818107605
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_3",
+      "parent": "standoff_mount_3",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.23478826880455017,
+        0.27330002188682556
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.2301117330789566,
+        0.2787000238895416
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_4",
+      "parent": "standoff_mount_4",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.13978826999664307,
+        0.27330002188682556
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.1351117342710495,
+        0.2787000238895416
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_5",
+      "parent": "standoff_mount_5",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.004788268357515335,
+        0.27330002188682556
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.000111731409560889,
+        0.2787000238895416
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_6",
+      "parent": "standoff_mount_6",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.23478826880455017,
+        0.13079999387264252
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.2301117330789566,
+        0.13619999587535858
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_7",
+      "parent": "standoff_mount_7",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.13978826999664307,
+        0.13079999387264252
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.1351117342710495,
+        0.13619999587535858
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "motherboard_standoff_8",
+      "parent": "standoff_mount_8",
+      "hidden": false,
+      "vertices": 12,
+      "faces": 8,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07824999839067459,
+        -0.004788268357515335,
+        0.13079999387264252
+      ],
+      "max": [
+        -0.07074999809265137,
+        -0.000111731409560889,
+        0.13619999587535858
+      ],
+      "materials": [
+        "gold"
+      ]
+    },
+    {
+      "name": "rear_PSU_structure_original",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 112,
+      "faces": 106,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10849999636411667,
+        -0.23944999277591705,
+        0.028999999165534973
+      ],
+      "max": [
+        0.10849999636411667,
+        -0.2374500036239624,
+        0.12349999696016312
+      ],
+      "materials": [
+        "graphite",
+        "polymer",
+        "silver"
+      ]
+    },
+    {
+      "name": "pcie_slot_cover_body_0",
+      "parent": "pcie_slot_cover_0",
+      "hidden": false,
+      "vertices": 924,
+      "faces": 830,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        -0.24044999480247498,
+        0.24765998125076294
+      ],
+      "max": [
+        0.06449999660253525,
+        -0.23944999277591705,
+        0.2626599967479706
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "pcie_slot_cover_body_1",
+      "parent": "pcie_slot_cover_1",
+      "hidden": false,
+      "vertices": 924,
+      "faces": 830,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        -0.24044999480247498,
+        0.2273399978876114
+      ],
+      "max": [
+        0.06449999660253525,
+        -0.23944999277591705,
+        0.24234001338481903
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "pcie_slot_cover_body_2",
+      "parent": "pcie_slot_cover_2",
+      "hidden": false,
+      "vertices": 924,
+      "faces": 830,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        -0.24044999480247498,
+        0.20701999962329865
+      ],
+      "max": [
+        0.06449999660253525,
+        -0.23944999277591705,
+        0.2220200002193451
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "pcie_slot_cover_body_3",
+      "parent": "pcie_slot_cover_3",
+      "hidden": false,
+      "vertices": 924,
+      "faces": 830,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        -0.24044999480247498,
+        0.1867000013589859
+      ],
+      "max": [
+        0.06449999660253525,
+        -0.23944999277591705,
+        0.20170000195503235
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "pcie_slot_cover_body_4",
+      "parent": "pcie_slot_cover_4",
+      "hidden": false,
+      "vertices": 924,
+      "faces": 830,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        -0.24044999480247498,
+        0.16638000309467316
+      ],
+      "max": [
+        0.06449999660253525,
+        -0.23944999277591705,
+        0.1813800036907196
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "pcie_slot_cover_body_5",
+      "parent": "pcie_slot_cover_5",
+      "hidden": false,
+      "vertices": 924,
+      "faces": 830,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        -0.24044999480247498,
+        0.1460600048303604
+      ],
+      "max": [
+        0.06449999660253525,
+        -0.23944999277591705,
+        0.16106000542640686
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "pcie_slot_cover_body_6",
+      "parent": "pcie_slot_cover_6",
+      "hidden": false,
+      "vertices": 924,
+      "faces": 830,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        -0.24044999480247498,
+        0.12574000656604767
+      ],
+      "max": [
+        0.06449999660253525,
+        -0.23944999277591705,
+        0.14074000716209412
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "rear_exhaust_housing",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.057999998331069946,
+        -0.23645000159740448,
+        0.33570000529289246
+      ],
+      "max": [
+        0.0820000022649765,
+        -0.2244500070810318,
+        0.4756999909877777
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "rear_exhaust_motor_hub",
+      "parent": "rear_exhaust_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0013000000035390258,
+        -0.23544999957084656,
+        0.39239999651908875
+      ],
+      "max": [
+        0.025299999862909317,
+        -0.22544999420642853,
+        0.4189999997615814
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "rear_exhaust_swept_blades",
+      "parent": "rear_exhaust_fan_blades_0",
+      "hidden": false,
+      "vertices": 84,
+      "faces": 56,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05372167006134987,
+        -0.2316499948501587,
+        0.340911865234375
+      ],
+      "max": [
+        0.07498471438884735,
+        -0.2292499989271164,
+        0.46905964612960815
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "psu_shroud_original_top",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10499999672174454,
+        -0.22544999420642853,
+        0.11625000089406967
+      ],
+      "max": [
+        0.10499999672174454,
+        0.1554500013589859,
+        0.11774999648332596
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "psu_support_rail",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07000000029802322,
+        -0.23045000433921814,
+        0.02250000089406967
+      ],
+      "max": [
+        -0.05999999865889549,
+        -0.050450000911951065,
+        0.027499999850988388
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "psu_support_rail.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05999999865889549,
+        -0.23045000433921814,
+        0.02250000089406967
+      ],
+      "max": [
+        0.07000000029802322,
+        -0.050450000911951065,
+        0.027499999850988388
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "top_mesh_edge",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10949999839067459,
+        -0.23045000433921814,
+        0.4900999963283539
+      ],
+      "max": [
+        -0.10350000113248825,
+        0.23045000433921814,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_edge.001",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10949999839067459,
+        -0.23045000433921814,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10949999839067459,
+        -0.2244500070810318,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_edge.002",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10350000113248825,
+        -0.23045000433921814,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10949999839067459,
+        0.23045000433921814,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_edge.003",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10949999839067459,
+        0.2244500070810318,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10949999839067459,
+        0.23045000433921814,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.22380000352859497,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.22310000658035278,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.001",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.21780000627040863,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.21709999442100525,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.002",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.2117999941110611,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.2110999971628189,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.003",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.20579999685287476,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.20509999990463257,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.004",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.19979999959468842,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.19910000264644623,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.005",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.19380000233650208,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.1931000053882599,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.006",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.18780000507831573,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.18709999322891235,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.007",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.1817999929189682,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.181099995970726,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.008",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.17579999566078186,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.17509999871253967,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.009",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.16979999840259552,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.16910000145435333,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.010",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.16380000114440918,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.163100004196167,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.011",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.15780000388622284,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.15710000693798065,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.012",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.1518000066280365,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.15109999477863312,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.013",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.14579999446868896,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.14509999752044678,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.014",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.13979999721050262,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.13910000026226044,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.015",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.13379999995231628,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.1331000030040741,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.016",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.12780000269412994,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.12710000574588776,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.017",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.121799997985363,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.12110000103712082,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.018",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.11580000072717667,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.11509999632835388,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.019",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.10980000346899033,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.10909999907016754,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.020",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.10379999876022339,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.1031000018119812,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.021",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.09780000150203705,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.09709999710321426,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.022",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.09179999679327011,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.09109999984502792,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.023",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.08579999953508377,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.08510000258684158,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.024",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.07980000227689743,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.07909999787807465,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.025",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.0737999975681305,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.0731000006198883,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.026",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.06780000030994415,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.06710000336170197,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.027",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.061799999326467514,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.06109999865293503,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.028",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.055799998342990875,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.05510000139474869,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.029",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.049800001084804535,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.04910000041127205,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.030",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.043800000101327896,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.04309999942779541,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.031",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.03779999911785126,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.03709999844431877,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.032",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.03180000185966492,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.031099999323487282,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.033",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.025800000876188278,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.025100000202655792,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.034",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.01979999989271164,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.019099999219179153,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.035",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.013799999840557575,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.013100000098347664,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.036",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.007799999788403511,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.0071000000461936,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.037",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        -0.0017999999690800905,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        -0.0010999999940395355,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.038",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.00419999985024333,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.004900000058114529,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.039",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.010200000368058681,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.010900000110268593,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.040",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.016200000420212746,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.016899999231100082,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.041",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.022199999541044235,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.02290000021457672,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.042",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.028200000524520874,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.02889999933540821,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.043",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.03420000150799751,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.0348999984562397,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.044",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.04019999876618385,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.04089999943971634,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.045",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.04619999974966049,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.04690000042319298,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.046",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.05220000073313713,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.05290000140666962,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.047",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.05820000171661377,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.05889999866485596,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.048",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.06419999897480011,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.0649000033736229,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.049",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.07020000368356705,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.07090000063180923,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.050",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.07620000094175339,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.07689999788999557,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.051",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.08219999819993973,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.08290000259876251,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.052",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.08820000290870667,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.08889999985694885,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.053",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.094200000166893,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.09489999711513519,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.054",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.10019999742507935,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.10090000182390213,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.055",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.10620000213384628,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.10689999908208847,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.056",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.11219999939203262,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.11289999634027481,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.057",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.11819999665021896,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.11890000104904175,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.058",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.1242000013589859,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.12489999830722809,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.059",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.13019999861717224,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.13089999556541443,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.060",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.13619999587535858,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.13689999282360077,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.061",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.14219999313354492,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.1429000049829483,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.062",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.14820000529289246,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.14890000224113464,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.063",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.1542000025510788,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.15489999949932098,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.064",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.16019999980926514,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.16089999675750732,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.065",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.16619999706745148,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.16689999401569366,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.066",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.17219999432563782,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.1729000061750412,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.067",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.17820000648498535,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.17890000343322754,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.068",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.1842000037431717,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.18490000069141388,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.069",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.19020000100135803,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.19089999794960022,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.070",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.19619999825954437,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.19689999520778656,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.071",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.2021999955177307,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.2029000073671341,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.072",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.20819999277591705,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.20890000462532043,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "top_mesh_vent_bridge.073",
+      "parent": "case_top_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.2142000049352646,
+        0.4900999963283539
+      ],
+      "max": [
+        0.10350000113248825,
+        0.21490000188350677,
+        0.49129998683929443
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_edge",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10649999976158142,
+        -0.22644999623298645,
+        0.01850000023841858
+      ],
+      "max": [
+        -0.10050000250339508,
+        0.22644999623298645,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_edge.001",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10649999976158142,
+        -0.22644999623298645,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10649999976158142,
+        -0.2204499989748001,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_edge.002",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10050000250339508,
+        -0.22644999623298645,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10649999976158142,
+        0.22644999623298645,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_edge.003",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10649999976158142,
+        0.2204499989748001,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10649999976158142,
+        0.22644999623298645,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.21975000202655792,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.21915000677108765,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.001",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.21275000274181366,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.2121499925851822,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.002",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.2057500034570694,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.20514999330043793,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.003",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.19875000417232513,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.19814999401569366,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.004",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.19175000488758087,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.1911499947309494,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.005",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.1847500056028366,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.18414999544620514,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.006",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.17775000631809235,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.17714999616146088,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.007",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.17075000703334808,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.1701499968767166,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.008",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.16374999284744263,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.16314999759197235,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.009",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.15674999356269836,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.1561499983072281,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.010",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.1497499942779541,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.14914999902248383,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.011",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.14274999499320984,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.14214999973773956,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.012",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.13574999570846558,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.1351500004529953,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.013",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.1287499964237213,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.12815000116825104,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.014",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.12174999713897705,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.12115000188350677,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.015",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.11474999785423279,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.11415000259876251,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.016",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.10774999856948853,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.10715000331401825,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.017",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.10074999928474426,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.10014999657869339,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.018",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.09375,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.09314999729394913,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.019",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.08675000071525574,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.08614999800920486,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.020",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.07975000143051147,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.0791499987244606,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.021",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.07275000214576721,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.07214999943971634,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.022",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.06575000286102295,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.06515000015497208,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.023",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.05874999985098839,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.058150000870227814,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.024",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.051750000566244125,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.05115000158548355,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.025",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.04475000128149986,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.04414999857544899,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.026",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.0377499982714653,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.03714999929070473,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.027",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.030750000849366188,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.030150000005960464,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.028",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.023749999701976776,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.023150000721216202,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.029",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.016750000417232513,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.01614999957382679,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.030",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.009750000201165676,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.009150000289082527,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "bottom_filter_vent_bridge.031",
+      "parent": "case_bottom_filter",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10050000250339508,
+        -0.002749999985098839,
+        0.01850000023841858
+      ],
+      "max": [
+        0.10050000250339508,
+        -0.00215000007301569,
+        0.019500000402331352
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_edge",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10949999839067459,
+        0.23884999752044678,
+        0.02850000001490116
+      ],
+      "max": [
+        -0.10350000113248825,
+        0.24005000293254852,
+        0.487199991941452
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_edge.001",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10949999839067459,
+        0.23884999752044678,
+        0.02850000001490116
+      ],
+      "max": [
+        0.10949999839067459,
+        0.24005000293254852,
+        0.03449999913573265
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_edge.002",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10350000113248825,
+        0.23884999752044678,
+        0.02850000001490116
+      ],
+      "max": [
+        0.10949999839067459,
+        0.24005000293254852,
+        0.487199991941452
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_edge.003",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10949999839067459,
+        0.23884999752044678,
+        0.4812000095844269
+      ],
+      "max": [
+        0.10949999839067459,
+        0.24005000293254852,
+        0.487199991941452
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.03517499938607216
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.03582499921321869
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.001",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.0411750003695488
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.04182500019669533
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.002",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.047175001353025436
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.04782500118017197
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.003",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.05317499861121178
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.05382499843835831
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.004",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.059174999594688416
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.059824999421834946
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.005",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.06517499685287476
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.06582500040531158
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.006",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.0711750015616417
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.07182499766349792
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.007",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.07717499881982803
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.07782500237226486
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.008",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.08317500352859497
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.0838249996304512
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.009",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.08917500078678131
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.08982499688863754
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.010",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.09517499804496765
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.09582500159740448
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.011",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.10117500275373459
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.10182499885559082
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.012",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.10717500001192093
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.10782500356435776
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.013",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.11317499727010727
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.1138250008225441
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.014",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.1191750019788742
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.11982499808073044
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.015",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.12517499923706055
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.12582500278949738
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.016",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.1311749964952469
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.13182500004768372
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.017",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.13717499375343323
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.13782499730587006
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.018",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.14317500591278076
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.1438249945640564
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.019",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.1491750031709671
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.14982500672340393
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.020",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.15517500042915344
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.15582500398159027
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.021",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.16117499768733978
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.1618250012397766
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.022",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.16717499494552612
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.16782499849796295
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.023",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.17317500710487366
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.1738249957561493
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.024",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.17917500436306
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.17982499301433563
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.025",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.18517500162124634
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.18582500517368317
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.026",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.19117499887943268
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.1918250024318695
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.027",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.19717499613761902
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.19782499969005585
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.028",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.20317499339580536
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.2038249969482422
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.029",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.2091750055551529
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.20982499420642853
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.030",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.21517500281333923
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.21582500636577606
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.031",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.22117500007152557
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.2218250036239624
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.032",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.22717499732971191
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.22782500088214874
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.033",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.23317499458789825
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.23382499814033508
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.034",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.2391750067472458
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.23982499539852142
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.035",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.24517500400543213
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.24582499265670776
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.036",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.2511749863624573
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.2518250048160553
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.037",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.2571749985218048
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.25782498717308044
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.038",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.26317501068115234
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.263824999332428
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.039",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.2691749930381775
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.2698250114917755
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.040",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.275175005197525
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.27582499384880066
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.041",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.28117498755455017
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.2818250060081482
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.042",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.2871749997138977
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.28782498836517334
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.043",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.29317501187324524
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.2938250005245209
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.044",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.2991749942302704
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.2998250126838684
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.045",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3051750063896179
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.30582499504089355
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.046",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.31117498874664307
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.3118250072002411
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.047",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3171750009059906
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.31782498955726624
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.048",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.32317501306533813
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.32382500171661377
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.049",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3291749954223633
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.3298250138759613
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.050",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3351750075817108
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.33582499623298645
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.051",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.34117498993873596
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.341825008392334
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.052",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3471750020980835
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.34782499074935913
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.053",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.35317501425743103
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.35382500290870667
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.054",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3591749966144562
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.3598249852657318
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.055",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3651750087738037
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.36582499742507935
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.056",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.37117499113082886
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.3718250095844269
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.057",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3771750032901764
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.377824991941452
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.058",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.38317498564720154
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.38382500410079956
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.059",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3891749978065491
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.3898249864578247
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.060",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.3951750099658966
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.39582499861717224
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.061",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.40117499232292175
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.4018250107765198
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.062",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.4071750044822693
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.4078249931335449
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.063",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.41317498683929443
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.41382500529289246
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.064",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.41917499899864197
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.4198249876499176
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.065",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.4251750111579895
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.42582499980926514
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.066",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.43117499351501465
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.43182501196861267
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.067",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.4371750056743622
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.4378249943256378
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.068",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.44317498803138733
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.44382500648498535
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.069",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.44917500019073486
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.4498249888420105
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.070",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.4551750123500824
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.45582500100135803
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.071",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.46117499470710754
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.46182501316070557
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.072",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.4671750068664551
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.4678249955177307
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_mesh_vent_bridge.073",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10350000113248825,
+        0.23884999752044678,
+        0.4731749892234802
+      ],
+      "max": [
+        0.10350000113248825,
+        0.24005000293254852,
+        0.47382500767707825
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_160_166_housing",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07999999821186066,
+        0.20945000648498535,
+        0.0860000029206276
+      ],
+      "max": [
+        0.07999999821186066,
+        0.22145000100135803,
+        0.2460000067949295
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_160_166_motor_hub",
+      "parent": "front_160_166_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.015200000256299973,
+        0.21044999361038208,
+        0.15080000460147858
+      ],
+      "max": [
+        0.015200000256299973,
+        0.2204499989748001,
+        0.18119999766349792
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_160_166_swept_blades",
+      "parent": "front_160_166_fan_blades_0",
+      "hidden": false,
+      "vertices": 108,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07510247826576233,
+        0.21424999833106995,
+        0.09137367457151413
+      ],
+      "max": [
+        0.07198253273963928,
+        0.21664999425411224,
+        0.23929667472839355
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_160_166_rgb_hub",
+      "parent": "front_160_166_fan_blades_0",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.01360000018030405,
+        0.21035000681877136,
+        0.15240000188350677
+      ],
+      "max": [
+        0.01360000018030405,
+        0.22055000066757202,
+        0.17960000038146973
+      ],
+      "materials": [
+        "rgb_lightbar"
+      ]
+    },
+    {
+      "name": "front_160_332_housing",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 192,
+      "faces": 192,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07999999821186066,
+        0.20945000648498535,
+        0.25200000405311584
+      ],
+      "max": [
+        0.07999999821186066,
+        0.22145000100135803,
+        0.41200000047683716
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_160_332_motor_hub",
+      "parent": "front_160_332_fan_blades_0",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.015200000256299973,
+        0.21044999361038208,
+        0.31679999828338623
+      ],
+      "max": [
+        0.015200000256299973,
+        0.2204499989748001,
+        0.3472000062465668
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_160_332_swept_blades",
+      "parent": "front_160_332_fan_blades_0",
+      "hidden": false,
+      "vertices": 108,
+      "faces": 72,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.07510247826576233,
+        0.21424999833106995,
+        0.2573736608028412
+      ],
+      "max": [
+        0.07198253273963928,
+        0.21664999425411224,
+        0.4052966833114624
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_160_332_rgb_hub",
+      "parent": "front_160_332_fan_blades_0",
+      "hidden": false,
+      "vertices": 48,
+      "faces": 26,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.01360000018030405,
+        0.21035000681877136,
+        0.31839999556541443
+      ],
+      "max": [
+        0.01360000018030405,
+        0.22055000066757202,
+        0.3456000089645386
+      ],
+      "materials": [
+        "rgb_lightbar"
+      ]
+    },
+    {
+      "name": "front_USB_shell",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 112,
+      "faces": 108,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.04600000008940697,
+        0.21144999563694,
+        0.48069998621940613
+      ],
+      "max": [
+        -0.029999999329447746,
+        0.22345000505447388,
+        0.48669999837875366
+      ],
+      "materials": [
+        "silver",
+        "polymer"
+      ]
+    },
+    {
+      "name": "front_USB_shell.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 112,
+      "faces": 108,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.020999999716877937,
+        0.21144999563694,
+        0.48069998621940613
+      ],
+      "max": [
+        -0.004999999888241291,
+        0.22345000505447388,
+        0.48669999837875366
+      ],
+      "materials": [
+        "silver",
+        "polymer"
+      ]
+    },
+    {
+      "name": "power_button",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 64,
+      "faces": 34,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.02199999988079071,
+        0.21044999361038208,
+        0.48794999718666077
+      ],
+      "max": [
+        0.03200000151991844,
+        0.2204499989748001,
+        0.48945000767707825
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "audio_port",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0430000014603138,
+        0.21344999969005585,
+        0.48794999718666077
+      ],
+      "max": [
+        0.04699999839067459,
+        0.21744999289512634,
+        0.48945000767707825
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "rear_2_5_drive_bracket",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 504,
+      "faces": 462,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 2,
+      "looseVertices": 0,
+      "min": [
+        -0.08299999684095383,
+        -0.09094999730587006,
+        0.1889999955892563
+      ],
+      "max": [
+        -0.08100000023841858,
+        -0.027950000017881393,
+        0.2669999897480011
+      ],
+      "materials": [
+        "graphite",
+        "gold"
+      ]
+    },
+    {
+      "name": "rear_2_5_drive_bracket.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 512,
+      "faces": 470,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.08299999684095383,
+        -0.09094999730587006,
+        0.2939999997615814
+      ],
+      "max": [
+        -0.08100000023841858,
+        -0.027950000017881393,
+        0.3720000088214874
+      ],
+      "materials": [
+        "graphite",
+        "gold"
+      ]
+    },
+    {
+      "name": "permanent_side_sill",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11500000208616257,
+        -0.22795000672340393,
+        0.0215000007301569
+      ],
+      "max": [
+        -0.1080000028014183,
+        0.22795000672340393,
+        0.02850000001490116
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "permanent_side_sill.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11500000208616257,
+        -0.22795000672340393,
+        0.4772000014781952
+      ],
+      "max": [
+        -0.1080000028014183,
+        0.22795000672340393,
+        0.48420000076293945
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "permanent_panel_latch_post",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11500000208616257,
+        -0.22894999384880066,
+        0.030500000342726707
+      ],
+      "max": [
+        -0.1080000028014183,
+        -0.2219499945640564,
+        0.4862000048160553
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "permanent_panel_latch_post.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11500000208616257,
+        0.2219499945640564,
+        0.030500000342726707
+      ],
+      "max": [
+        -0.1080000028014183,
+        0.22894999384880066,
+        0.4862000048160553
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "panel_attachment_socket",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11349999904632568,
+        -0.21514999866485596,
+        0.4650000035762787
+      ],
+      "max": [
+        -0.10949999839067459,
+        -0.2097499966621399,
+        0.47040000557899475
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "panel_attachment_socket.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.11349999904632568,
+        0.2097499966621399,
+        0.4650000035762787
+      ],
+      "max": [
+        -0.10949999839067459,
+        0.21514999866485596,
+        0.47040000557899475
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "permanent_side_sill.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1080000028014183,
+        -0.22795000672340393,
+        0.0215000007301569
+      ],
+      "max": [
+        0.11500000208616257,
+        0.22795000672340393,
+        0.02850000001490116
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "permanent_side_sill.003",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1080000028014183,
+        -0.22795000672340393,
+        0.4772000014781952
+      ],
+      "max": [
+        0.11500000208616257,
+        0.22795000672340393,
+        0.48420000076293945
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "permanent_panel_latch_post.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1080000028014183,
+        -0.22894999384880066,
+        0.030500000342726707
+      ],
+      "max": [
+        0.11500000208616257,
+        -0.2219499945640564,
+        0.4862000048160553
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "permanent_panel_latch_post.003",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.1080000028014183,
+        0.2219499945640564,
+        0.030500000342726707
+      ],
+      "max": [
+        0.11500000208616257,
+        0.22894999384880066,
+        0.4862000048160553
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "panel_attachment_socket.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10949999839067459,
+        -0.21514999866485596,
+        0.4650000035762787
+      ],
+      "max": [
+        0.11349999904632568,
+        -0.2097499966621399,
+        0.47040000557899475
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "panel_attachment_socket.003",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.10949999839067459,
+        0.2097499966621399,
+        0.4650000035762787
+      ],
+      "max": [
+        0.11349999904632568,
+        0.21514999866485596,
+        0.47040000557899475
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "PSU_shroud_louver",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0625,
+        -0.13600000739097595,
+        0.1177000030875206
+      ],
+      "max": [
+        0.0625,
+        -0.1340000033378601,
+        0.11829999834299088
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "PSU_shroud_louver.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0625,
+        -0.07599999755620956,
+        0.1177000030875206
+      ],
+      "max": [
+        0.0625,
+        -0.07400000095367432,
+        0.11829999834299088
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "PSU_shroud_louver.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0625,
+        -0.0010000000474974513,
+        0.1177000030875206
+      ],
+      "max": [
+        0.0625,
+        0.0010000000474974513,
+        0.11829999834299088
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "PSU_shroud_louver.003",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0625,
+        0.07400000095367432,
+        0.1177000030875206
+      ],
+      "max": [
+        0.0625,
+        0.07599999755620956,
+        0.11829999834299088
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "PSU_shroud_louver.004",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.0625,
+        0.1340000033378601,
+        0.1177000030875206
+      ],
+      "max": [
+        0.0625,
+        0.13600000739097595,
+        0.11829999834299088
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "front_drive_cage_upright",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.05350000038743019,
+        0.05249999836087227,
+        0.02500000037252903
+      ],
+      "max": [
+        -0.05050000175833702,
+        0.14749999344348907,
+        0.10700000077486038
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_drive_cage_upright.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.05050000175833702,
+        0.05249999836087227,
+        0.02500000037252903
+      ],
+      "max": [
+        0.05350000038743019,
+        0.14749999344348907,
+        0.10700000077486038
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "drive_cage_slide",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        0.05249999836087227,
+        0.03099999949336052
+      ],
+      "max": [
+        0.054499998688697815,
+        0.14749999344348907,
+        0.032999999821186066
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "drive_cage_slide.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        0.05249999836087227,
+        0.06700000166893005
+      ],
+      "max": [
+        0.054499998688697815,
+        0.14749999344348907,
+        0.0689999982714653
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "drive_cage_slide.002",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.054499998688697815,
+        0.05249999836087227,
+        0.10300000011920929
+      ],
+      "max": [
+        0.054499998688697815,
+        0.14749999344348907,
+        0.10499999672174454
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "tray_vertical_support",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.08349999785423279,
+        0.03999999910593033,
+        0.12999999523162842
+      ],
+      "max": [
+        -0.08049999922513962,
+        0.05000000074505806,
+        0.46000000834465027
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "tray_vertical_support.001",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.08349999785423279,
+        0.1550000011920929,
+        0.12999999523162842
+      ],
+      "max": [
+        -0.08049999922513962,
+        0.16500000655651093,
+        0.46000000834465027
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_bezel_strip",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10949999839067459,
+        0.23794999718666077,
+        0.03500000014901161
+      ],
+      "max": [
+        -0.09549999982118607,
+        0.24095000326633453,
+        0.4749999940395355
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_bezel_strip.001",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09549999982118607,
+        0.23794999718666077,
+        0.03500000014901161
+      ],
+      "max": [
+        0.10949999839067459,
+        0.24095000326633453,
+        0.4749999940395355
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "front_brand_badge",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.027499999850988388,
+        0.2402999997138977,
+        0.039500001817941666
+      ],
+      "max": [
+        0.027499999850988388,
+        0.24070000648498535,
+        0.048500001430511475
+      ],
+      "materials": [
+        "silver"
+      ]
+    },
+    {
+      "name": "case_brand",
+      "parent": "case_front_panel",
+      "hidden": false,
+      "vertices": 82,
+      "faces": 103,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.006108000874519348,
+        0.2407349944114685,
+        0.042799998074769974
+      ],
+      "max": [
+        0.006116000935435295,
+        0.24076500535011292,
+        0.04554399847984314
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "front_USB_C_inset",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0035000001080334187,
+        0.21369999647140503,
+        0.48820000886917114
+      ],
+      "max": [
+        0.012500000186264515,
+        0.21719999611377716,
+        0.48919999599456787
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "reset_button",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 32,
+      "faces": 18,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.0364999994635582,
+        0.21295000612735748,
+        0.48820000886917114
+      ],
+      "max": [
+        0.04149999842047691,
+        0.2179500013589859,
+        0.48919999599456787
+      ],
+      "materials": [
+        "polymer"
+      ]
+    },
+    {
+      "name": "psu_shroud_inner_side",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 84,
+      "faces": 80,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09560000151395798,
+        -0.18199999630451202,
+        0.027000000700354576
+      ],
+      "max": [
+        0.09640000015497208,
+        0.23000000417232513,
+        0.12300000339746475
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    },
+    {
+      "name": "shroud_top_folded_lip",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09449999779462814,
+        -0.18199999630451202,
+        0.1225999966263771
+      ],
+      "max": [
+        0.09749999642372131,
+        0.23000000417232513,
+        0.1234000027179718
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "shroud_lower_return",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 56,
+      "faces": 54,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        0.09200000017881393,
+        -0.18199999630451202,
+        0.026599999517202377
+      ],
+      "max": [
+        0.09600000083446503,
+        0.23000000417232513,
+        0.027400000020861626
+      ],
+      "materials": [
+        "graphite"
+      ]
+    },
+    {
+      "name": "watercool_upper_rear_module",
+      "parent": "case_lancool_216_aio",
+      "hidden": false,
+      "vertices": 784,
+      "faces": 721,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "zeroAreaFaces": 0,
+      "looseVertices": 0,
+      "min": [
+        -0.10849999636411667,
+        -0.23944999277591705,
+        0.12349999696016312
+      ],
+      "max": [
+        0.10849999636411667,
+        -0.2374500036239624,
+        0.48669999837875366
+      ],
+      "materials": [
+        "graphite",
+        "polymer"
+      ]
+    }
+  ],
+  "note": "Boundary-edge counts identify review targets; legitimate vents/open surfaces and disconnected mechanisms are not automatically defects."
+}

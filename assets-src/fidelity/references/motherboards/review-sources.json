@@ -1,0 +1,37 @@
+{
+  "usage": "Reference inspection only; not baked into exported textures. Reviewer photography remains owned by its authors.",
+  "urls": {
+    "asus-back-review": "https://pausehardware.com/wp-content/uploads/2023/01/asus-rog-strix-b-650-a-gaming-wifi-5-1024x1024.jpg",
+    "asus-vrm-review": "https://pausehardware.com/wp-content/uploads/2023/01/asus-rog-strix-b-650-a-vrms-1024x1024.jpg",
+    "asus-top-review": "https://pausehardware.com/wp-content/uploads/2023/01/asus-rog-strix-b-650-a-gaming-wifi-atx-12-v-1024x1024.jpg",
+    "b550i-back-review": "https://unikoshardware.com/wp-content/uploads/2020/08/8_90a-mosfet-b550i-aorus-pro-ax-review-english.jpg",
+    "b550i-bare-back-review": "https://unikoshardware.com/wp-content/uploads/2020/08/18_90a-mosfet-b550i-aorus-pro-ax-review-english.jpg",
+    "b550i-cooling-review": "https://unikoshardware.com/wp-content/uploads/2020/08/16_90a-mosfet-b550i-aorus-pro-ax-review-english.jpg"
+  },
+  "results": [
+    [
+      "asus-back-review",
+      "The read operation timed out"
+    ],
+    [
+      "asus-vrm-review",
+      53793
+    ],
+    [
+      "asus-top-review",
+      22969
+    ],
+    [
+      "b550i-back-review",
+      180747
+    ],
+    [
+      "b550i-bare-back-review",
+      351000
+    ],
+    [
+      "b550i-cooling-review",
+      131525
+    ]
+  ]
+}

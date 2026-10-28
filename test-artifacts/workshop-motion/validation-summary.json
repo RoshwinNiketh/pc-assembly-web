@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-28",
+  "tests": {
+    "passed": 29,
+    "failed": 0,
+    "log": "tests.txt"
+  },
+  "typescript": "passed via npm run build",
+  "viteProductionBuild": "passed; chunk-size warning retained",
+  "deterministicClockFps": [
+    30,
+    60,
+    144
+  ],
+  "fullDomainBuildPaths": 10,
+  "browserFullPost": [
+    "Intel essentials / Standard / Guided",
+    "Compact AMD / Detailed / Guided (one deliberate rejected insertion)"
+  ],
+  "additionalBrowserChecks": [
+    "ASUS AM5 retention/cap",
+    "ASUS single-ended RAM",
+    "ASUS Detailed M.2 Q-Latch and cover",
+    "Noctua service fan/alternating screws/reattachment",
+    "B550M Free Build CPU",
+    "bounds focus; orbit; keyboard pan and zoom; wheel zoom; frame/reset",
+    "loose-part drag without orbit",
+    "persistent inspection rotation and Escape",
+    "375px no horizontal overflow"
+  ],
+  "sourceHashChecks": {
+    "originalLibraryUnchanged": 50,
+    "selectedWebSourcesUnchanged": 72
+  },
+  "temporaryTestPortsClosed": [
+    5173,
+    5174,
+    4173
+  ],
+  "remainingAcceptance": "See docs/WORKSPACE_MOTION_OVERHAUL.md: accessory rigs, estimated clearances, unexercised pointer/inspection combinations and cross-browser file-picker import.",
+  "committed": false,
+  "pushed": false,
+  "deployed": false
+}
