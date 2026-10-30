@@ -34,7 +34,7 @@ export function itemPose(s:Session,i:Instance):Pose{
  if(!i.installed)return{position:i.position,rotation:Q(0,0,Math.PI/2).multiply(Q(i.turns*Math.PI/2))};
  if(cat==='motherboard')return boardPose(s);
  const target=targetPose(s,i.target!);let rotation=target.rotation;
- if(cat==='psu'&&caseAssetId(s)==='case_nr200p')rotation=rotation.clone().multiply(Q(0,0,Math.PI/2));
+ if(cat==='psu'&&caseAssetId(s)==='case_nr200p')rotation=rotation.clone().multiply(Q(-Math.PI/2,0,0));
  const mate=cat==='gpu'?'pcie_mating':cat==='psu'?'mount_rear':cat==='cooler'?'cold_plate':cat==='radiator'?'mount_origin':cat==='ssd'?'connector_pivot':'mating_surface';
  const offset=new Vector3(...anchorPosition(i.productId,mate)).applyQuaternion(rotation);
  return{position:new Vector3(...target.position).sub(offset).toArray() as Vec3,rotation};

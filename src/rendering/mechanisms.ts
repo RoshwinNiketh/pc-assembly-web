@@ -22,10 +22,11 @@ export function createRig(object:Group,assetId:string,itemId:string){
    const parentQ=r.node.parent?.getWorldQuaternion(new Quaternion())||new Quaternion();axis.applyQuaternion(object.getWorldQuaternion(new Quaternion())).applyQuaternion(parentQ.invert());
    r.node.quaternion.copy(r.q).premultiply(new Quaternion().setFromAxisAngle(axis,(p.range_degrees?.[1]||0)*Math.PI/180*value));
    if(p.node==='cpu_retention_lever_pivot')offset(p.node,v['socket.release']||0,new Vector3(0,0,.0015));
-   if(/^case_(side_panel|right_side_panel|side_steel_panel|top_panel|front_panel|side_bracket)$/.test(p.node)){
+   if(/^case_(side_panel|side_steel_panel)$/.test(p.node)){
     const d=p.translation_gltf_m||[.12,0,0];const delta=new Vector3(...d as [number,number,number]);if(delta.length()<.01)delta.set(p.node.includes('top')?0:.16,p.node.includes('top')?.16:0,0);
     offset(p.node,v.case||0,delta);r.node.visible=(v.case||0)<.995;
    }
+   if(p.node==='case_side_bracket'){const amount=v.sideBracket||0;offset(p.node,amount,new Vector3(.16,0,0));r.node.visible=amount<.995;}
    if(p.node.startsWith('pcie_slot_cover_')){const gpu=s.items.find(i=>i.productId.startsWith('gpu_'));const slots=gpu?.productId==='gpu_rtx4070s'?2:3;const amount=Number(p.node.split('_').at(-1))<slots?v.slotCovers||0:0;offset(p.node,amount,new Vector3(0,0,.08));r.node.visible=amount<.995;}
   }
   const item=s.items.find(i=>i.id===itemId);const live=action?.itemId===itemId?sampleAction(action,typeof window!=='undefined'&&window.matchMedia('(prefers-reduced-motion: reduce)').matches).values:{};
@@ -50,14 +51,28 @@ export function presentationPose(s:Session,item:Instance,action:AssemblyAction|n
  if(!action||action.itemId!==item.id||!['install','remove'].includes(action.intent.kind))return original;
  const v=sampleAction(action,typeof window!=='undefined'&&window.matchMedia('(prefers-reduced-motion: reduce)').matches).values;const final=itemPose(action.after,action.after.items.find(i=>i.id===item.id)!);
  const removal=action.intent.kind==='remove';const seated=removal?original:final;const tray=removal?final:original;
- const category=item.productId.split('_')[0];const normal=new Vector3(1,0,0).applyQuaternion(seated.rotation);
- if(category==='psu')normal.set(0,0,-1).applyQuaternion(seated.rotation);
+ const category=item.productId.startsWith('mb_')?'motherboard':item.productId.split('_')[0];const normal=new Vector3(1,0,0).applyQuaternion(seated.rotation);
+ if(category==='psu')normal.set(0,0,1).applyQuaternion(seated.rotation);
  if(category==='cooler'&&item.productId.includes('radiator'))normal.set(0,-1,0);
- const near=new Vector3(...seated.position).addScaledVector(normal,category==='cpu'?.025:.06);
+ const box=s.items.find(i=>i.productId.startsWith('case_'));
+ if(category==='psu'&&box?.productId==='case_nr200p')normal.set(1,0,0);
+ // Clear the side aperture before rotating a board/GPU; PSU enters from the rear.
+ const clearance=category==='motherboard'?.26:category==='gpu'?.24:category==='psu'?.20:category==='cpu'?.025:.06;
+ const near=new Vector3(...seated.position).addScaledVector(normal,clearance);
+ // Keep rear fittings clear of the rear wall until their aperture is aligned.
+ if(category==='motherboard')near.z-=.015;
+ if(category==='gpu')near.z+=.003;
+ const preseat=new Vector3(...seated.position);
+ if(category==='motherboard'){preseat.x+=.008;preseat.z-=.015;}
+ if(category==='gpu'){preseat.x+=.012;preseat.z+=.003;}
  const high=new Vector3(...tray.position).add(new Vector3(0,.12,0));
+ if(box&&['motherboard','gpu','psu'].includes(category)){
+  high.y=Math.max(high.y,box.position[1]+(box.productId==='case_nr200p'?.48:.68));
+ }
+
  const position=new Vector3(...tray.position);let rotation=tray.rotation.clone();
  if(removal){position.copy(new Vector3(...seated.position).lerp(near,v.withdraw||0)).lerp(new Vector3(...tray.position),v.return||0);rotation.copy(seated.rotation).slerp(tray.rotation,v.return||0);}
- else {position.lerp(high,v.lift||0).lerp(near,v.approach||0).lerp(new Vector3(...seated.position),v.insert||0);rotation.slerp(seated.rotation,v.approach||0);}
+ else {position.lerp(high,v.lift||0);if(box&&['motherboard','gpu','psu'].includes(category)){const outside=near.clone();outside.y=high.y;position.lerp(outside,v.transit||0);}position.lerp(near,v.approach||0).lerp(preseat,v.insert||0).lerp(new Vector3(...seated.position),v.seat||0);rotation.slerp(seated.rotation,box&&['motherboard','gpu','psu'].includes(category)?v.transit||0:v.approach||0);}
  if(category==='ssd'){
   const angle=(removal?(v.withdraw||0)*(1-(v.return||0)):(v.approach||0)*(1-(v.lower||0)))*-25*Math.PI/180;
   const tilt=new Quaternion().setFromAxisAngle(new Vector3(0,1,0),angle);const local=getAsset(item.productId).anchors.find(a=>a.name==='connector_pivot');
