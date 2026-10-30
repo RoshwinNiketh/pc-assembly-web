@@ -7,5 +7,7 @@ import original from './catalogue.json';
 import revised from './web-catalogue.json';
 export const originalCatalogue=original as Asset[];
 import motion from './motion-catalogue.json';
-export const catalogue=(revised as Asset[]).map(a=>{const rig=motion.find(r=>r.id===a.id);if(rig&&rig.baselineSha256!==a.sha256)throw Error('Stale motion rig: '+a.id);return rig?rig as Asset:a;});
+import assembly from './assembly-catalogue.json';
+const selected=(revised as Asset[]).map(a=>{const rig=motion.find(r=>r.id===a.id);if(rig&&rig.baselineSha256!==a.sha256)throw Error('Stale motion rig: '+a.id);return rig?rig as Asset:a;});
+export const catalogue=selected.map(a=>{const fit=assembly.find(r=>r.id===a.id);if(fit&&fit.baselineSha256!==a.sha256)throw Error('Stale assembly asset: '+a.id);return fit?fit as Asset:a;});
 export const getAsset=(id:string)=>catalogue.find(a=>a.id===id)!;

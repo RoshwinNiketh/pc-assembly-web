@@ -24,7 +24,7 @@ function complete(name:string,detail:'standard'|'detailed',board?:string){
   }
  }
  for(const c of requiredCables(store().session)){store().connect(c,c);finish();}
- assert.deepEqual(postIssues(store().session),[]);store().post();assert.equal(store().postPassed,true);
+ assert.deepEqual(postIssues(store().session),[]);store().post();store().advance(11);assert.equal(store().postPassed,true);
 }
 test('all four researched presets pass cart checks',()=>{for(const cart of Object.values(presets))assert.deepEqual(checkCart(cart).filter(r=>r.level==='error'),[])});
 test('rejects mismatched sockets, memory, case, power and RM1',()=>{

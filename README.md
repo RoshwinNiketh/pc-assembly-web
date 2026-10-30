@@ -32,7 +32,7 @@ npm run preview
 - Detailed paste tool: with the CPU seated and locked, activate the tool and hold left-click on **Hold to apply paste**, or hold Space. Progress pauses on release and stops at full application. Space applies paste only while this tool is active. Pre-applied-paste coolers do not need another layer.
 - Select a power/control cable and drag its visible plug to a port, or use the port buttons. Required cable ends are connected through keyed-type checks, with controlled visible routes. Do not mix modular PSU cable families in real hardware.
 - Detailed screws use three training turns; RM1 push pins press diagonally in order 1, 4, 2, 3. ASUS M.2 Q-Latches rotate a quarter turn. Cooler mounting remains balanced. These are educational actions, not torque physics.
-- Power on runs a simulated assembly POST. Results list remaining issues and recorded mistakes, without invented temperature predictions.
+- After a complete build, **Power on / POST** brings a generic monitor, keyboard and mouse onto the workspace, connects their leads, shows POST and boots a fictional PC Labz desktop on the monitor. **Show display** frames the screen; **Frame table** shows the whole setup. **View build results** opens the report. **Power off** removes the peripherals and unlocks assembly work. Incomplete builds go to troubleshooting without revealing peripherals. See [power-on notes](docs/POWER_ON_DESK.md).
 
 ## Save, export and review notes
 

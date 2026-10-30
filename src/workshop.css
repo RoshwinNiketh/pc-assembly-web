@@ -27,3 +27,5 @@
 .workshop .actions-panel .action-monitor{margin:-1px -1px 18px;border-radius:6px}
 .workshop .actions-panel button{min-height:44px}
 .workshop .workbench-canvas:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}
+
+.workshop .action-monitor>button{width:100%;margin:4px 0}
